@@ -1,0 +1,150 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Newsletters — Olympus OS</title><meta name="description" content="Letters that teach you something.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ctext x='32' y='44' font-size='38' text-anchor='middle' fill='%23a5853c'%3E%E2%9C%A6%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#f7f3ea;--paper2:#efe8d8;--ink:#20242e;--muted:#6f6a5c;--gold:#a5853c;--gold2:#bfa05a;--line:#ddd3bd;--card:#fffdf7}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--paper);color:var(--ink);font-family:Inter,system-ui,sans-serif;font-weight:300;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+header.top{display:flex;justify-content:space-between;align-items:center;padding:20px 32px;border-bottom:1px solid var(--line);max-width:1240px;margin:0 auto}
+.wordmark{font-family:"Cormorant Garamond",Georgia,serif;font-size:22px;letter-spacing:.18em;text-decoration:none;text-transform:uppercase}
+.wordmark .star{color:var(--gold);font-size:15px;vertical-align:3px;margin-right:8px}
+nav.main{display:flex;gap:26px;align-items:center}
+nav.main a{font-size:11px;letter-spacing:.22em;text-transform:uppercase;text-decoration:none;color:var(--muted)}
+nav.main a:hover,nav.main a[aria-current]{color:var(--gold)}
+nav.main a.cta{border:1px solid var(--gold);color:var(--gold);padding:8px 14px}
+main{max-width:1240px;margin:0 auto;padding:0 32px}
+.eyebrow{font-size:11px;letter-spacing:.38em;text-transform:uppercase;color:var(--gold);margin-bottom:18px}
+h1{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;font-size:clamp(2.4rem,6vw,4rem);line-height:1.08}
+h2{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;font-size:clamp(1.7rem,3.4vw,2.4rem);line-height:1.15}
+h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;font-size:1.35rem}
+.sub{font-size:1.02rem;line-height:1.7;color:#3d4150;max-width:560px;margin-top:16px}
+.hero{position:relative;padding:72px 0 56px;overflow:hidden}
+.globe{position:absolute;right:-70px;top:-40px;width:430px;height:430px;opacity:.5;pointer-events:none}
+section{padding:44px 0}
+.grouplabel{font-size:11px;letter-spacing:.32em;text-transform:uppercase;color:var(--muted);margin:34px 0 16px;display:flex;align-items:center;gap:14px}
+.grouplabel:after{content:"";flex:1;height:1px;background:var(--line)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);padding:26px 24px;display:flex;flex-direction:column;gap:10px;min-height:196px}
+.card .icon{width:40px;height:40px;color:var(--gold)}
+.card .icon svg{width:100%;height:100%}
+.card p{font-size:.9rem;line-height:1.6;color:#4a4e5c;flex:1}
+.card button,.card .about{align-self:flex-start;background:none;border:none;border-bottom:1px solid var(--gold);color:var(--gold);font-size:11px;letter-spacing:.2em;text-transform:uppercase;cursor:pointer;padding:2px 0;text-decoration:none}
+dialog{border:1px solid var(--line);background:var(--card);color:var(--ink);max-width:520px;width:calc(100% - 40px);padding:38px 36px;margin:auto}
+dialog::backdrop{background:rgba(24,22,16,.55)}
+dialog h3{margin-bottom:12px}
+dialog p{line-height:1.7;font-size:.95rem;color:#3d4150;margin-bottom:12px}
+dialog .close{margin-top:10px;background:none;border:1px solid var(--gold);color:var(--gold);padding:9px 18px;font-size:11px;letter-spacing:.2em;text-transform:uppercase;cursor:pointer}
+.toolbar{display:flex;gap:12px;flex-wrap:wrap;margin:26px 0 8px}
+.toolbar input,.toolbar select{font:inherit;font-size:.92rem;padding:11px 14px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
+.toolbar input{flex:1;min-width:220px}
+.count{font-size:.85rem;color:var(--muted);letter-spacing:.08em;margin:10px 0 4px}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-top:22px}
+.tabs a{font-size:11px;letter-spacing:.18em;text-transform:uppercase;text-decoration:none;border:1px solid var(--line);padding:8px 13px;color:var(--muted);background:var(--card)}
+.tabs a[aria-current]{border-color:var(--gold);color:var(--gold)}
+.pick{min-height:172px}
+.pick .cat{font-size:10px;letter-spacing:.26em;text-transform:uppercase;color:var(--gold)}
+.pick h3{font-size:1.22rem;line-height:1.25}
+.pick .by{font-size:.88rem;color:var(--muted);line-height:1.5}
+.pick .go{margin-top:auto}
+.medallion{width:64px;height:64px;border:1px solid var(--gold);border-radius:50%;display:flex;align-items:center;justify-content:center;color:var(--gold);flex:none}
+.medallion svg{width:30px;height:30px}
+.person{display:flex;gap:18px;align-items:flex-start}
+.person .who{flex:1}
+.chip{display:inline-block;font-size:10px;letter-spacing:.14em;text-transform:uppercase;border:1px solid var(--line);color:var(--muted);padding:3px 8px;margin-top:2px}
+.provider{font-size:10px;letter-spacing:.26em;text-transform:uppercase;color:var(--gold)}
+.founder{display:flex;gap:30px;align-items:flex-start;flex-wrap:wrap}
+.founder .medallion{width:110px;height:110px}
+.founder .medallion svg{width:52px;height:52px}
+.founder .bio{flex:1;min-width:280px}
+.founder .bio p{line-height:1.75;font-size:.97rem;color:#3d4150;margin-bottom:12px;max-width:640px}
+.socials{display:flex;gap:18px;margin-top:8px}
+.socials a{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);text-decoration:none;border-bottom:1px solid var(--gold);padding-bottom:2px}
+footer{border-top:1px solid var(--line);margin-top:30px}
+footer .in{max-width:1240px;margin:0 auto;padding:22px 32px;display:flex;gap:22px;flex-wrap:wrap;align-items:center;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+footer a{text-decoration:none}footer a:hover{color:var(--gold)}
+footer .copy{margin-left:auto;letter-spacing:.1em}
+.legal p{line-height:1.75;margin-bottom:14px;max-width:680px;color:#3d4150}
+.legal h2{font-size:1.4rem;margin:26px 0 8px}
+.empty{padding:34px 0;color:var(--muted)}
+@media(max-width:640px){header.top,main{padding-left:18px;padding-right:18px}nav.main{gap:14px}nav.main a.cta{display:none}.globe{width:260px;height:260px;right:-90px}}
+</style></head><body><header class="top"><a class="wordmark" href="/"><span class="star">✦</span>Olympus OS</a>
+<nav class="main"><a href="/">Home</a><a href="/team/">Team</a><a href="/picks/" aria-current="page">Picks</a><a class="cta" href="/#ventures">Explore the ventures</a></nav></header><main><section style="padding-top:48px"><p><a href="/picks/" style="color:var(--gold);font-size:11px;letter-spacing:.2em;text-transform:uppercase;text-decoration:none">← All picks</a></p>
+<h1 style="margin-top:18px">Newsletters</h1><p class="sub">Letters that teach you something.</p>
+<nav class="tabs"><a href="/books/">Books</a><a href="/podcasts/">Podcasts</a><a href="/newsletters/" aria-current="page">Newsletters</a><a href="/youtube/">YouTube channels</a><a href="/movies/">Films & shows</a><a href="/photography/">Photography</a></nav>
+<form class="toolbar" id="tools"><input type="search" id="q" placeholder="Search newsletters" aria-label="Search Newsletters"><select id="cat" aria-label="Category"><option value="">All categories</option><option value="Wonder">Wonder</option><option value="Philosophy">Philosophy</option><option value="Psychology">Psychology</option><option value="Mindset">Mindset</option><option value="World">World</option><option value="Finance">Finance</option><option value="Technology">Technology</option></select></form>
+<p class="count" id="count">21 picks</p>
+<div class="grid" id="grid"><article class="card pick" data-search="the marginalian maria popova" data-cat="Wonder">
+<span class="cat">Wonder</span><h3>The Marginalian</h3>
+<p class="by">Maria Popova</p>
+<div class="go"><a class="about" href="https://www.themarginalian.org" target="_blank" rel="noopener">Read</a></div></article><article class="card pick" data-search="ancient rome live ancient rome live (darius arya)" data-cat="Philosophy">
+<span class="cat">Philosophy</span><h3>Ancient Rome Live</h3>
+<p class="by">Ancient Rome Live (Darius Arya)</p>
+<div class="go"><a class="about" href="https://ancientromelive.org" target="_blank" rel="noopener">Read</a></div></article><article class="card pick" data-search="beyond reason eric porres" data-cat="Philosophy">
+<span class="cat">Philosophy</span><h3>Beyond Reason</h3>
+<p class="by">Eric Porres</p>
+<div class="go"><a class="about" href="https://promptedbyeric.substack.com" target="_blank" rel="noopener">Read</a></div></article><article class="card pick" data-search="contraptions venkatesh rao" data-cat="Philosophy">
+<span class="cat">Philosophy</span><h3>Contraptions</h3>
+<p class="by">Venkatesh Rao</p>
+<div class="go"><a class="about" href="https://contraptions.substack.com" target="_blank" rel="noopener">Read</a></div></article><article class="card pick" data-search="kneeling bus drew austin" data-cat="Philosophy">
+<span class="cat">Philosophy</span><h3>Kneeling Bus</h3>
+<p class="by">Drew Austin</p>
+<div class="go"><a class="about" href="https://kneelingbus.substack.com" target="_blank" rel="noopener">Read</a></div></article><article class="card pick" data-search="the new criterion " data-cat="Philosophy">
+<span class="cat">Philosophy</span><h3>The New Criterion</h3>
+
+<div class="go"><a class="about" href="https://newcriterion.com" target="_blank" rel="noopener">Read</a></div></article><article class="card pick" data-search="farnam street — brain food shane parrish" data-cat="Psychology">
+<span class="cat">Psychology</span><h3>Farnam Street — Brain Food</h3>
+<p class="by">Shane Parrish</p>
+<div class="go"><a class="about" href="https://fs.blog" target="_blank" rel="noopener">Read</a></div></article><article class="card pick" data-search="james clear — 3-2-1 james clear" data-cat="Mindset">
+<span class="cat">Mindset</span><h3>James Clear — 3-2-1</h3>
+<p class="by">James Clear</p>
+<div class="go"><a class="about" href="https://jamesclear.com" target="_blank" rel="noopener">Read</a></div></article><article class="card pick" data-search="ness labs anne-laure le cunff" data-cat="Mindset">
+<span class="cat">Mindset</span><h3>Ness Labs</h3>
+<p class="by">Anne-Laure Le Cunff</p>
+<div class="go"><a class="about" href="https://nesslabs.com" target="_blank" rel="noopener">Read</a></div></article><article class="card pick" data-search="peterson academy " data-cat="Mindset">
+<span class="cat">Mindset</span><h3>Peterson Academy</h3>
+
+<div class="go"><a class="about" href="https://petersonacademy.com" target="_blank" rel="noopener">Read</a></div></article><article class="card pick" data-search="1% better " data-cat="World">
+<span class="cat">World</span><h3>1% Better</h3>
+
+<div class="go"></div></article><article class="card pick" data-search="chinatalk jordan schneider" data-cat="World">
+<span class="cat">World</span><h3>ChinaTalk</h3>
+<p class="by">Jordan Schneider</p>
+<div class="go"><a class="about" href="https://chinatalk.substack.com" target="_blank" rel="noopener">Read</a></div></article><article class="card pick" data-search="ray dalio " data-cat="World">
+<span class="cat">World</span><h3>Ray Dalio</h3>
+
+<div class="go"><a class="about" href="https://raydalio.substack.com" target="_blank" rel="noopener">Read</a></div></article><article class="card pick" data-search="small precautions nils gilman" data-cat="World">
+<span class="cat">World</span><h3>Small Precautions</h3>
+<p class="by">Nils Gilman</p>
+<div class="go"><a class="about" href="https://nilsgilman.substack.com" target="_blank" rel="noopener">Read</a></div></article><article class="card pick" data-search="yougov — the surveyor yougov" data-cat="World">
+<span class="cat">World</span><h3>YouGov — The Surveyor</h3>
+<p class="by">YouGov</p>
+<div class="go"><a class="about" href="https://yougovamerica.substack.com" target="_blank" rel="noopener">Read</a></div></article><article class="card pick" data-search="polymath investor polymath investor" data-cat="Finance">
+<span class="cat">Finance</span><h3>Polymath Investor</h3>
+<p class="by">Polymath Investor</p>
+<div class="go"><a class="about" href="https://polymathinvestor.substack.com" target="_blank" rel="noopener">Read</a></div></article><article class="card pick" data-search="ai blueprint " data-cat="Technology">
+<span class="cat">Technology</span><h3>ai blueprint</h3>
+
+<div class="go"><a class="about" href="https://www.readaiblueprint.com/" target="_blank" rel="noopener">Read</a></div></article><article class="card pick" data-search="ai with allie allie k. miller" data-cat="Technology">
+<span class="cat">Technology</span><h3>AI with ALLIE</h3>
+<p class="by">Allie K. Miller</p>
+<div class="go"><a class="about" href="https://aiwithallie.beehiiv.com" target="_blank" rel="noopener">Read</a></div></article><article class="card pick" data-search="metatrends peter h. diamandis" data-cat="Technology">
+<span class="cat">Technology</span><h3>Metatrends</h3>
+<p class="by">Peter H. Diamandis</p>
+<div class="go"><a class="about" href="https://metatrends.substack.com" target="_blank" rel="noopener">Read</a></div></article><article class="card pick" data-search="openexo " data-cat="Technology">
+<span class="cat">Technology</span><h3>OpenExO</h3>
+
+<div class="go"><a class="about" href="https://openexo.com" target="_blank" rel="noopener">Read</a></div></article><article class="card pick" data-search="the innermost loop dr. alex wissner-gross" data-cat="Technology">
+<span class="cat">Technology</span><h3>The Innermost Loop</h3>
+<p class="by">Dr. Alex Wissner-Gross</p>
+<div class="go"><a class="about" href="https://theinnermostloop.substack.com" target="_blank" rel="noopener">Read</a></div></article></div><p class="empty" id="empty" hidden>No matching picks. Try another title or clear a filter.</p>
+</section></main>
+<script>
+const q=document.getElementById('q'),cat=document.getElementById('cat'),cards=[...document.querySelectorAll('.pick')],count=document.getElementById('count'),empty=document.getElementById('empty');
+const params=new URLSearchParams(location.search); if(params.get('q')) q.value=params.get('q');
+function apply(){const t=q.value.trim().toLowerCase(),c=cat.value;let n=0;cards.forEach(el=>{const ok=(!t||el.dataset.search.includes(t))&&(!c||el.dataset.cat===c);el.style.display=ok?'':'none';if(ok)n++});count.textContent=n+' picks';empty.hidden=n>0}
+q.addEventListener('input',apply);cat.addEventListener('change',apply);apply();
+</script><footer><div class="in"><a href="/team/">Meet the team</a><a href="/terms/">Terms &amp; conditions</a><a href="/privacy/">Privacy</a><span class="copy">© 2026 Olympus OS</span></div></footer></body></html>

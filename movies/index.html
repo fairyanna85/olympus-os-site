@@ -1,0 +1,672 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Films &amp; shows — Olympus OS</title><meta name="description" content="Stories worth discovering.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ctext x='32' y='44' font-size='38' text-anchor='middle' fill='%23a5853c'%3E%E2%9C%A6%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#f7f3ea;--paper2:#efe8d8;--ink:#20242e;--muted:#6f6a5c;--gold:#a5853c;--gold2:#bfa05a;--line:#ddd3bd;--card:#fffdf7}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--paper);color:var(--ink);font-family:Inter,system-ui,sans-serif;font-weight:300;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+header.top{display:flex;justify-content:space-between;align-items:center;padding:20px 32px;border-bottom:1px solid var(--line);max-width:1240px;margin:0 auto}
+.wordmark{font-family:"Cormorant Garamond",Georgia,serif;font-size:22px;letter-spacing:.18em;text-decoration:none;text-transform:uppercase}
+.wordmark .star{color:var(--gold);font-size:15px;vertical-align:3px;margin-right:8px}
+nav.main{display:flex;gap:26px;align-items:center}
+nav.main a{font-size:11px;letter-spacing:.22em;text-transform:uppercase;text-decoration:none;color:var(--muted)}
+nav.main a:hover,nav.main a[aria-current]{color:var(--gold)}
+nav.main a.cta{border:1px solid var(--gold);color:var(--gold);padding:8px 14px}
+main{max-width:1240px;margin:0 auto;padding:0 32px}
+.eyebrow{font-size:11px;letter-spacing:.38em;text-transform:uppercase;color:var(--gold);margin-bottom:18px}
+h1{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;font-size:clamp(2.4rem,6vw,4rem);line-height:1.08}
+h2{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;font-size:clamp(1.7rem,3.4vw,2.4rem);line-height:1.15}
+h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;font-size:1.35rem}
+.sub{font-size:1.02rem;line-height:1.7;color:#3d4150;max-width:560px;margin-top:16px}
+.hero{position:relative;padding:72px 0 56px;overflow:hidden}
+.globe{position:absolute;right:-70px;top:-40px;width:430px;height:430px;opacity:.5;pointer-events:none}
+section{padding:44px 0}
+.grouplabel{font-size:11px;letter-spacing:.32em;text-transform:uppercase;color:var(--muted);margin:34px 0 16px;display:flex;align-items:center;gap:14px}
+.grouplabel:after{content:"";flex:1;height:1px;background:var(--line)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);padding:26px 24px;display:flex;flex-direction:column;gap:10px;min-height:196px}
+.card .icon{width:40px;height:40px;color:var(--gold)}
+.card .icon svg{width:100%;height:100%}
+.card p{font-size:.9rem;line-height:1.6;color:#4a4e5c;flex:1}
+.card button,.card .about{align-self:flex-start;background:none;border:none;border-bottom:1px solid var(--gold);color:var(--gold);font-size:11px;letter-spacing:.2em;text-transform:uppercase;cursor:pointer;padding:2px 0;text-decoration:none}
+dialog{border:1px solid var(--line);background:var(--card);color:var(--ink);max-width:520px;width:calc(100% - 40px);padding:38px 36px;margin:auto}
+dialog::backdrop{background:rgba(24,22,16,.55)}
+dialog h3{margin-bottom:12px}
+dialog p{line-height:1.7;font-size:.95rem;color:#3d4150;margin-bottom:12px}
+dialog .close{margin-top:10px;background:none;border:1px solid var(--gold);color:var(--gold);padding:9px 18px;font-size:11px;letter-spacing:.2em;text-transform:uppercase;cursor:pointer}
+.toolbar{display:flex;gap:12px;flex-wrap:wrap;margin:26px 0 8px}
+.toolbar input,.toolbar select{font:inherit;font-size:.92rem;padding:11px 14px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
+.toolbar input{flex:1;min-width:220px}
+.count{font-size:.85rem;color:var(--muted);letter-spacing:.08em;margin:10px 0 4px}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-top:22px}
+.tabs a{font-size:11px;letter-spacing:.18em;text-transform:uppercase;text-decoration:none;border:1px solid var(--line);padding:8px 13px;color:var(--muted);background:var(--card)}
+.tabs a[aria-current]{border-color:var(--gold);color:var(--gold)}
+.pick{min-height:172px}
+.pick .cat{font-size:10px;letter-spacing:.26em;text-transform:uppercase;color:var(--gold)}
+.pick h3{font-size:1.22rem;line-height:1.25}
+.pick .by{font-size:.88rem;color:var(--muted);line-height:1.5}
+.pick .go{margin-top:auto}
+.medallion{width:64px;height:64px;border:1px solid var(--gold);border-radius:50%;display:flex;align-items:center;justify-content:center;color:var(--gold);flex:none}
+.medallion svg{width:30px;height:30px}
+.person{display:flex;gap:18px;align-items:flex-start}
+.person .who{flex:1}
+.chip{display:inline-block;font-size:10px;letter-spacing:.14em;text-transform:uppercase;border:1px solid var(--line);color:var(--muted);padding:3px 8px;margin-top:2px}
+.provider{font-size:10px;letter-spacing:.26em;text-transform:uppercase;color:var(--gold)}
+.founder{display:flex;gap:30px;align-items:flex-start;flex-wrap:wrap}
+.founder .medallion{width:110px;height:110px}
+.founder .medallion svg{width:52px;height:52px}
+.founder .bio{flex:1;min-width:280px}
+.founder .bio p{line-height:1.75;font-size:.97rem;color:#3d4150;margin-bottom:12px;max-width:640px}
+.socials{display:flex;gap:18px;margin-top:8px}
+.socials a{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);text-decoration:none;border-bottom:1px solid var(--gold);padding-bottom:2px}
+footer{border-top:1px solid var(--line);margin-top:30px}
+footer .in{max-width:1240px;margin:0 auto;padding:22px 32px;display:flex;gap:22px;flex-wrap:wrap;align-items:center;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+footer a{text-decoration:none}footer a:hover{color:var(--gold)}
+footer .copy{margin-left:auto;letter-spacing:.1em}
+.legal p{line-height:1.75;margin-bottom:14px;max-width:680px;color:#3d4150}
+.legal h2{font-size:1.4rem;margin:26px 0 8px}
+.empty{padding:34px 0;color:var(--muted)}
+@media(max-width:640px){header.top,main{padding-left:18px;padding-right:18px}nav.main{gap:14px}nav.main a.cta{display:none}.globe{width:260px;height:260px;right:-90px}}
+</style></head><body><header class="top"><a class="wordmark" href="/"><span class="star">✦</span>Olympus OS</a>
+<nav class="main"><a href="/">Home</a><a href="/team/">Team</a><a href="/picks/" aria-current="page">Picks</a><a class="cta" href="/#ventures">Explore the ventures</a></nav></header><main><section style="padding-top:48px"><p><a href="/picks/" style="color:var(--gold);font-size:11px;letter-spacing:.2em;text-transform:uppercase;text-decoration:none">← All picks</a></p>
+<h1 style="margin-top:18px">Films &amp; shows</h1><p class="sub">Stories worth discovering.</p>
+<nav class="tabs"><a href="/books/">Books</a><a href="/podcasts/">Podcasts</a><a href="/newsletters/">Newsletters</a><a href="/youtube/">YouTube channels</a><a href="/movies/" aria-current="page">Films & shows</a><a href="/photography/">Photography</a></nav>
+<form class="toolbar" id="tools"><input type="search" id="q" placeholder="Search films &amp; shows" aria-label="Search Films &amp; shows"><select id="cat" aria-label="Category"><option value="">All categories</option><option value="Romance">Romance</option><option value="Drama">Drama</option><option value="Comedy">Comedy</option><option value="Fantasy">Fantasy</option><option value="Scifi">Scifi</option><option value="Thriller">Thriller</option><option value="Adventure">Adventure</option><option value="Historical">Historical</option><option value="Musical">Musical</option></select></form>
+<p class="count" id="count">195 picks</p>
+<div class="grid" id="grid"><article class="card pick" data-search="anna karenine (1997) bernard rose" data-cat="Romance">
+<span class="cat">Romance</span><h3>Anna Karenine (1997)</h3>
+<p class="by">Bernard Rose · Film</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/movie/50512-anna-karenina?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="before sunrise (1995) richard linklater" data-cat="Romance">
+<span class="cat">Romance</span><h3>Before Sunrise (1995)</h3>
+<p class="by">Richard Linklater · Film</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/movie/76-before-sunrise?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="before sunset (2004) richard linklater" data-cat="Romance">
+<span class="cat">Romance</span><h3>Before Sunset (2004)</h3>
+<p class="by">Richard Linklater · Film</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/movie/80-before-sunset?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="breakfast at tiffany&#x27;s (1961) blake edwards" data-cat="Romance">
+<span class="cat">Romance</span><h3>Breakfast at Tiffany&#x27;s (1961)</h3>
+<p class="by">Blake Edwards · Film</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/movie/164-breakfast-at-tiffany-s?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="bright star (2009) jane campion" data-cat="Romance">
+<span class="cat">Romance</span><h3>Bright Star (2009)</h3>
+<p class="by">Jane Campion · Film</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/movie/29963-bright-star?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="casablanca (1942) michael curtiz" data-cat="Romance">
+<span class="cat">Romance</span><h3>Casablanca (1942)</h3>
+<p class="by">Michael Curtiz · Film</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/movie/289" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="dangerous beauty (1998) marshall herskovitz" data-cat="Romance">
+<span class="cat">Romance</span><h3>Dangerous Beauty (1998)</h3>
+<p class="by">Marshall Herskovitz · Film</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/movie/8583-dangerous-beauty?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="fanfan (1993) alexandre jardin" data-cat="Romance">
+<span class="cat">Romance</span><h3>Fanfan (1993)</h3>
+<p class="by">Alexandre Jardin · Film</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/movie/38012-fanfan?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="firelight (1997) william nicholson" data-cat="Romance">
+<span class="cat">Romance</span><h3>Firelight (1997)</h3>
+<p class="by">William Nicholson · Film</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/movie/38621-firelight?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="gone with the wind (1939) victor fleming" data-cat="Romance">
+<span class="cat">Romance</span><h3>Gone with the Wind (1939)</h3>
+<p class="by">Victor Fleming · Film</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/movie/770-gone-with-the-wind?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="great expectations (1998) alfonso cuarón" data-cat="Romance">
+<span class="cat">Romance</span><h3>Great Expectations (1998)</h3>
+<p class="by">Alfonso Cuarón · Film</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/movie/9410-great-expectations?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="in love and war (1996) richard attenborough" data-cat="Romance">
+<span class="cat">Romance</span><h3>In Love and War (1996)</h3>
+<p class="by">Richard Attenborough · Film</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/movie/26949-in-love-and-war?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="jane eyre (1996) franco zeffirelli" data-cat="Romance">
+<span class="cat">Romance</span><h3>Jane Eyre (1996)</h3>
+<p class="by">Franco Zeffirelli · Film</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/movie/47333-jane-eyre?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="jerry maguire (1996) cameron crowe" data-cat="Romance">
+<span class="cat">Romance</span><h3>Jerry Maguire (1996)</h3>
+<p class="by">Cameron Crowe · Film</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/movie/9390-jerry-maguire?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="jeux d&#x27;enfants (2003) yann samuell" data-cat="Romance">
+<span class="cat">Romance</span><h3>Jeux d&#x27;enfants (2003)</h3>
+<p class="by">Yann Samuell · Film</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/movie/8424-jeux-d-enfants?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="possession (2002) neil labute" data-cat="Romance">
+<span class="cat">Romance</span><h3>Possession (2002)</h3>
+<p class="by">Neil LaBute · Film</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/movie/30072-possession?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="pride &amp; prejudice (2005) joe wright" data-cat="Romance">
+<span class="cat">Romance</span><h3>Pride &amp; Prejudice (2005)</h3>
+<p class="by">Joe Wright · Film</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/movie/4348-pride-prejudice?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="sanditon (2019) andrew davies" data-cat="Romance">
+<span class="cat">Romance</span><h3>Sanditon (2019)</h3>
+<p class="by">Andrew Davies · Series</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/tv/92875-sanditon?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="sparkhouse (2002) sally wainwright" data-cat="Romance">
+<span class="cat">Romance</span><h3>Sparkhouse (2002)</h3>
+<p class="by">Sally Wainwright · Series</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/tv/6595-sparkhouse?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="you&#x27;ve got mail (1998) nora ephron" data-cat="Romance">
+<span class="cat">Romance</span><h3>You&#x27;ve Got Mail (1998)</h3>
+<p class="by">Nora Ephron · Film</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/movie/9489-you-ve-got-mail?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="a star is born (2018) bradley cooper" data-cat="Drama">
+<span class="cat">Drama</span><h3>A Star Is Born (2018)</h3>
+<p class="by">Bradley Cooper · Film</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/movie/332562-a-star-is-born?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="apollo 13 (1995) ron howard" data-cat="Drama">
+<span class="cat">Drama</span><h3>Apollo 13 (1995)</h3>
+<p class="by">Ron Howard · Film</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/movie/568-apollo-13?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="august rush (2007) kirsten sheridan" data-cat="Drama">
+<span class="cat">Drama</span><h3>August Rush (2007)</h3>
+<p class="by">Kirsten Sheridan · Film</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/movie/5123-august-rush?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="billions (2016) andrew ross sorkin / brian koppelman / david levien" data-cat="Drama">
+<span class="cat">Drama</span><h3>Billions (2016)</h3>
+<p class="by">Andrew Ross Sorkin / Brian Koppelman / David Levien · Series</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/tv/62852-billions?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="catherine the great (1996) john goldsmith / marvin j. chomsky" data-cat="Drama">
+<span class="cat">Drama</span><h3>Catherine the Great (1996)</h3>
+<p class="by">John Goldsmith / Marvin J. Chomsky · Film</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/movie/69931-catherine-the-great?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="copying beethoven (2006) agnieszka holland" data-cat="Drama">
+<span class="cat">Drama</span><h3>Copying Beethoven (2006)</h3>
+<p class="by">Agnieszka Holland · Film</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/movie/1590-copying-beethoven?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="dead poets society (1989) peter weir" data-cat="Drama">
+<span class="cat">Drama</span><h3>Dead Poets Society (1989)</h3>
+<p class="by">Peter Weir · Film</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/movie/207-dead-poets-society?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="farinelli (1994) gérard corbiau" data-cat="Drama">
+<span class="cat">Drama</span><h3>Farinelli (1994)</h3>
+<p class="by">Gérard Corbiau · Film</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/movie/10954-farinelli?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="finding forrester (2000) gus van sant" data-cat="Drama">
+<span class="cat">Drama</span><h3>Finding Forrester (2000)</h3>
+<p class="by">Gus Van Sant · Film</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/movie/711-finding-forrester?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="finding neverland (2004) marc forster" data-cat="Drama">
+<span class="cat">Drama</span><h3>Finding Neverland (2004)</h3>
+<p class="by">Marc Forster · Film</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/movie/866-finding-neverland?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="freedom writers (2007) richard lagravenese" data-cat="Drama">
+<span class="cat">Drama</span><h3>Freedom Writers (2007)</h3>
+<p class="by">Richard LaGravenese · Film</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/movie/1646-freedom-writers?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="gilmore girls (2000) amy sherman-palladino" data-cat="Drama">
+<span class="cat">Drama</span><h3>Gilmore Girls (2000)</h3>
+<p class="by">Amy Sherman-Palladino · Series</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/tv/4586-gilmore-girls?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="good will hunting (1997) gus van sant" data-cat="Drama">
+<span class="cat">Drama</span><h3>Good Will Hunting (1997)</h3>
+<p class="by">Gus Van Sant · Film</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/movie/489-good-will-hunting?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="house of cards (us) (2013) beau willimon" data-cat="Drama">
+<span class="cat">Drama</span><h3>House of Cards (US) (2013)</h3>
+<p class="by">Beau Willimon · Series</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/tv/1425-house-of-cards?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="la gloire de mon père (1990) yves robert" data-cat="Drama">
+<span class="cat">Drama</span><h3>La Gloire de mon Père (1990)</h3>
+<p class="by">Yves Robert · Film</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/movie/12716-la-gloire-de-mon-pere?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="la musique de mon cœur (1999) wes craven" data-cat="Drama">
+<span class="cat">Drama</span><h3>La Musique de mon cœur (1999)</h3>
+<p class="by">Wes Craven · Film</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/movie/26149-music-of-the-heart?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="la vie en rose (2007) olivier dahan" data-cat="Drama">
+<span class="cat">Drama</span><h3>La Vie en Rose (2007)</h3>
+<p class="by">Olivier Dahan · Film</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/movie/1407-la-mome?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="le roi danse (2000) gérard corbiau" data-cat="Drama">
+<span class="cat">Drama</span><h3>Le roi danse (2000)</h3>
+<p class="by">Gérard Corbiau · Film</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/movie/44947-le-roi-danse?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="le théorème de marguerite (2023) anna novion" data-cat="Drama">
+<span class="cat">Drama</span><h3>Le Théorème de Marguerite (2023)</h3>
+<p class="by">Anna Novion · Film</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/movie/960033-le-theoreme-de-marguerite?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="margin call (2011) j. c. chandor" data-cat="Drama">
+<span class="cat">Drama</span><h3>Margin Call (2011)</h3>
+<p class="by">J. C. Chandor · Film</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/movie/50839-margin-call?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="marquise (1997) véra belmont" data-cat="Drama">
+<span class="cat">Drama</span><h3>Marquise (1997)</h3>
+<p class="by">Véra Belmont · Film</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/movie/5144-marquise?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="music of the heart (1999) wes craven" data-cat="Drama">
+<span class="cat">Drama</span><h3>Music of the Heart (1999)</h3>
+<p class="by">Wes Craven · Film</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/movie/26149-music-of-the-heart?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="october road (2007) andré nemec / scott rosenberg" data-cat="Drama">
+<span class="cat">Drama</span><h3>October Road (2007)</h3>
+<p class="by">André Nemec / Scott Rosenberg · Series</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/tv/1255-october-road?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="où es-tu? (2007) miguel courtois" data-cat="Drama">
+<span class="cat">Drama</span><h3>Où es-tu? (2007)</h3>
+<p class="by">Miguel Courtois · Series</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/tv/208080" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="pay it forward (2000) mimi leder" data-cat="Drama">
+<span class="cat">Drama</span><h3>Pay It Forward (2000)</h3>
+<p class="by">Mimi Leder · Film</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/movie/10647-pay-it-forward?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="pirates of silicon valley (1999) martyn burke" data-cat="Drama">
+<span class="cat">Drama</span><h3>Pirates of Silicon Valley (1999)</h3>
+<p class="by">Martyn Burke · Film</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/movie/3293-pirates-of-silicon-valley?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="renaissance: the blood and the beauty (2024) emma frank" data-cat="Drama">
+<span class="cat">Drama</span><h3>Renaissance: The Blood and the Beauty (2024)</h3>
+<p class="by">Emma Frank · Series</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/tv/272490-renaissance-the-blood-and-the-beauty?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="reunion (2005) jon amiel / jon harmon feldman" data-cat="Drama">
+<span class="cat">Drama</span><h3>Reunion (2005)</h3>
+<p class="by">Jon Amiel / Jon Harmon Feldman · Series</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/tv/2366-reunion?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="saving mr. banks (2013) john lee hancock" data-cat="Drama">
+<span class="cat">Drama</span><h3>Saving Mr. Banks (2013)</h3>
+<p class="by">John Lee Hancock · Film</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/movie/140823-saving-mr-banks?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="stage beauty (2004) richard eyre" data-cat="Drama">
+<span class="cat">Drama</span><h3>Stage Beauty (2004)</h3>
+<p class="by">Richard Eyre · Film</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/movie/26108-stage-beauty?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="the making of the mob (2015) stephen david / tim w. kelly" data-cat="Drama">
+<span class="cat">Drama</span><h3>The Making of The Mob (2015)</h3>
+<p class="by">Stephen David / Tim W. Kelly · Series</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/tv/62336-the-making-of-the-mob?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="the man who knew infinity (2016) matt brown" data-cat="Drama">
+<span class="cat">Drama</span><h3>The Man Who Knew Infinity (2016)</h3>
+<p class="by">Matt Brown · Film</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/movie/353326-the-man-who-knew-infinity?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="the music teacher (1988) gérard corbiau" data-cat="Drama">
+<span class="cat">Drama</span><h3>The Music Teacher (1988)</h3>
+<p class="by">Gérard Corbiau · Film</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/movie/58558-le-maitre-de-musique?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="the newsroom (2012) aaron sorkin" data-cat="Drama">
+<span class="cat">Drama</span><h3>The Newsroom (2012)</h3>
+<p class="by">Aaron Sorkin · Series</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/tv/15621-the-newsroom?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="the queen&#x27;s gambit (2020) scott frank / allan scott" data-cat="Drama">
+<span class="cat">Drama</span><h3>The Queen&#x27;s Gambit (2020)</h3>
+<p class="by">Scott Frank / Allan Scott · Series</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/tv/87739-the-queen-s-gambit?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="the social network (2010) david fincher" data-cat="Drama">
+<span class="cat">Drama</span><h3>The Social Network (2010)</h3>
+<p class="by">David Fincher · Film</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/movie/37799-the-social-network?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="the theory of everything (2014) james marsh" data-cat="Drama">
+<span class="cat">Drama</span><h3>The Theory of Everything (2014)</h3>
+<p class="by">James Marsh · Film</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/movie/266856-the-theory-of-everything?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="the truman show (1998) peter weir" data-cat="Drama">
+<span class="cat">Drama</span><h3>The Truman Show (1998)</h3>
+<p class="by">Peter Weir · Film</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/movie/37165-the-truman-show?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="the west wing (no year shown) aaron sorkin" data-cat="Drama">
+<span class="cat">Drama</span><h3>The West Wing (no year shown)</h3>
+<p class="by">Aaron Sorkin · Series</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/tv/688-the-west-wing?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="too big to fail (2011) curtis hanson" data-cat="Drama">
+<span class="cat">Drama</span><h3>Too Big to Fail (2011)</h3>
+<p class="by">Curtis Hanson · Film</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/movie/65034-too-big-to-fail?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="avez-vous déjà vu..? (2006) pierre-alain bloch" data-cat="Comedy">
+<span class="cat">Comedy</span><h3>Avez-vous déjà vu..? (2006)</h3>
+<p class="by">Pierre-Alain Bloch · Series</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/tv/100926-avez-vous-deja-vu?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="black books (2000) dylan moran / graham linehan" data-cat="Comedy">
+<span class="cat">Comedy</span><h3>Black Books (2000)</h3>
+<p class="by">Dylan Moran / Graham Linehan · Series</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/tv/903-black-books?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="doucement les basses (1971) jacques deray" data-cat="Comedy">
+<span class="cat">Comedy</span><h3>Doucement les basses (1971)</h3>
+<p class="by">Jacques Deray · Film</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/movie/289794-doucement-les-basses?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="explaining the pandemic to my past self (2020) julie nolke" data-cat="Comedy">
+<span class="cat">Comedy</span><h3>Explaining the Pandemic to My Past Self (2020)</h3>
+<p class="by">Julie Nolke · Series</p>
+<div class="go"><a class="about" href="https://www.youtube.com/watch?v=Ms7capx4Cb8" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="idiocracy (2006) mike judge" data-cat="Comedy">
+<span class="cat">Comedy</span><h3>Idiocracy (2006)</h3>
+<p class="by">Mike Judge · Film</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/movie/7512-idiocracy?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="it takes two (1995) andy tennant" data-cat="Comedy">
+<span class="cat">Comedy</span><h3>It Takes Two (1995)</h3>
+<p class="by">Andy Tennant · Film</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/movie/33689-it-takes-two?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="la chanson du dimanche (2011) alexandre castagnetti / clément marchand" data-cat="Comedy">
+<span class="cat">Comedy</span><h3>La chanson du dimanche (2011)</h3>
+<p class="by">Alexandre Castagnetti / Clément Marchand · Series</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/tv/104928" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="la chèvre (1981) francis veber" data-cat="Comedy">
+<span class="cat">Comedy</span><h3>La Chèvre (1981)</h3>
+<p class="by">Francis Veber · Film</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/movie/19123-la-ch-vre?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="le corniaud (1965) gérard oury" data-cat="Comedy">
+<span class="cat">Comedy</span><h3>Le Corniaud (1965)</h3>
+<p class="by">Gérard Oury · Film</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/movie/25866-le-corniaud?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="le dîner de cons (1998) francis veber" data-cat="Comedy">
+<span class="cat">Comedy</span><h3>Le Dîner de cons (1998)</h3>
+<p class="by">Francis Veber · Film</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/movie/9421-le-diner-de-cons?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="le mariage du siècle (1985) philippe galland" data-cat="Comedy">
+<span class="cat">Comedy</span><h3>Le Mariage du siècle (1985)</h3>
+<p class="by">Philippe Galland · Film</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/movie/80336-le-mariage-du-siecle?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="les visiteurs (1993) jean-marie poiré" data-cat="Comedy">
+<span class="cat">Comedy</span><h3>Les Visiteurs (1993)</h3>
+<p class="by">Jean-Marie Poiré · Film</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/movie/11687-les-visiteurs?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="look who&#x27;s talking (1989) amy heckerling" data-cat="Comedy">
+<span class="cat">Comedy</span><h3>Look Who&#x27;s Talking (1989)</h3>
+<p class="by">Amy Heckerling · Film</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/movie/9494-look-who-s-talking?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="sister act (1992) emile ardolino" data-cat="Comedy">
+<span class="cat">Comedy</span><h3>Sister Act (1992)</h3>
+<p class="by">Emile Ardolino · Film</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/movie/2005-sister-act?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="étoile (2025) amy sherman-palladino / daniel palladino" data-cat="Comedy">
+<span class="cat">Comedy</span><h3>Étoile (2025)</h3>
+<p class="by">Amy Sherman-Palladino / Daniel Palladino · Series</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/tv/225383-etoile?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="a discovery of witches (2018) kate brooke" data-cat="Fantasy">
+<span class="cat">Fantasy</span><h3>A Discovery of Witches (2018)</h3>
+<p class="by">Kate Brooke · Series</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/tv/77236-a-discovery-of-witches?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="always (1989) steven spielberg" data-cat="Fantasy">
+<span class="cat">Fantasy</span><h3>Always (1989)</h3>
+<p class="by">Steven Spielberg · Film</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/movie/11352" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="big fish (2003) tim burton" data-cat="Fantasy">
+<span class="cat">Fantasy</span><h3>Big Fish (2003)</h3>
+<p class="by">Tim Burton · Film</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/movie/587-big-fish?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="dragonfly (2002) tom shadyac" data-cat="Fantasy">
+<span class="cat">Fantasy</span><h3>Dragonfly (2002)</h3>
+<p class="by">Tom Shadyac · Film</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/movie/10052-dragonfly?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="edward scissorhands (1990) tim burton" data-cat="Fantasy">
+<span class="cat">Fantasy</span><h3>Edward Scissorhands (1990)</h3>
+<p class="by">Tim Burton · Film</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/movie/162-edward-scissorhands?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="forever (2014) (2014) matthew miller" data-cat="Fantasy">
+<span class="cat">Fantasy</span><h3>Forever (2014) (2014)</h3>
+<p class="by">Matthew Miller · Series</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/tv/60726-forever?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="game of thrones (2011) david benioff / d.b. weiss" data-cat="Fantasy">
+<span class="cat">Fantasy</span><h3>Game of Thrones (2011)</h3>
+<p class="by">David Benioff / D.B. Weiss · Series</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/tv/1399-game-of-thrones?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="ghost (1990) jerry zucker" data-cat="Fantasy">
+<span class="cat">Fantasy</span><h3>Ghost (1990)</h3>
+<p class="by">Jerry Zucker · Film</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/movie/251-ghost?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="hook (1991) steven spielberg" data-cat="Fantasy">
+<span class="cat">Fantasy</span><h3>Hook (1991)</h3>
+<p class="by">Steven Spielberg · Film</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/movie/879-hook?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="just like heaven (2005) mark waters" data-cat="Fantasy">
+<span class="cat">Fantasy</span><h3>Just Like Heaven (2005)</h3>
+<p class="by">Mark Waters · Film</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/movie/9007-just-like-heaven?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="le petit poucet (1972) michel boisrond" data-cat="Fantasy">
+<span class="cat">Fantasy</span><h3>Le Petit Poucet (1972)</h3>
+<p class="by">Michel Boisrond · Film</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/movie/77865-le-petit-poucet?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="le visiteur du futur (2009) françois descraques" data-cat="Fantasy">
+<span class="cat">Fantasy</span><h3>Le Visiteur du Futur (2009)</h3>
+<p class="by">François Descraques · Series</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/tv/60013-le-visiteur-du-futur?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="mary poppins (1964) robert stevenson" data-cat="Fantasy">
+<span class="cat">Fantasy</span><h3>Mary Poppins (1964)</h3>
+<p class="by">Robert Stevenson · Film</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/movie/433-mary-poppins?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="peau d&#x27;âne (1970) jacques demy" data-cat="Fantasy">
+<span class="cat">Fantasy</span><h3>Peau d&#x27;âne (1970)</h3>
+<p class="by">Jacques Demy · Film</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/movie/5590" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="pushing daisies (2007) bryan fuller" data-cat="Fantasy">
+<span class="cat">Fantasy</span><h3>Pushing Daisies (2007)</h3>
+<p class="by">Bryan Fuller · Series</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/tv/5639-pushing-daisies?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="snow white (1987) michael berz" data-cat="Fantasy">
+<span class="cat">Fantasy</span><h3>Snow White (1987)</h3>
+<p class="by">Michael Berz · Film</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/movie/59075" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="the boy, the mole, the fox and the horse (2022) peter baynton; charlie mackesy" data-cat="Fantasy">
+<span class="cat">Fantasy</span><h3>The Boy, the Mole, the Fox and the Horse (2022)</h3>
+<p class="by">Peter Baynton; Charlie Mackesy · Film</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/movie/995133-the-boy-the-mole-the-fox-and-the-horse?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="the legend of bagger vance (2000) robert redford" data-cat="Fantasy">
+<span class="cat">Fantasy</span><h3>The Legend of Bagger Vance (2000)</h3>
+<p class="by">Robert Redford · Film</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/movie/4958-the-legend-of-bagger-vance?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="the neverending story (1984) wolfgang petersen" data-cat="Fantasy">
+<span class="cat">Fantasy</span><h3>The NeverEnding Story (1984)</h3>
+<p class="by">Wolfgang Petersen · Film</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/movie/34584-die-unendliche-geschichte?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="the princess bride (1987) rob reiner" data-cat="Fantasy">
+<span class="cat">Fantasy</span><h3>The Princess Bride (1987)</h3>
+<p class="by">Rob Reiner · Film</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/movie/2493-the-princess-bride?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="what dreams may come (1998) vincent ward" data-cat="Fantasy">
+<span class="cat">Fantasy</span><h3>What Dreams May Come (1998)</h3>
+<p class="by">Vincent Ward · Film</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/movie/12159-what-dreams-may-come?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="atlas shrugged: who is john galt? (2014) j. james manera" data-cat="Scifi">
+<span class="cat">Scifi</span><h3>Atlas Shrugged: Who Is John Galt? (2014)</h3>
+<p class="by">J. James Manera · Film</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/movie/199933-atlas-shrugged-part-iii?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="avatar (2009) james cameron" data-cat="Scifi">
+<span class="cat">Scifi</span><h3>Avatar (2009)</h3>
+<p class="by">James Cameron · Film</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/movie/19995-avatar?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="back to the future (1985) robert zemeckis" data-cat="Scifi">
+<span class="cat">Scifi</span><h3>Back to the Future (1985)</h3>
+<p class="by">Robert Zemeckis · Film</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/movie/105-back-to-the-future?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="battlestar galactica (2003) (2004) glen a. larson / ronald d. moore" data-cat="Scifi">
+<span class="cat">Scifi</span><h3>Battlestar Galactica (2003) (2004)</h3>
+<p class="by">Glen A. Larson / Ronald D. Moore · Series</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/tv/1972-battlestar-galactica?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="close encounters of the third kind (1977) steven spielberg" data-cat="Scifi">
+<span class="cat">Scifi</span><h3>Close Encounters of the Third Kind (1977)</h3>
+<p class="by">Steven Spielberg · Film</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/movie/840-close-encounters-of-the-third-kind?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="cloud atlas (2012) lilly wachowski / lana wachowski / tom tykwer" data-cat="Scifi">
+<span class="cat">Scifi</span><h3>Cloud Atlas (2012)</h3>
+<p class="by">Lilly Wachowski / Lana Wachowski / Tom Tykwer · Film</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/movie/83542-cloud-atlas?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="cocoon (1985) ron howard" data-cat="Scifi">
+<span class="cat">Scifi</span><h3>Cocoon (1985)</h3>
+<p class="by">Ron Howard · Film</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/movie/10328-cocoon?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="contact (1997) robert zemeckis" data-cat="Scifi">
+<span class="cat">Scifi</span><h3>Contact (1997)</h3>
+<p class="by">Robert Zemeckis · Film</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/movie/686-contact?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="dollhouse (2009) joss whedon" data-cat="Scifi">
+<span class="cat">Scifi</span><h3>Dollhouse (2009)</h3>
+<p class="by">Joss Whedon · Series</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/tv/14956-dollhouse?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="e.t. (1982) steven spielberg" data-cat="Scifi">
+<span class="cat">Scifi</span><h3>E.T. (1982)</h3>
+<p class="by">Steven Spielberg · Film</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/movie/601-e-t-the-extra-terrestrial?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="eternal sunshine of the spotless mind (2004) michel gondry" data-cat="Scifi">
+<span class="cat">Scifi</span><h3>Eternal Sunshine of the Spotless Mind (2004)</h3>
+<p class="by">Michel Gondry · Film</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/movie/38-eternal-sunshine-of-the-spotless-mind?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="eureka (2006) jaime paglia / andrew cosby" data-cat="Scifi">
+<span class="cat">Scifi</span><h3>Eureka (2006)</h3>
+<p class="by">Jaime Paglia / Andrew Cosby · Series</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/tv/4620-eureka?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="flashforward (2009) david s. goyer / brannon braga" data-cat="Scifi">
+<span class="cat">Scifi</span><h3>FlashForward (2009)</h3>
+<p class="by">David S. Goyer / Brannon Braga · Series</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/tv/19092-flashforward?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="gattaca (1997) andrew niccol" data-cat="Scifi">
+<span class="cat">Scifi</span><h3>Gattaca (1997)</h3>
+<p class="by">Andrew Niccol · Film</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/movie/782-gattaca?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="gravity (2013) alfonso cuarón" data-cat="Scifi">
+<span class="cat">Scifi</span><h3>Gravity (2013)</h3>
+<p class="by">Alfonso Cuarón · Film</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/movie/49047-gravity?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="her (2013) spike jonze" data-cat="Scifi">
+<span class="cat">Scifi</span><h3>Her (2013)</h3>
+<p class="by">Spike Jonze · Film</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/movie/152601-her?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="in time (2011) andrew niccol" data-cat="Scifi">
+<span class="cat">Scifi</span><h3>In Time (2011)</h3>
+<p class="by">Andrew Niccol · Film</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/movie/49530-in-time?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="inception (2010) christopher nolan" data-cat="Scifi">
+<span class="cat">Scifi</span><h3>Inception (2010)</h3>
+<p class="by">Christopher Nolan · Film</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/movie/27205-inception?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="interstellar (2014) christopher nolan" data-cat="Scifi">
+<span class="cat">Scifi</span><h3>Interstellar (2014)</h3>
+<p class="by">Christopher Nolan · Film</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/movie/157336-interstellar?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="limitless (2011) neil burger" data-cat="Scifi">
+<span class="cat">Scifi</span><h3>Limitless (2011)</h3>
+<p class="by">Neil Burger · Film</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/movie/51876-limitless?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="mr. nobody (2009) jaco van dormael" data-cat="Scifi">
+<span class="cat">Scifi</span><h3>Mr. Nobody (2009)</h3>
+<p class="by">Jaco Van Dormael · Film</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/movie/31011" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="orphan black (2013) graeme manson / john fawcett" data-cat="Scifi">
+<span class="cat">Scifi</span><h3>Orphan Black (2013)</h3>
+<p class="by">Graeme Manson / John Fawcett · Series</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/tv/56296-orphan-black?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="star wars: episode vi - return of the jedi (1983) richard marquand" data-cat="Scifi">
+<span class="cat">Scifi</span><h3>Star Wars: Episode VI - Return of the Jedi (1983)</h3>
+<p class="by">Richard Marquand · Film</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/movie/1892-return-of-the-jedi?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="the abyss (1989) james cameron" data-cat="Scifi">
+<span class="cat">Scifi</span><h3>The Abyss (1989)</h3>
+<p class="by">James Cameron · Film</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/movie/2756-the-abyss?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="the butterfly effect (2004) eric bress / j. mackye gruber" data-cat="Scifi">
+<span class="cat">Scifi</span><h3>The Butterfly Effect (2004)</h3>
+<p class="by">Eric Bress / J. Mackye Gruber · Film</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/movie/1954-the-butterfly-effect?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="the matrix (1999) lana wachowski; lilly wachowski" data-cat="Scifi">
+<span class="cat">Scifi</span><h3>The Matrix (1999)</h3>
+<p class="by">Lana Wachowski; Lilly Wachowski · Film</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/movie/603-the-matrix?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="the one (2021) (2021) howard overman" data-cat="Scifi">
+<span class="cat">Scifi</span><h3>The One (2021) (2021)</h3>
+<p class="by">Howard Overman · Series</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/tv/119284-the-one?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="the time traveler&#x27;s wife (2022) steven moffat" data-cat="Scifi">
+<span class="cat">Scifi</span><h3>The Time Traveler&#x27;s Wife (2022)</h3>
+<p class="by">Steven Moffat · Series</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/tv/81322-the-time-traveler-s-wife?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="21 (2008) robert luketic" data-cat="Thriller">
+<span class="cat">Thriller</span><h3>21 (2008)</h3>
+<p class="by">Robert Luketic · Film</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/movie/8065" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="alias (2001) j.j. abrams" data-cat="Thriller">
+<span class="cat">Thriller</span><h3>Alias (2001)</h3>
+<p class="by">J.J. Abrams · Series</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/tv/2046-alias?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="antitrust (2001) peter howitt" data-cat="Thriller">
+<span class="cat">Thriller</span><h3>Antitrust (2001)</h3>
+<p class="by">Peter Howitt · Film</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/movie/9989-antitrust?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="black doves (2024) joe barton" data-cat="Thriller">
+<span class="cat">Thriller</span><h3>Black Doves (2024)</h3>
+<p class="by">Joe Barton · Series</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/tv/225385-black-doves?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="citizenfour (2014) laura poitras" data-cat="Thriller">
+<span class="cat">Thriller</span><h3>Citizenfour (2014)</h3>
+<p class="by">Laura Poitras · Film</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/movie/293310-citizenfour?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="condor (2018) jason smilovic / todd katzberg / ken robinson" data-cat="Thriller">
+<span class="cat">Thriller</span><h3>Condor (2018)</h3>
+<p class="by">Jason Smilovic / Todd Katzberg / Ken Robinson · Series</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/tv/71146-condor?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="crisis (2014) rand ravich" data-cat="Thriller">
+<span class="cat">Thriller</span><h3>Crisis (2014)</h3>
+<p class="by">Rand Ravich · Series</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/tv/50558-crisis?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="entrapment (1999) jon amiel" data-cat="Thriller">
+<span class="cat">Thriller</span><h3>Entrapment (1999)</h3>
+<p class="by">Jon Amiel · Film</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/movie/1844-entrapment?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="equilibrium (2002) kurt wimmer" data-cat="Thriller">
+<span class="cat">Thriller</span><h3>Equilibrium (2002)</h3>
+<p class="by">Kurt Wimmer · Film</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/movie/7299-equilibrium?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="focus (2015) glenn ficarra / john requa" data-cat="Thriller">
+<span class="cat">Thriller</span><h3>Focus (2015)</h3>
+<p class="by">Glenn Ficarra / John Requa · Film</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/movie/256591-focus?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="gilda (1946) charles vidor" data-cat="Thriller">
+<span class="cat">Thriller</span><h3>Gilda (1946)</h3>
+<p class="by">Charles Vidor · Film</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/movie/3767-gilda?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="jason bourne (2016) paul greengrass" data-cat="Thriller">
+<span class="cat">Thriller</span><h3>Jason Bourne (2016)</h3>
+<p class="by">Paul Greengrass · Film</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/movie/324668-jason-bourne?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="jfk (1991) oliver stone" data-cat="Thriller">
+<span class="cat">Thriller</span><h3>JFK (1991)</h3>
+<p class="by">Oliver Stone · Film</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/movie/820-jfk?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="leverage (2008) john rogers / chris downey" data-cat="Thriller">
+<span class="cat">Thriller</span><h3>Leverage (2008)</h3>
+<p class="by">John Rogers / Chris Downey · Series</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/tv/7482-leverage?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="léon: the professional (1994) luc besson" data-cat="Thriller">
+<span class="cat">Thriller</span><h3>Léon: The Professional (1994)</h3>
+<p class="by">Luc Besson · Film</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/movie/101-leon?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="mission: impossible (1996) brian de palma" data-cat="Thriller">
+<span class="cat">Thriller</span><h3>Mission: Impossible (1996)</h3>
+<p class="by">Brian De Palma · Film</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/movie/954-mission-impossible?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="now you see me (2013) louis leterrier" data-cat="Thriller">
+<span class="cat">Thriller</span><h3>Now You See Me (2013)</h3>
+<p class="by">Louis Leterrier · Film</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/movie/75656-now-you-see-me?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="ocean&#x27;s eleven (2001) steven soderbergh" data-cat="Thriller">
+<span class="cat">Thriller</span><h3>Ocean&#x27;s Eleven (2001)</h3>
+<p class="by">Steven Soderbergh · Film</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/movie/161-ocean-s-eleven?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="original sin (2001) michael cristofer" data-cat="Thriller">
+<span class="cat">Thriller</span><h3>Original Sin (2001)</h3>
+<p class="by">Michael Cristofer · Film</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/movie/2057-original-sin?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="prison break (2005) paul t. scheuring" data-cat="Thriller">
+<span class="cat">Thriller</span><h3>Prison Break (2005)</h3>
+<p class="by">Paul T. Scheuring · Series</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/tv/2288-prison-break?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="profit (1996) john mcnamara / david greenwalt" data-cat="Thriller">
+<span class="cat">Thriller</span><h3>Profit (1996)</h3>
+<p class="by">John McNamara / David Greenwalt · Series</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/tv/623-profit?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="ringer (2011) eric charmelo / nicole snyder" data-cat="Thriller">
+<span class="cat">Thriller</span><h3>Ringer (2011)</h3>
+<p class="by">Eric Charmelo / Nicole Snyder · Series</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/tv/35341-ringer?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="scandal (2012) (2012) shonda rhimes" data-cat="Thriller">
+<span class="cat">Thriller</span><h3>Scandal (2012) (2012)</h3>
+<p class="by">Shonda Rhimes · Series</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/tv/39269-scandal?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="state of play (2003) paul abbott" data-cat="Thriller">
+<span class="cat">Thriller</span><h3>State of Play (2003)</h3>
+<p class="by">Paul Abbott · Series</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/tv/4043-state-of-play?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="state of play (2009) kevin macdonald" data-cat="Thriller">
+<span class="cat">Thriller</span><h3>State of Play (2009)</h3>
+<p class="by">Kevin Macdonald · Film</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/movie/16995-state-of-play?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="the ides of march (2011) george clooney" data-cat="Thriller">
+<span class="cat">Thriller</span><h3>The Ides of March (2011)</h3>
+<p class="by">George Clooney · Film</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/movie/10316-the-ides-of-march?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="the illusionist (2006) neil burger" data-cat="Thriller">
+<span class="cat">Thriller</span><h3>The Illusionist (2006)</h3>
+<p class="by">Neil Burger · Film</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/movie/1491-the-illusionist?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="the nine (2006) hank steinberg / k.j. steinberg" data-cat="Thriller">
+<span class="cat">Thriller</span><h3>The Nine (2006)</h3>
+<p class="by">Hank Steinberg / K.J. Steinberg · Series</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/tv/337-the-nine?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="the prestige (2006) christopher nolan" data-cat="Thriller">
+<span class="cat">Thriller</span><h3>The Prestige (2006)</h3>
+<p class="by">Christopher Nolan · Film</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/movie/1124-the-prestige?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="the recruit (2003) roger donaldson" data-cat="Thriller">
+<span class="cat">Thriller</span><h3>The Recruit (2003)</h3>
+<p class="by">Roger Donaldson · Film</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/movie/1647" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="traveler (2007) david digilio" data-cat="Thriller">
+<span class="cat">Thriller</span><h3>Traveler (2007)</h3>
+<p class="by">David DiGilio · Series</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/tv/1945-traveler?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="a knight&#x27;s tale (2001) brian helgeland" data-cat="Adventure">
+<span class="cat">Adventure</span><h3>A Knight&#x27;s Tale (2001)</h3>
+<p class="by">Brian Helgeland · Film</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/movie/9476-a-knight-s-tale?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="american outlaws (2001) les mayfield" data-cat="Adventure">
+<span class="cat">Adventure</span><h3>American Outlaws (2001)</h3>
+<p class="by">Les Mayfield · Film</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/movie/13496-american-outlaws?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="clash of the titans (1981) desmond davis" data-cat="Adventure">
+<span class="cat">Adventure</span><h3>Clash of the Titans (1981)</h3>
+<p class="by">Desmond Davis · Film</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/movie/10323-clash-of-the-titans?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="gladiator (2000) ridley scott" data-cat="Adventure">
+<span class="cat">Adventure</span><h3>Gladiator (2000)</h3>
+<p class="by">Ridley Scott · Film</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/movie/98-gladiator?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="house of flying daggers (2004) zhang yimou" data-cat="Adventure">
+<span class="cat">Adventure</span><h3>House of Flying Daggers (2004)</h3>
+<p class="by">Zhang Yimou · Film</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/movie/9550?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="indiana jones and the last crusade (1989) steven spielberg" data-cat="Adventure">
+<span class="cat">Adventure</span><h3>Indiana Jones and the Last Crusade (1989)</h3>
+<p class="by">Steven Spielberg · Film</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/movie/89-indiana-jones-and-the-last-crusade?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="knights of the round table (1953) richard thorpe" data-cat="Adventure">
+<span class="cat">Adventure</span><h3>Knights of the Round Table (1953)</h3>
+<p class="by">Richard Thorpe · Film</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/movie/19957-knights-of-the-round-table?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="lost (2004) j.j. abrams / damon lindelof / jeffrey lieber" data-cat="Adventure">
+<span class="cat">Adventure</span><h3>Lost (2004)</h3>
+<p class="by">J.J. Abrams / Damon Lindelof / Jeffrey Lieber · Series</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/tv/4607-lost?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="on guard (1997) philippe de broca" data-cat="Adventure">
+<span class="cat">Adventure</span><h3>On Guard (1997)</h3>
+<p class="by">Philippe de Broca · Film</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/movie/40815-le-bossu?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="robin hood: prince of thieves (1991) kevin reynolds" data-cat="Adventure">
+<span class="cat">Adventure</span><h3>Robin Hood: Prince of Thieves (1991)</h3>
+<p class="by">Kevin Reynolds · Film</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/movie/8367-robin-hood-prince-of-thieves?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="the big blue (1988) luc besson" data-cat="Adventure">
+<span class="cat">Adventure</span><h3>The Big Blue (1988)</h3>
+<p class="by">Luc Besson · Film</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/movie/175-le-grand-bleu?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="the count of monte cristo (2002) kevin reynolds" data-cat="Adventure">
+<span class="cat">Adventure</span><h3>The Count of Monte Cristo (2002)</h3>
+<p class="by">Kevin Reynolds · Film</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/movie/11362" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="the count of monte cristo (2024) (2024) bille august" data-cat="Adventure">
+<span class="cat">Adventure</span><h3>The Count of Monte Cristo (2024) (2024)</h3>
+<p class="by">Bille August · Series</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/tv/240456" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="the last templar (2009) paolo barzman" data-cat="Adventure">
+<span class="cat">Adventure</span><h3>The Last Templar (2009)</h3>
+<p class="by">Paolo Barzman · Series</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/tv/31760-the-last-templar?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="the man in the iron mask (1998) randall wallace" data-cat="Adventure">
+<span class="cat">Adventure</span><h3>The Man in the Iron Mask (1998)</h3>
+<p class="by">Randall Wallace · Film</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/movie/9313-the-man-in-the-iron-mask?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="top gun (1986) tony scott" data-cat="Adventure">
+<span class="cat">Adventure</span><h3>Top Gun (1986)</h3>
+<p class="by">Tony Scott · Film</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/movie/744-top-gun?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="twister (1996) jan de bont" data-cat="Adventure">
+<span class="cat">Adventure</span><h3>Twister (1996)</h3>
+<p class="by">Jan de Bont · Film</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/movie/664-twister?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="alexander (2004) oliver stone" data-cat="Historical">
+<span class="cat">Historical</span><h3>Alexander (2004)</h3>
+<p class="by">Oliver Stone · Film</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/movie/1966-alexander?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="barry lyndon (1975) stanley kubrick" data-cat="Historical">
+<span class="cat">Historical</span><h3>Barry Lyndon (1975)</h3>
+<p class="by">Stanley Kubrick · Film</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/movie/3175-barry-lyndon?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="ben-hur (1959) william wyler" data-cat="Historical">
+<span class="cat">Historical</span><h3>Ben-Hur (1959)</h3>
+<p class="by">William Wyler · Film</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/movie/665-ben-hur?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="bobby (2006) emilio estevez" data-cat="Historical">
+<span class="cat">Historical</span><h3>Bobby (2006)</h3>
+<p class="by">Emilio Estevez · Film</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/movie/10741-bobby?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="braveheart (1995) mel gibson" data-cat="Historical">
+<span class="cat">Historical</span><h3>Braveheart (1995)</h3>
+<p class="by">Mel Gibson · Film</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/movie/197-braveheart?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="brexit (2019) toby haynes" data-cat="Historical">
+<span class="cat">Historical</span><h3>Brexit (2019)</h3>
+<p class="by">Toby Haynes · Film</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/movie/536176-brexit-the-uncivil-war?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="charlemagne, le prince à cheval (1993) clive donner" data-cat="Historical">
+<span class="cat">Historical</span><h3>Charlemagne, le prince à cheval (1993)</h3>
+<p class="by">Clive Donner · Series</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/tv/35524" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="cleopatra (1963) joseph l. mankiewicz" data-cat="Historical">
+<span class="cat">Historical</span><h3>Cleopatra (1963)</h3>
+<p class="by">Joseph L. Mankiewicz · Film</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/movie/8095-cleopatra?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="downton abbey (2010) julian fellowes" data-cat="Historical">
+<span class="cat">Historical</span><h3>Downton Abbey (2010)</h3>
+<p class="by">Julian Fellowes · Series</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/tv/33907-downton-abbey?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="la guerre des trônes, la véritable histoire de l&#x27;europe (2017) vanessa pontet / alain brunard" data-cat="Historical">
+<span class="cat">Historical</span><h3>La Guerre des trônes, la véritable histoire de l&#x27;Europe (2017)</h3>
+<p class="by">Vanessa Pontet / Alain Brunard · Series</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/tv/76016-la-guerre-des-trones-la-veritable-histoire-de-l-europe?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="reign (2013) (2013) laurie mccarthy / stephanie sengupta" data-cat="Historical">
+<span class="cat">Historical</span><h3>Reign (2013) (2013)</h3>
+<p class="by">Laurie McCarthy / Stephanie Sengupta · Series</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/tv/48865-reign?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="rome (2005) john milius / bruno heller / william j. macdonald" data-cat="Historical">
+<span class="cat">Historical</span><h3>Rome (2005)</h3>
+<p class="by">John Milius / Bruno Heller / William J. MacDonald · Series</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/tv/1891-rome?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="the empress (2022) katharina eyssen" data-cat="Historical">
+<span class="cat">Historical</span><h3>The Empress (2022)</h3>
+<p class="by">Katharina Eyssen · Series</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/tv/131488-die-kaiserin?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="the imitation game (2014) morten tyldum" data-cat="Historical">
+<span class="cat">Historical</span><h3>The Imitation Game (2014)</h3>
+<p class="by">Morten Tyldum · Film</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/movie/205596-the-imitation-game?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="the magnificent century (2011) timur savcı" data-cat="Historical">
+<span class="cat">Historical</span><h3>The Magnificent Century (2011)</h3>
+<p class="by">Timur Savcı · Series</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/tv/34899-muhtesem-yuzyil?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="the white queen (2013) emma frost; based on philippa gregory" data-cat="Historical">
+<span class="cat">Historical</span><h3>The White Queen (2013)</h3>
+<p class="by">Emma Frost; based on Philippa Gregory · Series</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/tv/57092-the-white-queen?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="troy (2004) wolfgang petersen" data-cat="Historical">
+<span class="cat">Historical</span><h3>Troy (2004)</h3>
+<p class="by">Wolfgang Petersen · Film</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/movie/652-troy?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="fantasia (1940) samuel armstrong / james algar / bill roberts / paul satterfield / hamilton luske / jim handley" data-cat="Musical">
+<span class="cat">Musical</span><h3>Fantasia (1940)</h3>
+<p class="by">Samuel Armstrong / James Algar / Bill Roberts / Paul Satterfield / Hamilton Luske / Jim Handley · Film</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/movie/756-fantasia?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="hadestown: the musical (2026) brett sullivan" data-cat="Musical">
+<span class="cat">Musical</span><h3>Hadestown: The Musical (2026)</h3>
+<p class="by">Brett Sullivan · Film</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/movie/1439808-hadestown-the-musical?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="mamma mia! (2008) phyllida lloyd" data-cat="Musical">
+<span class="cat">Musical</span><h3>Mamma Mia! (2008)</h3>
+<p class="by">Phyllida Lloyd · Film</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/movie/11631-mamma-mia?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="opéra imaginaire (1993) pascal roulin and collaborators" data-cat="Musical">
+<span class="cat">Musical</span><h3>Opéra imaginaire (1993)</h3>
+<p class="by">Pascal Roulin and collaborators · Film</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/movie/79490" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="the phantom of the opera (2004) joel schumacher" data-cat="Musical">
+<span class="cat">Musical</span><h3>The Phantom of the Opera (2004)</h3>
+<p class="by">Joel Schumacher · Film</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/movie/9833-the-phantom-of-the-opera?language=en-US" target="_blank" rel="noopener">Details</a></div></article><article class="card pick" data-search="the phantom of the opera at the royal albert hall (2011) laurence connor / nick morris" data-cat="Musical">
+<span class="cat">Musical</span><h3>The Phantom of the Opera at the Royal Albert Hall (2011)</h3>
+<p class="by">Laurence Connor / Nick Morris · Film</p>
+<div class="go"><a class="about" href="https://www.themoviedb.org/movie/76115-the-phantom-of-the-opera-at-the-royal-albert-hall?language=en-US" target="_blank" rel="noopener">Details</a></div></article></div><p class="empty" id="empty" hidden>No matching picks. Try another title or clear a filter.</p>
+</section></main>
+<script>
+const q=document.getElementById('q'),cat=document.getElementById('cat'),cards=[...document.querySelectorAll('.pick')],count=document.getElementById('count'),empty=document.getElementById('empty');
+const params=new URLSearchParams(location.search); if(params.get('q')) q.value=params.get('q');
+function apply(){const t=q.value.trim().toLowerCase(),c=cat.value;let n=0;cards.forEach(el=>{const ok=(!t||el.dataset.search.includes(t))&&(!c||el.dataset.cat===c);el.style.display=ok?'':'none';if(ok)n++});count.textContent=n+' picks';empty.hidden=n>0}
+q.addEventListener('input',apply);cat.addEventListener('change',apply);apply();
+</script><footer><div class="in"><a href="/team/">Meet the team</a><a href="/terms/">Terms &amp; conditions</a><a href="/privacy/">Privacy</a><span class="copy">© 2026 Olympus OS</span></div></footer></body></html>

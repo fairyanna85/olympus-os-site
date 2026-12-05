@@ -1,0 +1,516 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Books — Olympus OS</title><meta name="description" content="Ideas to spend time with.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ctext x='32' y='44' font-size='38' text-anchor='middle' fill='%23a5853c'%3E%E2%9C%A6%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#f7f3ea;--paper2:#efe8d8;--ink:#20242e;--muted:#6f6a5c;--gold:#a5853c;--gold2:#bfa05a;--line:#ddd3bd;--card:#fffdf7}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--paper);color:var(--ink);font-family:Inter,system-ui,sans-serif;font-weight:300;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+header.top{display:flex;justify-content:space-between;align-items:center;padding:20px 32px;border-bottom:1px solid var(--line);max-width:1240px;margin:0 auto}
+.wordmark{font-family:"Cormorant Garamond",Georgia,serif;font-size:22px;letter-spacing:.18em;text-decoration:none;text-transform:uppercase}
+.wordmark .star{color:var(--gold);font-size:15px;vertical-align:3px;margin-right:8px}
+nav.main{display:flex;gap:26px;align-items:center}
+nav.main a{font-size:11px;letter-spacing:.22em;text-transform:uppercase;text-decoration:none;color:var(--muted)}
+nav.main a:hover,nav.main a[aria-current]{color:var(--gold)}
+nav.main a.cta{border:1px solid var(--gold);color:var(--gold);padding:8px 14px}
+main{max-width:1240px;margin:0 auto;padding:0 32px}
+.eyebrow{font-size:11px;letter-spacing:.38em;text-transform:uppercase;color:var(--gold);margin-bottom:18px}
+h1{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;font-size:clamp(2.4rem,6vw,4rem);line-height:1.08}
+h2{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;font-size:clamp(1.7rem,3.4vw,2.4rem);line-height:1.15}
+h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;font-size:1.35rem}
+.sub{font-size:1.02rem;line-height:1.7;color:#3d4150;max-width:560px;margin-top:16px}
+.hero{position:relative;padding:72px 0 56px;overflow:hidden}
+.globe{position:absolute;right:-70px;top:-40px;width:430px;height:430px;opacity:.5;pointer-events:none}
+section{padding:44px 0}
+.grouplabel{font-size:11px;letter-spacing:.32em;text-transform:uppercase;color:var(--muted);margin:34px 0 16px;display:flex;align-items:center;gap:14px}
+.grouplabel:after{content:"";flex:1;height:1px;background:var(--line)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);padding:26px 24px;display:flex;flex-direction:column;gap:10px;min-height:196px}
+.card .icon{width:40px;height:40px;color:var(--gold)}
+.card .icon svg{width:100%;height:100%}
+.card p{font-size:.9rem;line-height:1.6;color:#4a4e5c;flex:1}
+.card button,.card .about{align-self:flex-start;background:none;border:none;border-bottom:1px solid var(--gold);color:var(--gold);font-size:11px;letter-spacing:.2em;text-transform:uppercase;cursor:pointer;padding:2px 0;text-decoration:none}
+dialog{border:1px solid var(--line);background:var(--card);color:var(--ink);max-width:520px;width:calc(100% - 40px);padding:38px 36px;margin:auto}
+dialog::backdrop{background:rgba(24,22,16,.55)}
+dialog h3{margin-bottom:12px}
+dialog p{line-height:1.7;font-size:.95rem;color:#3d4150;margin-bottom:12px}
+dialog .close{margin-top:10px;background:none;border:1px solid var(--gold);color:var(--gold);padding:9px 18px;font-size:11px;letter-spacing:.2em;text-transform:uppercase;cursor:pointer}
+.toolbar{display:flex;gap:12px;flex-wrap:wrap;margin:26px 0 8px}
+.toolbar input,.toolbar select{font:inherit;font-size:.92rem;padding:11px 14px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
+.toolbar input{flex:1;min-width:220px}
+.count{font-size:.85rem;color:var(--muted);letter-spacing:.08em;margin:10px 0 4px}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-top:22px}
+.tabs a{font-size:11px;letter-spacing:.18em;text-transform:uppercase;text-decoration:none;border:1px solid var(--line);padding:8px 13px;color:var(--muted);background:var(--card)}
+.tabs a[aria-current]{border-color:var(--gold);color:var(--gold)}
+.pick{min-height:172px}
+.pick .cat{font-size:10px;letter-spacing:.26em;text-transform:uppercase;color:var(--gold)}
+.pick h3{font-size:1.22rem;line-height:1.25}
+.pick .by{font-size:.88rem;color:var(--muted);line-height:1.5}
+.pick .go{margin-top:auto}
+.medallion{width:64px;height:64px;border:1px solid var(--gold);border-radius:50%;display:flex;align-items:center;justify-content:center;color:var(--gold);flex:none}
+.medallion svg{width:30px;height:30px}
+.person{display:flex;gap:18px;align-items:flex-start}
+.person .who{flex:1}
+.chip{display:inline-block;font-size:10px;letter-spacing:.14em;text-transform:uppercase;border:1px solid var(--line);color:var(--muted);padding:3px 8px;margin-top:2px}
+.provider{font-size:10px;letter-spacing:.26em;text-transform:uppercase;color:var(--gold)}
+.founder{display:flex;gap:30px;align-items:flex-start;flex-wrap:wrap}
+.founder .medallion{width:110px;height:110px}
+.founder .medallion svg{width:52px;height:52px}
+.founder .bio{flex:1;min-width:280px}
+.founder .bio p{line-height:1.75;font-size:.97rem;color:#3d4150;margin-bottom:12px;max-width:640px}
+.socials{display:flex;gap:18px;margin-top:8px}
+.socials a{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);text-decoration:none;border-bottom:1px solid var(--gold);padding-bottom:2px}
+footer{border-top:1px solid var(--line);margin-top:30px}
+footer .in{max-width:1240px;margin:0 auto;padding:22px 32px;display:flex;gap:22px;flex-wrap:wrap;align-items:center;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+footer a{text-decoration:none}footer a:hover{color:var(--gold)}
+footer .copy{margin-left:auto;letter-spacing:.1em}
+.legal p{line-height:1.75;margin-bottom:14px;max-width:680px;color:#3d4150}
+.legal h2{font-size:1.4rem;margin:26px 0 8px}
+.empty{padding:34px 0;color:var(--muted)}
+@media(max-width:640px){header.top,main{padding-left:18px;padding-right:18px}nav.main{gap:14px}nav.main a.cta{display:none}.globe{width:260px;height:260px;right:-90px}}
+</style></head><body><header class="top"><a class="wordmark" href="/"><span class="star">✦</span>Olympus OS</a>
+<nav class="main"><a href="/">Home</a><a href="/team/">Team</a><a href="/picks/" aria-current="page">Picks</a><a class="cta" href="/#ventures">Explore the ventures</a></nav></header><main><section style="padding-top:48px"><p><a href="/picks/" style="color:var(--gold);font-size:11px;letter-spacing:.2em;text-transform:uppercase;text-decoration:none">← All picks</a></p>
+<h1 style="margin-top:18px">Books</h1><p class="sub">Ideas to spend time with.</p>
+<nav class="tabs"><a href="/books/" aria-current="page">Books</a><a href="/podcasts/">Podcasts</a><a href="/newsletters/">Newsletters</a><a href="/youtube/">YouTube channels</a><a href="/movies/">Films & shows</a><a href="/photography/">Photography</a></nav>
+<form class="toolbar" id="tools"><input type="search" id="q" placeholder="Search books" aria-label="Search Books"><select id="cat" aria-label="Category"><option value="">All categories</option><option value="Wonder">Wonder</option><option value="Philosophy">Philosophy</option><option value="Psychology">Psychology</option><option value="Cognition">Cognition</option><option value="Mindset">Mindset</option><option value="Communication">Communication</option><option value="Relationships">Relationships</option><option value="Business">Business</option><option value="World">World</option><option value="Finance">Finance</option><option value="Science">Science</option><option value="History">History</option><option value="Creativity">Creativity</option><option value="Arts">Arts</option><option value="Fiction">Fiction</option></select></form>
+<p class="count" id="count">143 picks</p>
+<div class="grid" id="grid"><article class="card pick" data-search="alice in wonderland lewis carroll" data-cat="Wonder">
+<span class="cat">Wonder</span><h3>Alice in Wonderland</h3>
+<p class="by">Lewis Carroll</p>
+<div class="go"><a class="about" href="https://www.penguinrandomhouse.com/books/315571/alices-adventures-in-wonderland-by-lewis-carroll/9780141321073/" target="_blank" rel="noopener">View book</a></div></article><article class="card pick" data-search="mary poppins p. l. travers" data-cat="Wonder">
+<span class="cat">Wonder</span><h3>Mary Poppins</h3>
+<p class="by">P. L. Travers</p>
+<div class="go"><a class="about" href="https://openlibrary.org/works/OL262141W" target="_blank" rel="noopener">View book</a></div></article><article class="card pick" data-search="the little prince / le petit prince antoine de saint-exupéry" data-cat="Wonder">
+<span class="cat">Wonder</span><h3>The Little Prince / Le Petit Prince</h3>
+<p class="by">Antoine de Saint-Exupéry</p>
+<div class="go"><a class="about" href="https://www.amazon.com/dp/0156012197" target="_blank" rel="noopener">View book</a></div></article><article class="card pick" data-search="what if? randall munroe" data-cat="Wonder">
+<span class="cat">Wonder</span><h3>What If?</h3>
+<p class="by">Randall Munroe</p>
+<div class="go"><a class="about" href="https://openlibrary.org/works/OL17095301W" target="_blank" rel="noopener">View book</a></div></article><article class="card pick" data-search="12 rules for life jordan b. peterson" data-cat="Philosophy">
+<span class="cat">Philosophy</span><h3>12 Rules for Life</h3>
+<p class="by">Jordan B. Peterson</p>
+<div class="go"><a class="about" href="https://www.amazon.com/12-Rules-Life-Antidote-Chaos/dp/0141988517" target="_blank" rel="noopener">View book</a></div></article><article class="card pick" data-search="a calendar of wisdom leo tolstoy" data-cat="Philosophy">
+<span class="cat">Philosophy</span><h3>A Calendar of Wisdom</h3>
+<p class="by">Leo Tolstoy</p>
+<div class="go"><a class="about" href="https://openlibrary.org/works/OL45431125W" target="_blank" rel="noopener">View book</a></div></article><article class="card pick" data-search="beyond good and evil friedrich nietzsche" data-cat="Philosophy">
+<span class="cat">Philosophy</span><h3>Beyond Good and Evil</h3>
+<p class="by">Friedrich Nietzsche</p>
+<div class="go"><a class="about" href="https://www.amazon.com/Beyond-Good-Evil-Friedrich-Nietzsche/dp/1503250881" target="_blank" rel="noopener">View book</a></div></article><article class="card pick" data-search="discourses epictetus" data-cat="Philosophy">
+<span class="cat">Philosophy</span><h3>Discourses</h3>
+<p class="by">Epictetus</p>
+<div class="go"><a class="about" href="https://www.amazon.com/Discourses-Fragments-Handbook-Oxford-Classics/dp/0199595186" target="_blank" rel="noopener">View book</a></div></article><article class="card pick" data-search="la philosophie avec raphaël enthoven raphaël enthoven" data-cat="Philosophy">
+<span class="cat">Philosophy</span><h3>La Philosophie avec Raphaël Enthoven</h3>
+<p class="by">Raphaël Enthoven</p>
+<div class="go"><a class="about" href="https://books.apple.com/fr/audiobook/la-philosophie-avec-rapha%C3%ABl-enthoven/id1648609571" target="_blank" rel="noopener">View book</a></div></article><article class="card pick" data-search="la république de platon alain badiou" data-cat="Philosophy">
+<span class="cat">Philosophy</span><h3>La République de Platon</h3>
+<p class="by">Alain Badiou</p>
+<div class="go"><a class="about" href="https://www.fayard.fr/livre/la-republique-de-platon-9782818503980/" target="_blank" rel="noopener">View book</a></div></article><article class="card pick" data-search="letters / letters from a stoic seneca" data-cat="Philosophy">
+<span class="cat">Philosophy</span><h3>Letters / Letters from a Stoic</h3>
+<p class="by">Seneca</p>
+<div class="go"><a class="about" href="https://www.amazon.com/Meditations-Penguin-Classics-Marcus-Aurelius/dp/0140442103" target="_blank" rel="noopener">View book</a></div></article><article class="card pick" data-search="meditations marcus aurelius" data-cat="Philosophy">
+<span class="cat">Philosophy</span><h3>Meditations</h3>
+<p class="by">Marcus Aurelius</p>
+<div class="go"><a class="about" href="https://www.amazon.com/Meditations-Penguin-Classics-Marcus-Aurelius/dp/0140449337" target="_blank" rel="noopener">View book</a></div></article><article class="card pick" data-search="practical wisdom barry schwartz; kenneth sharpe" data-cat="Philosophy">
+<span class="cat">Philosophy</span><h3>Practical Wisdom</h3>
+<p class="by">Barry Schwartz; Kenneth Sharpe</p>
+<div class="go"><a class="about" href="https://www.amazon.com/dp/1594487839" target="_blank" rel="noopener">View book</a></div></article><article class="card pick" data-search="the almanack of naval ravikant eric jorgenson" data-cat="Philosophy">
+<span class="cat">Philosophy</span><h3>The Almanack of Naval Ravikant</h3>
+<p class="by">Eric Jorgenson</p>
+<div class="go"><a class="about" href="https://openlibrary.org/works/OL22255847W" target="_blank" rel="noopener">View book</a></div></article><article class="card pick" data-search="the happiness hypothesis jonathan haidt" data-cat="Philosophy">
+<span class="cat">Philosophy</span><h3>The Happiness Hypothesis</h3>
+<p class="by">Jonathan Haidt</p>
+<div class="go"><a class="about" href="https://www.amazon.com/dp/0465028020" target="_blank" rel="noopener">View book</a></div></article><article class="card pick" data-search="the monk who sold his ferrari robin sharma" data-cat="Philosophy">
+<span class="cat">Philosophy</span><h3>The Monk Who Sold His Ferrari</h3>
+<p class="by">Robin Sharma</p>
+<div class="go"><a class="about" href="https://openlibrary.org/works/OL276492W" target="_blank" rel="noopener">View book</a></div></article><article class="card pick" data-search="the prince niccolò machiavelli" data-cat="Philosophy">
+<span class="cat">Philosophy</span><h3>The Prince</h3>
+<p class="by">Niccolò Machiavelli</p>
+<div class="go"><a class="about" href="https://openlibrary.org/works/OL1089297W" target="_blank" rel="noopener">View book</a></div></article><article class="card pick" data-search="the world as will and representation arthur schopenhauer" data-cat="Philosophy">
+<span class="cat">Philosophy</span><h3>The World as Will and Representation</h3>
+<p class="by">Arthur Schopenhauer</p>
+<div class="go"><a class="about" href="https://www.amazon.com/dp/0486217612" target="_blank" rel="noopener">View book</a></div></article><article class="card pick" data-search="think like a monk jay shetty" data-cat="Philosophy">
+<span class="cat">Philosophy</span><h3>Think Like a Monk</h3>
+<p class="by">Jay Shetty</p>
+<div class="go"><a class="about" href="https://openlibrary.org/works/OL21237606W" target="_blank" rel="noopener">View book</a></div></article><article class="card pick" data-search="thus spoke zarathustra friedrich nietzsche" data-cat="Philosophy">
+<span class="cat">Philosophy</span><h3>Thus Spoke Zarathustra</h3>
+<p class="by">Friedrich Nietzsche</p>
+<div class="go"><a class="about" href="https://www.amazon.com/dp/0140441182" target="_blank" rel="noopener">View book</a></div></article><article class="card pick" data-search="emotional intelligence / l&#x27;intelligence émotionnelle daniel goleman" data-cat="Psychology">
+<span class="cat">Psychology</span><h3>Emotional Intelligence / L&#x27;Intelligence émotionnelle</h3>
+<p class="by">Daniel Goleman</p>
+<div class="go"><a class="about" href="https://www.amazon.com/Emotional-Intelligence-Daniel-Goleman/dp/055384007X" target="_blank" rel="noopener">View book</a></div></article><article class="card pick" data-search="if… evelyn mcfarlane &amp; james saywell" data-cat="Psychology">
+<span class="cat">Psychology</span><h3>If…</h3>
+<p class="by">Evelyn McFarlane &amp; James Saywell</p>
+<div class="go"><a class="about" href="https://openlibrary.org/works/OL15161249W" target="_blank" rel="noopener">View book</a></div></article><article class="card pick" data-search="predictably irrational dan ariely" data-cat="Psychology">
+<span class="cat">Psychology</span><h3>Predictably Irrational</h3>
+<p class="by">Dan Ariely</p>
+<div class="go"><a class="about" href="https://openlibrary.org/works/OL9302660W" target="_blank" rel="noopener">View book</a></div></article><article class="card pick" data-search="quiet: the power of introverts in a world that can’t stop talking susan cain" data-cat="Psychology">
+<span class="cat">Psychology</span><h3>Quiet: The Power of Introverts in a World That Can’t Stop Talking</h3>
+<p class="by">Susan Cain</p>
+<div class="go"><a class="about" href="https://www.amazon.com/dp/0307352153" target="_blank" rel="noopener">View book</a></div></article><article class="card pick" data-search="switch: how to change things when change is hard chip heath; dan heath" data-cat="Psychology">
+<span class="cat">Psychology</span><h3>Switch: How to Change Things When Change Is Hard</h3>
+<p class="by">Chip Heath; Dan Heath</p>
+<div class="go"><a class="about" href="https://www.amazon.com/Switch-Change-Things-When-Hard/dp/0385528752" target="_blank" rel="noopener">View book</a></div></article><article class="card pick" data-search="the 33 strategies of war robert greene" data-cat="Psychology">
+<span class="cat">Psychology</span><h3>The 33 Strategies of War</h3>
+<p class="by">Robert Greene</p>
+<div class="go"><a class="about" href="https://openlibrary.org/works/OL9290241W" target="_blank" rel="noopener">View book</a></div></article><article class="card pick" data-search="the 48 laws of power robert greene" data-cat="Psychology">
+<span class="cat">Psychology</span><h3>The 48 Laws of Power</h3>
+<p class="by">Robert Greene</p>
+<div class="go"><a class="about" href="https://us.amazon.com/48-Laws-Power-Robert-Greene/dp/0140280197" target="_blank" rel="noopener">View book</a></div></article><article class="card pick" data-search="the art of war &amp; other classics of eastern philosophy sun tzu and other classical authors" data-cat="Psychology">
+<span class="cat">Psychology</span><h3>The Art of War &amp; Other Classics of Eastern Philosophy</h3>
+<p class="by">Sun Tzu and other classical authors</p>
+<div class="go"><a class="about" href="https://www.simonandschuster.net/books/The-Art-of-War-Other-Classics-of-Eastern-Philosophy/Sun-Tzu/Leather-bound-Classics/9781626868021" target="_blank" rel="noopener">View book</a></div></article><article class="card pick" data-search="the laws of human nature robert greene" data-cat="Psychology">
+<span class="cat">Psychology</span><h3>The Laws of Human Nature</h3>
+<p class="by">Robert Greene</p>
+<div class="go"><a class="about" href="https://openlibrary.org/works/OL19761410W" target="_blank" rel="noopener">View book</a></div></article><article class="card pick" data-search="the righteous mind jonathan haidt" data-cat="Psychology">
+<span class="cat">Psychology</span><h3>The Righteous Mind</h3>
+<p class="by">Jonathan Haidt</p>
+<div class="go"><a class="about" href="https://www.amazon.com/dp/0307455777" target="_blank" rel="noopener">View book</a></div></article><article class="card pick" data-search="think again adam grant" data-cat="Psychology">
+<span class="cat">Psychology</span><h3>Think Again</h3>
+<p class="by">Adam Grant</p>
+<div class="go"><a class="about" href="https://openlibrary.org/works/OL22484556W" target="_blank" rel="noopener">View book</a></div></article><article class="card pick" data-search="you are not so smart david mcraney" data-cat="Psychology">
+<span class="cat">Psychology</span><h3>You Are Not So Smart</h3>
+<p class="by">David McRaney</p>
+<div class="go"><a class="about" href="https://www.amazon.com/dp/1592406599" target="_blank" rel="noopener">View book</a></div></article><article class="card pick" data-search="algorithms to live by brian christian; tom griffiths" data-cat="Cognition">
+<span class="cat">Cognition</span><h3>Algorithms to Live By</h3>
+<p class="by">Brian Christian; Tom Griffiths</p>
+<div class="go"><a class="about" href="https://www.amazon.com/Algorithms-Live-Computer-Science-Decisions/dp/1627790365" target="_blank" rel="noopener">View book</a></div></article><article class="card pick" data-search="antifragile nassim nicholas taleb" data-cat="Cognition">
+<span class="cat">Cognition</span><h3>Antifragile</h3>
+<p class="by">Nassim Nicholas Taleb</p>
+<div class="go"><a class="about" href="https://openlibrary.org/works/OL16726829W" target="_blank" rel="noopener">View book</a></div></article><article class="card pick" data-search="blink malcolm gladwell" data-cat="Cognition">
+<span class="cat">Cognition</span><h3>Blink</h3>
+<p class="by">Malcolm Gladwell</p>
+<div class="go"><a class="about" href="https://www.amazon.com/BLINK-Power-Thinking-Without/dp/B004C6J0X6" target="_blank" rel="noopener">View book</a></div></article><article class="card pick" data-search="brain rules john medina" data-cat="Cognition">
+<span class="cat">Cognition</span><h3>Brain Rules</h3>
+<p class="by">John Medina</p>
+<div class="go"><a class="about" href="https://www.amazon.com/Brain-Rules-Updated-Expanded-Principles/dp/098326337X" target="_blank" rel="noopener">View book</a></div></article><article class="card pick" data-search="clear thinking shane parrish" data-cat="Cognition">
+<span class="cat">Cognition</span><h3>Clear Thinking</h3>
+<p class="by">Shane Parrish</p>
+<div class="go"><a class="about" href="https://openlibrary.org/works/OL34374688W" target="_blank" rel="noopener">View book</a></div></article><article class="card pick" data-search="deep work cal newport" data-cat="Cognition">
+<span class="cat">Cognition</span><h3>Deep Work</h3>
+<p class="by">Cal Newport</p>
+<div class="go"><a class="about" href="https://www.amazon.com/Deep-Work-Focused-Success-Distracted/dp/0349413681" target="_blank" rel="noopener">View book</a></div></article><article class="card pick" data-search="drive daniel h. pink" data-cat="Cognition">
+<span class="cat">Cognition</span><h3>Drive</h3>
+<p class="by">Daniel H. Pink</p>
+<div class="go"><a class="about" href="https://www.amazon.com/Drive-DANIEL-H-PINK/dp/184767769X" target="_blank" rel="noopener">View book</a></div></article><article class="card pick" data-search="factfulness hans rosling; ola rosling; anna rosling rönnlund" data-cat="Cognition">
+<span class="cat">Cognition</span><h3>Factfulness</h3>
+<p class="by">Hans Rosling; Ola Rosling; Anna Rosling Rönnlund</p>
+<div class="go"><a class="about" href="https://www.amazon.com/Factfulness/dp/1250231981" target="_blank" rel="noopener">View book</a></div></article><article class="card pick" data-search="fooled by randomness nassim nicholas taleb" data-cat="Cognition">
+<span class="cat">Cognition</span><h3>Fooled by Randomness</h3>
+<p class="by">Nassim Nicholas Taleb</p>
+<div class="go"><a class="about" href="https://openlibrary.org/works/OL3295029W" target="_blank" rel="noopener">View book</a></div></article><article class="card pick" data-search="how to take smart notes sönke ahrens" data-cat="Cognition">
+<span class="cat">Cognition</span><h3>How to Take Smart Notes</h3>
+<p class="by">Sönke Ahrens</p>
+<div class="go"><a class="about" href="https://openlibrary.org/works/OL18635700W" target="_blank" rel="noopener">View book</a></div></article><article class="card pick" data-search="noise daniel kahneman; olivier sibony; cass r. sunstein" data-cat="Cognition">
+<span class="cat">Cognition</span><h3>Noise</h3>
+<p class="by">Daniel Kahneman; Olivier Sibony; Cass R. Sunstein</p>
+<div class="go"><a class="about" href="https://openlibrary.org/works/OL17962180W" target="_blank" rel="noopener">View book</a></div></article><article class="card pick" data-search="outliers malcolm gladwell" data-cat="Cognition">
+<span class="cat">Cognition</span><h3>Outliers</h3>
+<p class="by">Malcolm Gladwell</p>
+<div class="go"><a class="about" href="https://www.amazon.com/dp/0316017930" target="_blank" rel="noopener">View book</a></div></article><article class="card pick" data-search="range: why generalists triumph in a specialized world / range david epstein" data-cat="Cognition">
+<span class="cat">Cognition</span><h3>Range: Why Generalists Triumph in a Specialized World / Range</h3>
+<p class="by">David Epstein</p>
+<div class="go"><a class="about" href="https://www.amazon.com/dp/0593189574" target="_blank" rel="noopener">View book</a></div></article><article class="card pick" data-search="réfléchir vite et bien edward de bono" data-cat="Cognition">
+<span class="cat">Cognition</span><h3>Réfléchir vite et bien</h3>
+<p class="by">Edward de Bono</p>
+<div class="go"><a class="about" href="https://www.editions-eyrolles.com/livre/reflechir-vite-et-bien-1" target="_blank" rel="noopener">View book</a></div></article><article class="card pick" data-search="the 80/20 principle richard koch" data-cat="Cognition">
+<span class="cat">Cognition</span><h3>The 80/20 Principle</h3>
+<p class="by">Richard Koch</p>
+<div class="go"><a class="about" href="https://openlibrary.org/works/OL2722133W" target="_blank" rel="noopener">View book</a></div></article><article class="card pick" data-search="the black swan nassim nicholas taleb" data-cat="Cognition">
+<span class="cat">Cognition</span><h3>The Black Swan</h3>
+<p class="by">Nassim Nicholas Taleb</p>
+<div class="go"><a class="about" href="https://www.amazon.com/Black-Swan-Nassim-Nicholas-Taleb/dp/0713999950" target="_blank" rel="noopener">View book</a></div></article><article class="card pick" data-search="the elements of choice eric j. johnson" data-cat="Cognition">
+<span class="cat">Cognition</span><h3>The Elements of Choice</h3>
+<p class="by">Eric J. Johnson</p>
+<div class="go"><a class="about" href="https://www.amazon.com/dp/0593084438" target="_blank" rel="noopener">View book</a></div></article><article class="card pick" data-search="the great mental models, volume 1: general thinking concepts / the great mental models: general thin shane parrish; rhiannon beaubien" data-cat="Cognition">
+<span class="cat">Cognition</span><h3>The Great Mental Models, Volume 1: General Thinking Concepts / The Great Mental Models: General Thin</h3>
+<p class="by">Shane Parrish; Rhiannon Beaubien</p>
+<div class="go"><a class="about" href="https://www.penguinrandomhouse.com/books/755611/the-great-mental-models-volume-1-by-shane-parrish-and-rhiannon-beaubien/" target="_blank" rel="noopener">View book</a></div></article><article class="card pick" data-search="the great mental models, volume 2: physics, chemistry and biology / the great mental models: physics shane parrish; rhiannon beaubien" data-cat="Cognition">
+<span class="cat">Cognition</span><h3>The Great Mental Models, Volume 2: Physics, Chemistry and Biology / The Great Mental Models: Physics</h3>
+<p class="by">Shane Parrish; Rhiannon Beaubien</p>
+<div class="go"><a class="about" href="https://www.penguinrandomhouse.com/series/GMM/the-great-mental-models-series/" target="_blank" rel="noopener">View book</a></div></article><article class="card pick" data-search="the great mental models, volume 3: systems and mathematics / the great mental models: systems and ma rhiannon beaubien; rosie leizrowice" data-cat="Cognition">
+<span class="cat">Cognition</span><h3>The Great Mental Models, Volume 3: Systems and Mathematics / The Great Mental Models: Systems and Ma</h3>
+<p class="by">Rhiannon Beaubien; Rosie Leizrowice</p>
+<div class="go"><a class="about" href="https://www.penguinrandomhouse.com/books/755623/the-great-mental-models-volume-3-by-shane-parrish-rhiannon-beaubien-and-rosie-leizrowice/" target="_blank" rel="noopener">View book</a></div></article><article class="card pick" data-search="the great mental models: economics and art / the great mental models, volume 4: economics and art rhiannon beaubien; rosie leizrowice" data-cat="Cognition">
+<span class="cat">Cognition</span><h3>The Great Mental Models: Economics and Art / The Great Mental Models, Volume 4: Economics and Art</h3>
+<p class="by">Rhiannon Beaubien; Rosie Leizrowice</p>
+<div class="go"><a class="about" href="https://www.penguinrandomhouse.com/books/755624/the-great-mental-models-volume-4-by-shane-parrish-and-rhiannon-beaubien/9780593720004/" target="_blank" rel="noopener">View book</a></div></article><article class="card pick" data-search="the one thing gary keller; jay papasan" data-cat="Cognition">
+<span class="cat">Cognition</span><h3>The ONE Thing</h3>
+<p class="by">Gary Keller; Jay Papasan</p>
+<div class="go"><a class="about" href="https://openlibrary.org/works/OL20092720W" target="_blank" rel="noopener">View book</a></div></article><article class="card pick" data-search="the paradox of choice barry schwartz" data-cat="Cognition">
+<span class="cat">Cognition</span><h3>The Paradox of Choice</h3>
+<p class="by">Barry Schwartz</p>
+<div class="go"><a class="about" href="https://www.amazon.com/dp/0060005696" target="_blank" rel="noopener">View book</a></div></article><article class="card pick" data-search="thinking, fast and slow daniel kahneman" data-cat="Cognition">
+<span class="cat">Cognition</span><h3>Thinking, Fast and Slow</h3>
+<p class="by">Daniel Kahneman</p>
+<div class="go"><a class="about" href="https://openlibrary.org/works/OL15992072W" target="_blank" rel="noopener">View book</a></div></article><article class="card pick" data-search="tribe of mentors tim ferriss" data-cat="Cognition">
+<span class="cat">Cognition</span><h3>Tribe of Mentors</h3>
+<p class="by">Tim Ferriss</p>
+<div class="go"><a class="about" href="https://www.amazon.com/dp/1328994961" target="_blank" rel="noopener">View book</a></div></article><article class="card pick" data-search="awaken the giant within tony robbins" data-cat="Mindset">
+<span class="cat">Mindset</span><h3>Awaken the Giant Within</h3>
+<p class="by">Tony Robbins</p>
+<div class="go"><a class="about" href="https://openlibrary.org/works/OL2715465W" target="_blank" rel="noopener">View book</a></div></article><article class="card pick" data-search="courage is calling ryan holiday" data-cat="Mindset">
+<span class="cat">Mindset</span><h3>Courage Is Calling</h3>
+<p class="by">Ryan Holiday</p>
+<div class="go"><a class="about" href="https://openlibrary.org/works/OL24698824W" target="_blank" rel="noopener">View book</a></div></article><article class="card pick" data-search="grit: the power of passion and perseverance angela duckworth" data-cat="Mindset">
+<span class="cat">Mindset</span><h3>Grit: The Power of Passion and Perseverance</h3>
+<p class="by">Angela Duckworth</p>
+<div class="go"><a class="about" href="https://www.amazon.com/dp/1501111108" target="_blank" rel="noopener">View book</a></div></article><article class="card pick" data-search="how to fail at almost everything and still win big scott adams" data-cat="Mindset">
+<span class="cat">Mindset</span><h3>How to Fail at Almost Everything and Still Win Big</h3>
+<p class="by">Scott Adams</p>
+<div class="go"><a class="about" href="https://openlibrary.org/works/OL19974170W" target="_blank" rel="noopener">View book</a></div></article><article class="card pick" data-search="imparfaits, libres et heureux christophe andré" data-cat="Mindset">
+<span class="cat">Mindset</span><h3>Imparfaits, libres et heureux</h3>
+<p class="by">Christophe André</p>
+<div class="go"><a class="about" href="https://openlibrary.org/works/OL24389454W" target="_blank" rel="noopener">View book</a></div></article><article class="card pick" data-search="mastery robert greene" data-cat="Mindset">
+<span class="cat">Mindset</span><h3>Mastery</h3>
+<p class="by">Robert Greene</p>
+<div class="go"><a class="about" href="https://www.amazon.com/Mastery-Robert-Greene-Collection/dp/178125091X" target="_blank" rel="noopener">View book</a></div></article><article class="card pick" data-search="mindset carol s. dweck" data-cat="Mindset">
+<span class="cat">Mindset</span><h3>Mindset</h3>
+<p class="by">Carol S. Dweck</p>
+<div class="go"><a class="about" href="https://www.amazon.com/dp/0345472322" target="_blank" rel="noopener">View book</a></div></article><article class="card pick" data-search="the 7 habits of highly effective people stephen r. covey" data-cat="Mindset">
+<span class="cat">Mindset</span><h3>The 7 Habits of Highly Effective People</h3>
+<p class="by">Stephen R. Covey</p>
+<div class="go"><a class="about" href="https://www.amazon.com/Habits-Highly-Effective-People/dp/0671708635" target="_blank" rel="noopener">View book</a></div></article><article class="card pick" data-search="the dip seth godin" data-cat="Mindset">
+<span class="cat">Mindset</span><h3>The Dip</h3>
+<p class="by">Seth Godin</p>
+<div class="go"><a class="about" href="https://www.amazon.com/dp/1591841666" target="_blank" rel="noopener">View book</a></div></article><article class="card pick" data-search="the magic of thinking big david j. schwartz" data-cat="Mindset">
+<span class="cat">Mindset</span><h3>The Magic of Thinking Big</h3>
+<p class="by">David J. Schwartz</p>
+<div class="go"><a class="about" href="https://openlibrary.org/works/OL1906484W" target="_blank" rel="noopener">View book</a></div></article><article class="card pick" data-search="the obstacle is the way ryan holiday" data-cat="Mindset">
+<span class="cat">Mindset</span><h3>The Obstacle Is the Way</h3>
+<p class="by">Ryan Holiday</p>
+<div class="go"><a class="about" href="https://www.amazon.com/dp/1591846358" target="_blank" rel="noopener">View book</a></div></article><article class="card pick" data-search="think and grow rich napoleon hill" data-cat="Mindset">
+<span class="cat">Mindset</span><h3>Think and Grow Rich</h3>
+<p class="by">Napoleon Hill</p>
+<div class="go"><a class="about" href="https://openlibrary.org/works/OL527464W" target="_blank" rel="noopener">View book</a></div></article><article class="card pick" data-search="tools of titans tim ferriss" data-cat="Mindset">
+<span class="cat">Mindset</span><h3>Tools of Titans</h3>
+<p class="by">Tim Ferriss</p>
+<div class="go"><a class="about" href="https://openlibrary.org/works/OL17626490W" target="_blank" rel="noopener">View book</a></div></article><article class="card pick" data-search="unlimited power tony robbins" data-cat="Mindset">
+<span class="cat">Mindset</span><h3>Unlimited Power</h3>
+<p class="by">Tony Robbins</p>
+<div class="go"><a class="about" href="https://openlibrary.org/works/OL2715466W" target="_blank" rel="noopener">View book</a></div></article><article class="card pick" data-search="crucial conversations joseph grenny; kerry patterson; ron mcmillan; al switzler; emily gregory" data-cat="Communication">
+<span class="cat">Communication</span><h3>Crucial Conversations</h3>
+<p class="by">Joseph Grenny; Kerry Patterson; Ron McMillan; Al Switzler; Emily Gregory</p>
+<div class="go"><a class="about" href="https://www.amazon.com/Crucial-Conversations-Tools-Talking-Stakes-ebook/dp/B093Y3N433" target="_blank" rel="noopener">View book</a></div></article><article class="card pick" data-search="getting past no william ury" data-cat="Communication">
+<span class="cat">Communication</span><h3>Getting Past No</h3>
+<p class="by">William Ury</p>
+<div class="go"><a class="about" href="https://www.amazon.com/dp/0553371312" target="_blank" rel="noopener">View book</a></div></article><article class="card pick" data-search="getting to yes roger fisher; william ury; bruce patton" data-cat="Communication">
+<span class="cat">Communication</span><h3>Getting to Yes</h3>
+<p class="by">Roger Fisher; William Ury; Bruce Patton</p>
+<div class="go"><a class="about" href="https://openlibrary.org/works/OL1837566W" target="_blank" rel="noopener">View book</a></div></article><article class="card pick" data-search="how to win friends &amp; influence people dale carnegie" data-cat="Communication">
+<span class="cat">Communication</span><h3>How to Win Friends &amp; Influence People</h3>
+<p class="by">Dale Carnegie</p>
+<div class="go"><a class="about" href="https://openlibrary.org/works/OL1063267W" target="_blank" rel="noopener">View book</a></div></article><article class="card pick" data-search="how to win friends and influence people dale carnegie" data-cat="Communication">
+<span class="cat">Communication</span><h3>How to Win Friends and Influence People</h3>
+<p class="by">Dale Carnegie</p>
+<div class="go"><a class="about" href="https://www.amazon.com/How-Win-Friends-Influence-People/dp/B000L33ETK" target="_blank" rel="noopener">View book</a></div></article><article class="card pick" data-search="made to stick chip heath; dan heath" data-cat="Communication">
+<span class="cat">Communication</span><h3>Made to Stick</h3>
+<p class="by">Chip Heath; Dan Heath</p>
+<div class="go"><a class="about" href="https://www.amazon.com/Made-Stick-Ideas-Survive-Others/dp/0812982002" target="_blank" rel="noopener">View book</a></div></article><article class="card pick" data-search="never split the difference chris voss" data-cat="Communication">
+<span class="cat">Communication</span><h3>Never Split the Difference</h3>
+<p class="by">Chris Voss</p>
+<div class="go"><a class="about" href="https://openlibrary.org/works/OL18819818W" target="_blank" rel="noopener">View book</a></div></article><article class="card pick" data-search="nonviolent communication marshall b. rosenberg" data-cat="Communication">
+<span class="cat">Communication</span><h3>Nonviolent Communication</h3>
+<p class="by">Marshall B. Rosenberg</p>
+<div class="go"><a class="about" href="https://www.amazon.com/Nonviolent-Communication-Language-Life-Changing-Relationships/dp/189200528X" target="_blank" rel="noopener">View book</a></div></article><article class="card pick" data-search="say what you mean oren jay sofer" data-cat="Communication">
+<span class="cat">Communication</span><h3>Say What You Mean</h3>
+<p class="by">Oren Jay Sofer</p>
+<div class="go"><a class="about" href="https://www.amazon.com/dp/161180583X" target="_blank" rel="noopener">View book</a></div></article><article class="card pick" data-search="the next conversation jefferson fisher" data-cat="Communication">
+<span class="cat">Communication</span><h3>The Next Conversation</h3>
+<p class="by">Jefferson Fisher</p>
+<div class="go"><a class="about" href="https://www.penguinrandomhouse.com/books/750014/the-next-conversation-by-jefferson-fisher/" target="_blank" rel="noopener">View book</a></div></article><article class="card pick" data-search="a lover’s discourse roland barthes" data-cat="Relationships">
+<span class="cat">Relationships</span><h3>A Lover’s Discourse</h3>
+<p class="by">Roland Barthes</p>
+<div class="go"><a class="about" href="https://www.penguin.co.uk/books/357207/a-lovers-discourse-by-roland-barthes/9780099437420" target="_blank" rel="noopener">View book</a></div></article><article class="card pick" data-search="getting the love you want harville hendrix; helen lakelly hunt" data-cat="Relationships">
+<span class="cat">Relationships</span><h3>Getting the Love You Want</h3>
+<p class="by">Harville Hendrix; Helen LaKelly Hunt</p>
+<div class="go"><a class="about" href="https://openlibrary.org/works/OL2998757W" target="_blank" rel="noopener">View book</a></div></article><article class="card pick" data-search="je t&#x27;aime francesco alberoni" data-cat="Relationships">
+<span class="cat">Relationships</span><h3>Je t&#x27;aime</h3>
+<p class="by">Francesco Alberoni</p>
+<div class="go"><a class="about" href="https://openlibrary.org/works/OL28957976W" target="_blank" rel="noopener">View book</a></div></article><article class="card pick" data-search="le choc amoureux francesco alberoni" data-cat="Relationships">
+<span class="cat">Relationships</span><h3>Le Choc amoureux</h3>
+<p class="by">Francesco Alberoni</p>
+<div class="go"><a class="about" href="https://openlibrary.org/works/OL585260W" target="_blank" rel="noopener">View book</a></div></article><article class="card pick" data-search="we do stan tatkin" data-cat="Relationships">
+<span class="cat">Relationships</span><h3>We Do</h3>
+<p class="by">Stan Tatkin</p>
+<div class="go"><a class="about" href="https://us.macmillan.com/books/9781622038930/wedo/" target="_blank" rel="noopener">View book</a></div></article><article class="card pick" data-search="wired for love stan tatkin" data-cat="Relationships">
+<span class="cat">Relationships</span><h3>Wired for Love</h3>
+<p class="by">Stan Tatkin</p>
+<div class="go"><a class="about" href="https://openlibrary.org/works/OL16495424W" target="_blank" rel="noopener">View book</a></div></article><article class="card pick" data-search="blue ocean strategy w. chan kim; renée mauborgne" data-cat="Business">
+<span class="cat">Business</span><h3>Blue Ocean Strategy</h3>
+<p class="by">W. Chan Kim; Renée Mauborgne</p>
+<div class="go"><a class="about" href="https://openlibrary.org/works/OL8980380W" target="_blank" rel="noopener">View book</a></div></article><article class="card pick" data-search="crossing the chasm geoffrey a. moore" data-cat="Business">
+<span class="cat">Business</span><h3>Crossing the Chasm</h3>
+<p class="by">Geoffrey A. Moore</p>
+<div class="go"><a class="about" href="https://openlibrary.org/works/OL30695W" target="_blank" rel="noopener">View book</a></div></article><article class="card pick" data-search="ego authority failure derek gaunt" data-cat="Business">
+<span class="cat">Business</span><h3>Ego Authority Failure</h3>
+<p class="by">Derek Gaunt</p>
+<div class="go"><a class="about" href="https://openlibrary.org/works/OL24825890W" target="_blank" rel="noopener">View book</a></div></article><article class="card pick" data-search="give and take adam grant" data-cat="Business">
+<span class="cat">Business</span><h3>Give and Take</h3>
+<p class="by">Adam Grant</p>
+<div class="go"><a class="about" href="https://www.amazon.com/Give-Take-Helping-Others-Success/dp/0143124986" target="_blank" rel="noopener">View book</a></div></article><article class="card pick" data-search="good to great jim collins" data-cat="Business">
+<span class="cat">Business</span><h3>Good to Great</h3>
+<p class="by">Jim Collins</p>
+<div class="go"><a class="about" href="https://www.amazon.com/Good-Great-Some-Companies-Others/dp/0066620996" target="_blank" rel="noopener">View book</a></div></article><article class="card pick" data-search="how to be a leader plutarch" data-cat="Business">
+<span class="cat">Business</span><h3>How to be a Leader</h3>
+<p class="by">Plutarch</p>
+<div class="go"><a class="about" href="https://openlibrary.org/works/OL20679585W" target="_blank" rel="noopener">View book</a></div></article><article class="card pick" data-search="impact players liz wiseman" data-cat="Business">
+<span class="cat">Business</span><h3>Impact Players</h3>
+<p class="by">Liz Wiseman</p>
+<div class="go"><a class="about" href="https://www.amazon.com/dp/0063208938" target="_blank" rel="noopener">View book</a></div></article><article class="card pick" data-search="leaders eat last simon sinek" data-cat="Business">
+<span class="cat">Business</span><h3>Leaders Eat Last</h3>
+<p class="by">Simon Sinek</p>
+<div class="go"><a class="about" href="https://openlibrary.org/works/OL16821124W" target="_blank" rel="noopener">View book</a></div></article><article class="card pick" data-search="linchpin seth godin" data-cat="Business">
+<span class="cat">Business</span><h3>Linchpin</h3>
+<p class="by">Seth Godin</p>
+<div class="go"><a class="about" href="https://www.amazon.com/dp/0749953357" target="_blank" rel="noopener">View book</a></div></article><article class="card pick" data-search="neuro web design susan m. weinschenk" data-cat="Business">
+<span class="cat">Business</span><h3>Neuro Web Design</h3>
+<p class="by">Susan M. Weinschenk</p>
+<div class="go"><a class="about" href="https://www.peachpit.com/store/neuro-web-design-what-makes-them-click-9780321603609" target="_blank" rel="noopener">View book</a></div></article><article class="card pick" data-search="start with why simon sinek" data-cat="Business">
+<span class="cat">Business</span><h3>Start with Why</h3>
+<p class="by">Simon Sinek</p>
+<div class="go"><a class="about" href="https://www.amazon.com/dp/0241958229" target="_blank" rel="noopener">View book</a></div></article><article class="card pick" data-search="storybrand donald miller" data-cat="Business">
+<span class="cat">Business</span><h3>StoryBrand</h3>
+<p class="by">Donald Miller</p>
+<div class="go"><a class="about" href="https://www.amazon.com/-/he/Donald-Miller/dp/0718033329" target="_blank" rel="noopener">View book</a></div></article><article class="card pick" data-search="the 4-hour workweek (expanded and updated) / the 4-hour workweek timothy ferriss" data-cat="Business">
+<span class="cat">Business</span><h3>The 4-Hour Workweek (Expanded and Updated) / The 4-Hour Workweek</h3>
+<p class="by">Timothy Ferriss</p>
+<div class="go"><a class="about" href="https://www.penguinrandomhouse.com/books/49081/the-4-hour-workweek-expanded-and-updated-by-timothy-ferriss/" target="_blank" rel="noopener">View book</a></div></article><article class="card pick" data-search="the checklist manifesto atul gawande" data-cat="Business">
+<span class="cat">Business</span><h3>The Checklist Manifesto</h3>
+<p class="by">Atul Gawande</p>
+<div class="go"><a class="about" href="https://www.amazon.com/Checklist-Manifesto-How-Things-Right/dp/0312430000" target="_blank" rel="noopener">View book</a></div></article><article class="card pick" data-search="the effective executive peter f. drucker" data-cat="Business">
+<span class="cat">Business</span><h3>The Effective Executive</h3>
+<p class="by">Peter F. Drucker</p>
+<div class="go"><a class="about" href="https://www.amazon.com/dp/0060833459" target="_blank" rel="noopener">View book</a></div></article><article class="card pick" data-search="the innovator&#x27;s solution christensen; raynor" data-cat="Business">
+<span class="cat">Business</span><h3>The Innovator&#x27;s Solution</h3>
+<p class="by">Christensen; Raynor</p>
+<div class="go"><a class="about" href="https://openlibrary.org/works/OL14873643W" target="_blank" rel="noopener">View book</a></div></article><article class="card pick" data-search="the innovator’s dilemma / the innovator&#x27;s dilemma clayton m. christensen" data-cat="Business">
+<span class="cat">Business</span><h3>The Innovator’s Dilemma / The Innovator&#x27;s Dilemma</h3>
+<p class="by">Clayton M. Christensen</p>
+<div class="go"><a class="about" href="https://www.amazon.com/dp/0875845851" target="_blank" rel="noopener">View book</a></div></article><article class="card pick" data-search="the speed of trust stephen m. r. covey; rebecca r. merrill" data-cat="Business">
+<span class="cat">Business</span><h3>The Speed of Trust</h3>
+<p class="by">Stephen M. R. Covey; Rebecca R. Merrill</p>
+<div class="go"><a class="about" href="https://www.amazon.com/dp/074329730X" target="_blank" rel="noopener">View book</a></div></article><article class="card pick" data-search="traction gino wickman" data-cat="Business">
+<span class="cat">Business</span><h3>Traction</h3>
+<p class="by">Gino Wickman</p>
+<div class="go"><a class="about" href="https://openlibrary.org/works/OL11937510W" target="_blank" rel="noopener">View book</a></div></article><article class="card pick" data-search="unlearn barry o’reilly" data-cat="Business">
+<span class="cat">Business</span><h3>Unlearn</h3>
+<p class="by">Barry O’Reilly</p>
+<div class="go"><a class="about" href="https://www.amazon.com/dp/1260143015" target="_blank" rel="noopener">View book</a></div></article><article class="card pick" data-search="zero to one peter thiel; blake masters" data-cat="Business">
+<span class="cat">Business</span><h3>Zero to One</h3>
+<p class="by">Peter Thiel; Blake Masters</p>
+<div class="go"><a class="about" href="https://www.amazon.com/dp/0804139296" target="_blank" rel="noopener">View book</a></div></article><article class="card pick" data-search="the changing world order / principles for dealing with the changing world order ray dalio" data-cat="World">
+<span class="cat">World</span><h3>The Changing World Order / Principles for Dealing with the Changing World Order</h3>
+<p class="by">Ray Dalio</p>
+<div class="go"><a class="about" href="https://www.amazon.com/dp/1982160276" target="_blank" rel="noopener">View book</a></div></article><article class="card pick" data-search="the madness of crowds douglas murray" data-cat="World">
+<span class="cat">World</span><h3>The Madness of Crowds</h3>
+<p class="by">Douglas Murray</p>
+<div class="go"><a class="about" href="https://www.amazon.com/dp/1635579945" target="_blank" rel="noopener">View book</a></div></article><article class="card pick" data-search="the strange death of europe douglas murray" data-cat="World">
+<span class="cat">World</span><h3>The Strange Death of Europe</h3>
+<p class="by">Douglas Murray</p>
+<div class="go"><a class="about" href="https://www.amazon.com/dp/1472942248" target="_blank" rel="noopener">View book</a></div></article><article class="card pick" data-search="the wealth of nations adam smith" data-cat="World">
+<span class="cat">World</span><h3>The Wealth of Nations</h3>
+<p class="by">Adam Smith</p>
+<div class="go"><a class="about" href="https://openlibrary.org/works/OL76827W" target="_blank" rel="noopener">View book</a></div></article><article class="card pick" data-search="utopia for realists rutger bregman" data-cat="World">
+<span class="cat">World</span><h3>Utopia for Realists</h3>
+<p class="by">Rutger Bregman</p>
+<div class="go"><a class="about" href="https://openlibrary.org/works/OL27689776W" target="_blank" rel="noopener">View book</a></div></article><article class="card pick" data-search="unshakeable tony robbins" data-cat="Finance">
+<span class="cat">Finance</span><h3>Unshakeable</h3>
+<p class="by">Tony Robbins</p>
+<div class="go"><a class="about" href="https://openlibrary.org/works/OL17639677W" target="_blank" rel="noopener">View book</a></div></article><article class="card pick" data-search="physics of the future michio kaku" data-cat="Science">
+<span class="cat">Science</span><h3>Physics of the Future</h3>
+<p class="by">Michio Kaku</p>
+<div class="go"><a class="about" href="https://openlibrary.org/works/OL15688567W" target="_blank" rel="noopener">View book</a></div></article><article class="card pick" data-search="the code book simon singh" data-cat="Science">
+<span class="cat">Science</span><h3>The Code Book</h3>
+<p class="by">Simon Singh</p>
+<div class="go"><a class="about" href="https://openlibrary.org/works/OL31157W" target="_blank" rel="noopener">View book</a></div></article><article class="card pick" data-search="cleopatra stacy schiff" data-cat="History">
+<span class="cat">History</span><h3>Cleopatra</h3>
+<p class="by">Stacy Schiff</p>
+<div class="go"><a class="about" href="https://openlibrary.org/works/OL15413532W" target="_blank" rel="noopener">View book</a></div></article><article class="card pick" data-search="fall of civilizations paul cooper" data-cat="History">
+<span class="cat">History</span><h3>Fall of Civilizations</h3>
+<p class="by">Paul Cooper</p>
+<div class="go"><a class="about" href="https://openlibrary.org/works/OL37762375W" target="_blank" rel="noopener">View book</a></div></article><article class="card pick" data-search="homo deus yuval noah harari" data-cat="History">
+<span class="cat">History</span><h3>Homo Deus</h3>
+<p class="by">Yuval Noah Harari</p>
+<div class="go"><a class="about" href="https://openlibrary.org/works/OL20196515W" target="_blank" rel="noopener">View book</a></div></article><article class="card pick" data-search="les routes de la soie peter frankopan; neil packer" data-cat="History">
+<span class="cat">History</span><h3>Les Routes de la soie</h3>
+<p class="by">Peter Frankopan; Neil Packer</p>
+<div class="go"><a class="about" href="https://openlibrary.org/works/OL28766615W" target="_blank" rel="noopener">View book</a></div></article><article class="card pick" data-search="sapiens: a brief history of humankind yuval noah harari" data-cat="History">
+<span class="cat">History</span><h3>Sapiens: A Brief History of Humankind</h3>
+<p class="by">Yuval Noah Harari</p>
+<div class="go"><a class="about" href="https://www.amazon.com/Sapiens-Humankind-Yuval-Noah-Harari/dp/0771038518" target="_blank" rel="noopener">View book</a></div></article><article class="card pick" data-search="creativity, inc. ed catmull; amy wallace" data-cat="Creativity">
+<span class="cat">Creativity</span><h3>Creativity, Inc.</h3>
+<p class="by">Ed Catmull; Amy Wallace</p>
+<div class="go"><a class="about" href="https://www.amazon.com/Creativity-Inc-Overcoming-Unseen-Inspiration/dp/0804127468" target="_blank" rel="noopener">View book</a></div></article><article class="card pick" data-search="how to think like leonardo da vinci michael j. gelb" data-cat="Creativity">
+<span class="cat">Creativity</span><h3>How to Think Like Leonardo da Vinci</h3>
+<p class="by">Michael J. Gelb</p>
+<div class="go"><a class="about" href="https://openlibrary.org/works/OL272477W" target="_blank" rel="noopener">View book</a></div></article><article class="card pick" data-search="leonardo&#x27;s notebooks leonardo da vinci" data-cat="Creativity">
+<span class="cat">Creativity</span><h3>Leonardo&#x27;s Notebooks</h3>
+<p class="by">Leonardo da Vinci</p>
+<div class="go"><a class="about" href="https://openlibrary.org/works/OL695376W" target="_blank" rel="noopener">View book</a></div></article><article class="card pick" data-search="originals adam grant" data-cat="Creativity">
+<span class="cat">Creativity</span><h3>Originals</h3>
+<p class="by">Adam Grant</p>
+<div class="go"><a class="about" href="https://openlibrary.org/works/OL17915494W" target="_blank" rel="noopener">View book</a></div></article><article class="card pick" data-search="the science of storytelling will storr" data-cat="Creativity">
+<span class="cat">Creativity</span><h3>The Science of Storytelling</h3>
+<p class="by">Will Storr</p>
+<div class="go"><a class="about" href="https://openlibrary.org/works/OL20652355W" target="_blank" rel="noopener">View book</a></div></article><article class="card pick" data-search="the war of art steven pressfield" data-cat="Creativity">
+<span class="cat">Creativity</span><h3>The War of Art</h3>
+<p class="by">Steven Pressfield</p>
+<div class="go"><a class="about" href="https://openlibrary.org/works/OL497483W" target="_blank" rel="noopener">View book</a></div></article><article class="card pick" data-search="a beautiful game marc de tollenaere" data-cat="Arts">
+<span class="cat">Arts</span><h3>A Beautiful Game</h3>
+<p class="by">Marc De Tollenaere</p>
+<div class="go"><a class="about" href="https://photowalkinvenice.com/a-beautiful-game-en" target="_blank" rel="noopener">View book</a></div></article><article class="card pick" data-search="a poem for every night of the year allie esiri" data-cat="Arts">
+<span class="cat">Arts</span><h3>A Poem for Every Night of the Year</h3>
+<p class="by">Allie Esiri</p>
+<div class="go"><a class="about" href="https://www.panmacmillan.com/authors/allie-esiri/a-poem-for-every-night-of-the-year/9781509813131" target="_blank" rel="noopener">View book</a></div></article><article class="card pick" data-search="all these wonders the moth presents" data-cat="Arts">
+<span class="cat">Arts</span><h3>All These Wonders</h3>
+<p class="by">The Moth Presents</p>
+<div class="go"><a class="about" href="https://www.penguinrandomhouse.com/books/536010/the-moth-presents-all-these-wonders-by-edited-by-catherine-burns/" target="_blank" rel="noopener">View book</a></div></article><article class="card pick" data-search="an inspired life " data-cat="Arts">
+<span class="cat">Arts</span><h3>An Inspired Life</h3>
+
+<div class="go"></div></article><article class="card pick" data-search="correspondance abélard et héloïse" data-cat="Arts">
+<span class="cat">Arts</span><h3>Correspondance</h3>
+<p class="by">Abélard et Héloïse</p>
+<div class="go"><a class="about" href="https://www.cercle-enseignement.com/Ouvrages/Gallimard/Folio-classique/Correspondance3" target="_blank" rel="noopener">View book</a></div></article><article class="card pick" data-search="doisneau paris robert doisneau" data-cat="Arts">
+<span class="cat">Arts</span><h3>Doisneau Paris</h3>
+<p class="by">Robert Doisneau</p>
+<div class="go"><a class="about" href="https://openlibrary.org/works/OL27787552W" target="_blank" rel="noopener">View book</a></div></article><article class="card pick" data-search="lettres à un jeune poète et autres textes rainer maria rilke" data-cat="Arts">
+<span class="cat">Arts</span><h3>Lettres à un jeune poète et autres textes</h3>
+<p class="by">Rainer Maria Rilke</p>
+<div class="go"><a class="about" href="https://www.mollat.com/livres/2391777/rainer-maria-rilke-lettres-a-un-jeune-poete-et-autres-lettres" target="_blank" rel="noopener">View book</a></div></article><article class="card pick" data-search="une histoire d&#x27;amour: george sand et a. de musset. documents inédits paul mariéton" data-cat="Arts">
+<span class="cat">Arts</span><h3>Une histoire d&#x27;amour: George Sand et A. de Musset. Documents inédits</h3>
+<p class="by">Paul Mariéton</p>
+<div class="go"><a class="about" href="https://books.apple.com/ca/book/une-histoire-damour-george-sand-et-a-de-musset/id548155474" target="_blank" rel="noopener">View book</a></div></article><article class="card pick" data-search="atlas shrugged ayn rand" data-cat="Fiction">
+<span class="cat">Fiction</span><h3>Atlas Shrugged</h3>
+<p class="by">Ayn Rand</p>
+<div class="go"><a class="about" href="https://www.amazon.com/Atlas-Shrugged-Ayn-Rand/dp/0141188936" target="_blank" rel="noopener">View book</a></div></article><article class="card pick" data-search="candide / les aventures de candide voltaire" data-cat="Fiction">
+<span class="cat">Fiction</span><h3>Candide / Les Aventures de Candide</h3>
+<p class="by">Voltaire</p>
+<div class="go"><a class="about" href="https://www.amazon.com/Candide-Voltaire/dp/0785825118" target="_blank" rel="noopener">View book</a></div></article><article class="card pick" data-search="la confession d&#x27;un enfant du siècle alfred de musset" data-cat="Fiction">
+<span class="cat">Fiction</span><h3>La Confession d&#x27;un enfant du siècle</h3>
+<p class="by">Alfred de Musset</p>
+<div class="go"><a class="about" href="https://openlibrary.org/works/OL1340964W" target="_blank" rel="noopener">View book</a></div></article><article class="card pick" data-search="les vaisseaux du cœur benoîte groult" data-cat="Fiction">
+<span class="cat">Fiction</span><h3>Les Vaisseaux du cœur</h3>
+<p class="by">Benoîte Groult</p>
+<div class="go"><a class="about" href="https://www.hachette.fr/livre/les-vaisseaux-du-coeur-9782253053552/" target="_blank" rel="noopener">View book</a></div></article><article class="card pick" data-search="médicis l&#x27;intégrale olivier péru; jean-luc istin; collectif" data-cat="Fiction">
+<span class="cat">Fiction</span><h3>Médicis L&#x27;Intégrale</h3>
+<p class="by">Olivier Péru; Jean-Luc Istin; Collectif</p>
+<div class="go"><a class="about" href="https://www.bubblebd.com/medicis-medicis-integrale/album/dM3nrOMot8" target="_blank" rel="noopener">View book</a></div></article><article class="card pick" data-search="sophie’s world / le monde de sophie jostein gaarder" data-cat="Fiction">
+<span class="cat">Fiction</span><h3>Sophie’s World / Le Monde de Sophie</h3>
+<p class="by">Jostein Gaarder</p>
+<div class="go"><a class="about" href="https://www.amazon.com/Sophies-World-Jostein-Gaarder/dp/0425152251" target="_blank" rel="noopener">View book</a></div></article><article class="card pick" data-search="the alchemist / l’alchimiste paulo coelho" data-cat="Fiction">
+<span class="cat">Fiction</span><h3>The Alchemist / L’Alchimiste</h3>
+<p class="by">Paulo Coelho</p>
+<div class="go"><a class="about" href="https://openlibrary.org/works/OL24793569W" target="_blank" rel="noopener">View book</a></div></article><article class="card pick" data-search="the knight in rusty armor / le chevalier à l&#x27;armure rouillée / le chevalier à l’armure rouillée robert fisher" data-cat="Fiction">
+<span class="cat">Fiction</span><h3>The Knight in Rusty Armor / Le Chevalier à l&#x27;armure rouillée / Le Chevalier à l’armure rouillée</h3>
+<p class="by">Robert Fisher</p>
+<div class="go"><a class="about" href="https://www.amazon.com/dp/0879804211" target="_blank" rel="noopener">View book</a></div></article></div><p class="empty" id="empty" hidden>No matching picks. Try another title or clear a filter.</p>
+</section></main>
+<script>
+const q=document.getElementById('q'),cat=document.getElementById('cat'),cards=[...document.querySelectorAll('.pick')],count=document.getElementById('count'),empty=document.getElementById('empty');
+const params=new URLSearchParams(location.search); if(params.get('q')) q.value=params.get('q');
+function apply(){const t=q.value.trim().toLowerCase(),c=cat.value;let n=0;cards.forEach(el=>{const ok=(!t||el.dataset.search.includes(t))&&(!c||el.dataset.cat===c);el.style.display=ok?'':'none';if(ok)n++});count.textContent=n+' picks';empty.hidden=n>0}
+q.addEventListener('input',apply);cat.addEventListener('change',apply);apply();
+</script><footer><div class="in"><a href="/team/">Meet the team</a><a href="/terms/">Terms &amp; conditions</a><a href="/privacy/">Privacy</a><span class="copy">© 2026 Olympus OS</span></div></footer></body></html>

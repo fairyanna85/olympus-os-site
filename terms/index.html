@@ -1,129 +1,76 @@
-<!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Terms | Olympus</title>
+<title>Terms of Use — Olympus OS</title><meta name="description" content="Olympus is a personal productivity application. This page describes how the application works, what it offers, and the rules that apply when you use it.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ctext x='32' y='44' font-size='38' text-anchor='middle' fill='%23a5853c'%3E%E2%9C%A6%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
 <style>
-  :root{
-    --ink:#11100F;
-    --ivory:#FFFAF0;
-    --gold:#D5AA55;
-    --stone:#B9B1A4;
-    --rule:#3C3832;
-    --serif:"P052","Palatino Linotype",Palatino,Georgia,"Times New Roman",serif;
-    --sans:"URW Gothic","Century Gothic","Avenir Next",Avenir,"Segoe UI",system-ui,-apple-system,sans-serif;
-  }
-  *{margin:0;padding:0;box-sizing:border-box;}
-  html{-webkit-text-size-adjust:100%;}
-  body{
-    background:var(--ink);
-    color:var(--ivory);
-    font-family:var(--sans);
-    font-size:14px;
-    line-height:1.6;
-  }
-  .topbar{
-    display:flex;
-    justify-content:space-between;
-    align-items:center;
-    padding:20px 24px;
-    border-bottom:1px solid var(--rule);
-  }
-  .wordmark{
-    font-family:var(--serif);
-    font-size:15px;
-    letter-spacing:0.28em;
-    color:var(--ivory);
-    text-decoration:none;
-  }
-  .topnav{display:flex;gap:20px;}
-  .topnav a{
-    font-size:10px;
-    letter-spacing:0.14em;
-    text-transform:uppercase;
-    color:var(--stone);
-    text-decoration:none;
-  }
-  .topnav a:hover{color:var(--gold);}
-  .topnav a[aria-current="page"]{color:var(--gold);}
-  main{
-    max-width:680px;
-    margin:0 auto;
-    padding:48px 24px 40px;
-  }
-  .eyebrow{
-    font-size:10px;
-    letter-spacing:0.16em;
-    text-transform:uppercase;
-    color:var(--stone);
-    margin-bottom:12px;
-  }
-  h1{
-    font-family:var(--serif);
-    font-weight:400;
-    font-size:32px;
-    line-height:1.15;
-    color:var(--ivory);
-  }
-  .goldrule{width:48px;height:1px;background:var(--gold);margin:20px 0 24px;}
-  .effective{font-family:var(--serif);font-style:italic;font-size:14px;color:var(--stone);margin-bottom:24px;}
-  p{margin-bottom:16px;color:var(--ivory);}
-  h2{
-    font-family:var(--serif);
-    font-weight:400;
-    font-size:19px;
-    line-height:1.3;
-    color:var(--ivory);
-    margin:28px 0 8px;
-  }
-  footer{
-    border-top:1px solid var(--rule);
-    padding:18px 24px 22px;
-    text-align:center;
-  }
-  .footnav{font-size:11px;color:var(--stone);}
-  .footnav a{color:var(--stone);text-decoration:none;}
-  .footnav a:hover{color:var(--gold);}
-  .footnav .dot{color:var(--gold);padding:0 8px;}
-  @media (max-width:480px){
-    h1{font-size:26px;}
-    main{padding:36px 16px 32px;}
-    .topbar{padding:16px;}
-    .topnav{gap:14px;}
-  }
-</style>
-</head>
-<body>
-<header class="topbar">
-  <a class="wordmark" href="/">OLYMPUS</a>
-  <nav class="topnav" aria-label="Primary navigation">
-    <a href="/">Home</a>
-    <a href="/privacy/">Privacy Policy</a>
-    <a href="/terms/" aria-current="page">Terms</a>
-  </nav>
-</header>
-<main>
-  <p class="eyebrow">Olympus</p>
-  <h1>Terms of Use</h1>
-  <div class="goldrule"></div>
-  <p class="effective">Effective October 27, 2026.</p>
-  <p>Olympus is a personal productivity application provided for the personal use of its authorized user. By connecting an account and using the application, the user agrees to these terms.</p>
-  <h2>Use of the application</h2>
-  <p>The application works with the user's own Google account, under the permissions the user grants. The user is responsible for the account they connect and for revoking access when they no longer wish to use the application.</p>
-  <h2>Availability</h2>
-  <p>The application is provided as is, without warranties of any kind. Features may change, and availability is not guaranteed.</p>
-  <h2>Limitation of liability</h2>
-  <p>To the extent permitted by law, the application and its operator are not liable for indirect or incidental damages arising from its use.</p>
-  <h2>Changes to these terms</h2>
-  <p>If these terms change, the updated version will be published on this page with a new effective date.</p>
-  <h2>Contact</h2>
-  <p>Questions about these terms can be sent to lp.olympus.assistant@gmail.com.</p>
-</main>
-<footer>
-  <nav class="footnav">
-    <a href="/privacy/">Privacy Policy</a><span class="dot">·</span><a href="/terms/">Terms</a>
-  </nav>
-</footer>
-</body>
-</html>
+:root{--paper:#f7f3ea;--paper2:#efe8d8;--ink:#20242e;--muted:#6f6a5c;--gold:#a5853c;--gold2:#bfa05a;--line:#ddd3bd;--card:#fffdf7}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--paper);color:var(--ink);font-family:Inter,system-ui,sans-serif;font-weight:300;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+header.top{display:flex;justify-content:space-between;align-items:center;padding:20px 32px;border-bottom:1px solid var(--line);max-width:1240px;margin:0 auto}
+.wordmark{font-family:"Cormorant Garamond",Georgia,serif;font-size:22px;letter-spacing:.18em;text-decoration:none;text-transform:uppercase}
+.wordmark .star{color:var(--gold);font-size:15px;vertical-align:3px;margin-right:8px}
+nav.main{display:flex;gap:26px;align-items:center}
+nav.main a{font-size:11px;letter-spacing:.22em;text-transform:uppercase;text-decoration:none;color:var(--muted)}
+nav.main a:hover,nav.main a[aria-current]{color:var(--gold)}
+nav.main a.cta{border:1px solid var(--gold);color:var(--gold);padding:8px 14px}
+main{max-width:1240px;margin:0 auto;padding:0 32px}
+.eyebrow{font-size:11px;letter-spacing:.38em;text-transform:uppercase;color:var(--gold);margin-bottom:18px}
+h1{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;font-size:clamp(2.4rem,6vw,4rem);line-height:1.08}
+h2{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;font-size:clamp(1.7rem,3.4vw,2.4rem);line-height:1.15}
+h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;font-size:1.35rem}
+.sub{font-size:1.02rem;line-height:1.7;color:#3d4150;max-width:560px;margin-top:16px}
+.hero{position:relative;padding:72px 0 56px;overflow:hidden}
+.globe{position:absolute;right:-70px;top:-40px;width:430px;height:430px;opacity:.5;pointer-events:none}
+section{padding:44px 0}
+.grouplabel{font-size:11px;letter-spacing:.32em;text-transform:uppercase;color:var(--muted);margin:34px 0 16px;display:flex;align-items:center;gap:14px}
+.grouplabel:after{content:"";flex:1;height:1px;background:var(--line)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);padding:26px 24px;display:flex;flex-direction:column;gap:10px;min-height:196px}
+.card .icon{width:40px;height:40px;color:var(--gold)}
+.card .icon svg{width:100%;height:100%}
+.card p{font-size:.9rem;line-height:1.6;color:#4a4e5c;flex:1}
+.card button,.card .about{align-self:flex-start;background:none;border:none;border-bottom:1px solid var(--gold);color:var(--gold);font-size:11px;letter-spacing:.2em;text-transform:uppercase;cursor:pointer;padding:2px 0;text-decoration:none}
+dialog{border:1px solid var(--line);background:var(--card);color:var(--ink);max-width:520px;width:calc(100% - 40px);padding:38px 36px;margin:auto}
+dialog::backdrop{background:rgba(24,22,16,.55)}
+dialog h3{margin-bottom:12px}
+dialog p{line-height:1.7;font-size:.95rem;color:#3d4150;margin-bottom:12px}
+dialog .close{margin-top:10px;background:none;border:1px solid var(--gold);color:var(--gold);padding:9px 18px;font-size:11px;letter-spacing:.2em;text-transform:uppercase;cursor:pointer}
+.toolbar{display:flex;gap:12px;flex-wrap:wrap;margin:26px 0 8px}
+.toolbar input,.toolbar select{font:inherit;font-size:.92rem;padding:11px 14px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
+.toolbar input{flex:1;min-width:220px}
+.count{font-size:.85rem;color:var(--muted);letter-spacing:.08em;margin:10px 0 4px}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-top:22px}
+.tabs a{font-size:11px;letter-spacing:.18em;text-transform:uppercase;text-decoration:none;border:1px solid var(--line);padding:8px 13px;color:var(--muted);background:var(--card)}
+.tabs a[aria-current]{border-color:var(--gold);color:var(--gold)}
+.pick{min-height:172px}
+.pick .cat{font-size:10px;letter-spacing:.26em;text-transform:uppercase;color:var(--gold)}
+.pick h3{font-size:1.22rem;line-height:1.25}
+.pick .by{font-size:.88rem;color:var(--muted);line-height:1.5}
+.pick .go{margin-top:auto}
+.medallion{width:64px;height:64px;border:1px solid var(--gold);border-radius:50%;display:flex;align-items:center;justify-content:center;color:var(--gold);flex:none}
+.medallion svg{width:30px;height:30px}
+.person{display:flex;gap:18px;align-items:flex-start}
+.person .who{flex:1}
+.chip{display:inline-block;font-size:10px;letter-spacing:.14em;text-transform:uppercase;border:1px solid var(--line);color:var(--muted);padding:3px 8px;margin-top:2px}
+.provider{font-size:10px;letter-spacing:.26em;text-transform:uppercase;color:var(--gold)}
+.founder{display:flex;gap:30px;align-items:flex-start;flex-wrap:wrap}
+.founder .medallion{width:110px;height:110px}
+.founder .medallion svg{width:52px;height:52px}
+.founder .bio{flex:1;min-width:280px}
+.founder .bio p{line-height:1.75;font-size:.97rem;color:#3d4150;margin-bottom:12px;max-width:640px}
+.socials{display:flex;gap:18px;margin-top:8px}
+.socials a{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);text-decoration:none;border-bottom:1px solid var(--gold);padding-bottom:2px}
+footer{border-top:1px solid var(--line);margin-top:30px}
+footer .in{max-width:1240px;margin:0 auto;padding:22px 32px;display:flex;gap:22px;flex-wrap:wrap;align-items:center;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+footer a{text-decoration:none}footer a:hover{color:var(--gold)}
+footer .copy{margin-left:auto;letter-spacing:.1em}
+.legal p{line-height:1.75;margin-bottom:14px;max-width:680px;color:#3d4150}
+.legal h2{font-size:1.4rem;margin:26px 0 8px}
+.empty{padding:34px 0;color:var(--muted)}
+@media(max-width:640px){header.top,main{padding-left:18px;padding-right:18px}nav.main{gap:14px}nav.main a.cta{display:none}.globe{width:260px;height:260px;right:-90px}}
+</style></head><body><header class="top"><a class="wordmark" href="/"><span class="star">✦</span>Olympus OS</a>
+<nav class="main"><a href="/">Home</a><a href="/team/">Team</a><a href="/picks/">Picks</a><a class="cta" href="/#ventures">Explore the ventures</a></nav></header><main><section class="legal" style="padding-top:56px"><p class="eyebrow">Olympus</p><h1>Terms of Use</h1>
+<p style="margin-top:14px;font-style:italic;color:var(--muted)">Effective October 27, 2026.</p><p style="margin-top:16px">Olympus is a personal productivity application. This page describes how the application works, what it offers, and the rules that apply when you use it.</p><h2>What Olympus is</h2><p>Olympus is a personal productivity application. It helps the user organize information and reflect on how their time is used. It is provided for personal use.</p><h2>What Olympus offers</h2><p>Olympus provides tools for the user to organize their own email, content, and activities in one place. It is a personal workspace.</p><h2>What Olympus is not</h2><p>Olympus is not a medical, legal, or financial advice service. It does not provide diagnoses, therapy, or investment recommendations. Olympus does not guarantee particular outcomes.</p><h2>The user&#x27;s responsibilities</h2><p>The user agrees to use Olympus for personal purposes only, in accordance with these terms.</p><h2>Acceptable use</h2><p>The user may not use Olympus for any illegal, harmful, or fraudulent purpose. The user may not attempt to interfere with the application&#x27;s normal operation.</p><h2>Intellectual property</h2><p>The user retains ownership of their own data and content. Olympus respects that ownership and does not claim rights over it.</p><h2>Changes to these terms</h2><p>If these terms change, the updated version will be published on this page with a new effective date.</p><h2>Contact</h2><p>Questions about these terms can be sent to lp.olympus.assistant@gmail.com.</p></section></main><footer><div class="in"><a href="/team/">Meet the team</a><a href="/terms/">Terms &amp; conditions</a><a href="/privacy/">Privacy</a><span class="copy">© 2026 Olympus OS</span></div></footer></body></html>
