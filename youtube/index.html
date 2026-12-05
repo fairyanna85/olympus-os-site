@@ -1,228 +1,125 @@
 <!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>YouTube channels — Olympus OS</title><meta name="description" content="People and ideas worth watching.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ctext x='32' y='44' font-size='38' text-anchor='middle' fill='%23a5853c'%3E%E2%9C%A6%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ctext x='32' y='44' font-size='38' text-anchor='middle' fill='%23aa8e58'%3E%E2%9C%A6%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
 <style>
-:root{--paper:#f7f3ea;--paper2:#efe8d8;--ink:#20242e;--muted:#6f6a5c;--gold:#a5853c;--gold2:#bfa05a;--line:#ddd3bd;--card:#fffdf7}
+:root{--paper:#f6f3e9;--card:#fdf9f1;--ink:#303b42;--body:#526168;--muted:#6b7a82;--line:#d8c8a8;--gold:#aa8e58;--goldbtn:#aa8e58;--diag:#577788}
 *{margin:0;padding:0;box-sizing:border-box}
-body{background:var(--paper);color:var(--ink);font-family:Inter,system-ui,sans-serif;font-weight:300;-webkit-font-smoothing:antialiased}
+html{overflow-x:hidden}
+body{background:var(--paper);color:var(--body);font-family:"Playfair Display",Georgia,serif;-webkit-font-smoothing:antialiased}
 a{color:inherit}
-header.top{display:flex;justify-content:space-between;align-items:center;padding:20px 32px;border-bottom:1px solid var(--line);max-width:1240px;margin:0 auto}
-.wordmark{font-family:"Cormorant Garamond",Georgia,serif;font-size:22px;letter-spacing:.18em;text-decoration:none;text-transform:uppercase}
-.wordmark .star{color:var(--gold);font-size:15px;vertical-align:3px;margin-right:8px}
-nav.main{display:flex;gap:26px;align-items:center}
-nav.main a{font-size:11px;letter-spacing:.22em;text-transform:uppercase;text-decoration:none;color:var(--muted)}
-nav.main a:hover,nav.main a[aria-current]{color:var(--gold)}
-nav.main a.cta{border:1px solid var(--gold);color:var(--gold);padding:8px 14px}
-main{max-width:1240px;margin:0 auto;padding:0 32px}
-.eyebrow{font-size:11px;letter-spacing:.38em;text-transform:uppercase;color:var(--gold);margin-bottom:18px}
-h1{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;font-size:clamp(2.4rem,6vw,4rem);line-height:1.08}
-h2{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;font-size:clamp(1.7rem,3.4vw,2.4rem);line-height:1.15}
-h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;font-size:1.35rem}
-.sub{font-size:1.02rem;line-height:1.7;color:#3d4150;max-width:560px;margin-top:16px}
-.hero{position:relative;padding:72px 0 56px;overflow:hidden}
-.globe{position:absolute;right:-70px;top:-40px;width:430px;height:430px;opacity:.5;pointer-events:none}
-section{padding:44px 0}
-.grouplabel{font-size:11px;letter-spacing:.32em;text-transform:uppercase;color:var(--muted);margin:34px 0 16px;display:flex;align-items:center;gap:14px}
+.wrap{max-width:1330px;margin:0 auto;padding:0 40px}
+header.top{border-bottom:1px solid var(--line)}
+header.top .in{max-width:1330px;margin:0 auto;padding:0 40px;height:80px;display:flex;align-items:center;justify-content:space-between;position:relative}
+.wordmark{font-size:20px;color:var(--ink);text-decoration:none;letter-spacing:.02em}
+.wordmark .star{color:var(--gold);font-size:14px;margin-right:9px}
+.headright{display:flex;align-items:center;gap:22px}
+.explore{font-family:Inter,system-ui,sans-serif;font-size:14px;color:var(--ink);text-decoration:none}
+.burger{width:37px;height:37px;border:1px solid var(--line);border-radius:50%;background:var(--card);cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px}
+.burger span{display:block;width:15px;height:1.4px;background:var(--ink)}
+.menu{position:absolute;top:72px;right:40px;background:var(--card);border:1px solid var(--line);border-radius:10px;box-shadow:0 14px 34px rgba(48,59,66,.14);padding:10px;z-index:60;min-width:170px}
+.menu a{display:block;font-family:Inter,system-ui,sans-serif;font-size:13.5px;color:var(--ink);text-decoration:none;padding:9px 12px;border-radius:6px}
+.menu a:hover{background:var(--paper)}
+.hero{position:relative;padding:84px 0 30px;min-height:545px}
+.globe{position:absolute;right:-110px;top:14px;width:660px;pointer-events:none;-webkit-mask-image:linear-gradient(to right,transparent,#000 18%),linear-gradient(to bottom,#000 74%,transparent 99%);-webkit-mask-composite:source-in;mask-image:linear-gradient(to right,transparent,#000 18%),linear-gradient(to bottom,#000 74%,transparent 99%);mask-composite:intersect}
+.eyebrow{font-family:Inter,system-ui,sans-serif;font-size:11.5px;letter-spacing:.24em;text-transform:uppercase;color:var(--muted);margin-bottom:20px}
+h1{font-weight:500;font-size:62px;line-height:1.08;color:var(--ink);max-width:640px}
+.subhead{font-style:italic;font-size:20px;color:var(--ink);margin-top:18px;max-width:520px;line-height:1.5}
+.goldrule{width:50px;height:2px;background:var(--gold);margin-top:26px}
+section{padding:38px 0}
+h2.sec{font-weight:500;font-size:38px;color:var(--ink)}
+.grouplabel{font-family:Inter,system-ui,sans-serif;font-size:11.5px;letter-spacing:.24em;text-transform:uppercase;color:var(--muted);margin:40px 0 18px;display:flex;align-items:center;gap:16px}
 .grouplabel:after{content:"";flex:1;height:1px;background:var(--line)}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
-.card{background:var(--card);border:1px solid var(--line);padding:26px 24px;display:flex;flex-direction:column;gap:10px;min-height:196px}
-.card .icon{width:40px;height:40px;color:var(--gold)}
-.card .icon svg{width:100%;height:100%}
-.card p{font-size:.9rem;line-height:1.6;color:#4a4e5c;flex:1}
-.card button,.card .about{align-self:flex-start;background:none;border:none;border-bottom:1px solid var(--gold);color:var(--gold);font-size:11px;letter-spacing:.2em;text-transform:uppercase;cursor:pointer;padding:2px 0;text-decoration:none}
-dialog{border:1px solid var(--line);background:var(--card);color:var(--ink);max-width:520px;width:calc(100% - 40px);padding:38px 36px;margin:auto}
-dialog::backdrop{background:rgba(24,22,16,.55)}
-dialog h3{margin-bottom:12px}
-dialog p{line-height:1.7;font-size:.95rem;color:#3d4150;margin-bottom:12px}
-dialog .close{margin-top:10px;background:none;border:1px solid var(--gold);color:var(--gold);padding:9px 18px;font-size:11px;letter-spacing:.2em;text-transform:uppercase;cursor:pointer}
-.toolbar{display:flex;gap:12px;flex-wrap:wrap;margin:26px 0 8px}
-.toolbar input,.toolbar select{font:inherit;font-size:.92rem;padding:11px 14px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
+.vgrid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.vcard{background:var(--card);border:1px solid var(--line);border-radius:11px;padding:24px;display:flex;gap:10px;min-height:190px;cursor:pointer;text-align:left;width:100%;font:inherit;color:inherit}
+.vcard .tx{flex:1.25;display:flex;flex-direction:column}
+.vcard h3{font-weight:500;font-size:27px;color:var(--ink);line-height:1.2}
+.vcard p{font-size:15.5px;line-height:1.55;color:var(--body);margin-top:9px}
+.vcard .art{flex:1;display:flex;align-items:center;justify-content:center;min-width:0}
+.vcard .art svg{width:100%;max-width:230px;height:auto}
+.vcard .art img{max-width:100%;max-height:170px;object-fit:contain}
+dialog{border:1px solid var(--line);background:var(--card);border-radius:12px;max-width:520px;width:calc(100% - 40px);padding:34px 36px;margin:auto;box-shadow:0 24px 60px rgba(48,59,66,.25)}
+dialog::backdrop{background:rgba(38,48,56,.5)}
+dialog .glabel{font-family:Inter,system-ui,sans-serif;font-size:10.5px;letter-spacing:.24em;text-transform:uppercase;color:var(--muted)}
+dialog h3{font-weight:500;font-size:28px;color:var(--ink);margin:8px 0 10px}
+dialog p{font-size:16px;line-height:1.65;color:var(--body);margin-bottom:11px}
+dialog .close{position:absolute;top:14px;right:18px;background:none;border:none;font-family:Inter,system-ui,sans-serif;font-size:12.5px;color:var(--muted);cursor:pointer;letter-spacing:.08em}
+dialog{position:relative}
+.pickscard{position:relative;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:34px;overflow:hidden;margin-top:26px}
+.pickscard .tx{max-width:56%}
+.pickscard img.atlas{position:absolute;right:0;top:0;height:100%;width:47%;object-fit:cover;-webkit-mask-image:linear-gradient(to right,transparent,#000 22%);mask-image:linear-gradient(to right,transparent,#000 22%)}
+form.searchrow{display:flex;gap:10px;margin-top:22px;max-width:480px}
+form.searchrow input{flex:1;font-family:Inter,system-ui,sans-serif;font-size:14px;padding:11px 14px;border:1px solid var(--line);border-radius:6px;background:#fffef9;color:var(--ink)}
+form.searchrow button{background:var(--goldbtn);color:#fff;border:none;border-radius:6px;padding:11px 22px;font-family:Inter,system-ui,sans-serif;font-size:13.5px;cursor:pointer}
+.browse{display:inline-block;margin-top:16px;font-family:Inter,system-ui,sans-serif;font-size:13px;color:var(--muted);text-decoration:none;border-bottom:1px solid var(--line);padding-bottom:2px}
+.tgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:22px}
+.tcard{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:20px;display:flex;flex-direction:column}
+.tcard .top{display:flex;gap:14px;align-items:flex-start}
+.tcard img.port{width:76px;height:88px;object-fit:cover;border-radius:6px;flex:none;background:#e9e2d0}
+.tcard h3{font-weight:500;font-size:24px;color:var(--ink);line-height:1.15}
+.tcard .role{font-family:Inter,system-ui,sans-serif;font-size:12.5px;color:var(--muted);margin-top:4px}
+.tcard .desc{font-size:15.5px;line-height:1.55;margin-top:13px;flex:1}
+.tcard .div{height:1px;background:var(--line);margin:15px 0 11px}
+.tcard .model{font-family:Inter,system-ui,sans-serif;font-size:13.5px;color:var(--ink)}
+.tcard .prov{font-family:Inter,system-ui,sans-serif;font-size:12.5px;color:var(--muted)}
+.founder{display:flex;gap:28px;align-items:flex-start;flex-wrap:wrap}
+.founder img{width:150px;height:160px;object-fit:cover;border-radius:8px;background:#e9e2d0}
+.founder .bio{flex:1;min-width:290px}
+.founder .fname{display:flex;align-items:baseline;gap:16px;flex-wrap:wrap}
+.founder h2{font-weight:500;font-size:29px;color:var(--ink)}
+.founder .flabel{font-family:Inter,system-ui,sans-serif;font-size:11px;letter-spacing:.24em;color:var(--muted)}
+.founder .bio p{font-size:16.5px;line-height:1.7;color:var(--body);margin-top:12px;max-width:660px}
+.socials{display:flex;gap:10px;margin-top:16px}
+.socials a{font-family:Inter,system-ui,sans-serif;font-size:12.5px;color:var(--ink);text-decoration:none;border:1px solid var(--line);background:var(--card);border-radius:999px;padding:6px 14px}
+.hubgrid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.hubcard{position:relative;display:block;background:var(--card);border:1px solid var(--line);border-radius:10px;height:179px;overflow:hidden;text-decoration:none}
+.hubcard .bgimg{position:absolute;right:0;top:0;height:100%;width:58%;object-fit:cover;-webkit-mask-image:linear-gradient(to right,transparent,#000 26%);mask-image:linear-gradient(to right,transparent,#000 26%)}
+.hubcard .bgsvg{position:absolute;right:6px;top:50%;transform:translateY(-50%);width:44%}
+.hubcard .tx{position:relative;display:block;padding:28px 30px;max-width:62%}
+.hubcard h3{font-weight:500;font-size:26px;color:var(--ink)}
+.hubcard p{font-size:15px;color:var(--body);margin-top:7px;line-height:1.5}
+.backlink{font-family:Inter,system-ui,sans-serif;font-size:13px;color:var(--muted);text-decoration:none}
+.tabs{display:flex;gap:20px;flex-wrap:wrap;margin-top:26px;align-items:center}
+.tabs a{font-family:Inter,system-ui,sans-serif;font-size:13.5px;color:var(--muted);text-decoration:none;padding:7px 13px}
+.tabs a[aria-current]{color:var(--ink);border:1px solid var(--line);border-radius:999px;background:var(--card)}
+.toolbar{display:flex;gap:12px;flex-wrap:wrap;margin-top:20px}
+.toolbar input,.toolbar select{font-family:Inter,system-ui,sans-serif;font-size:14px;padding:11px 14px;border:1px solid var(--line);border-radius:6px;background:#fffef9;color:var(--ink)}
 .toolbar input{flex:1;min-width:220px}
-.count{font-size:.85rem;color:var(--muted);letter-spacing:.08em;margin:10px 0 4px}
-.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-top:22px}
-.tabs a{font-size:11px;letter-spacing:.18em;text-transform:uppercase;text-decoration:none;border:1px solid var(--line);padding:8px 13px;color:var(--muted);background:var(--card)}
-.tabs a[aria-current]{border-color:var(--gold);color:var(--gold)}
-.pick{min-height:172px}
-.pick .cat{font-size:10px;letter-spacing:.26em;text-transform:uppercase;color:var(--gold)}
-.pick h3{font-size:1.22rem;line-height:1.25}
-.pick .by{font-size:.88rem;color:var(--muted);line-height:1.5}
-.pick .go{margin-top:auto}
-.medallion{width:64px;height:64px;border:1px solid var(--gold);border-radius:50%;display:flex;align-items:center;justify-content:center;color:var(--gold);flex:none}
-.medallion svg{width:30px;height:30px}
-.person{display:flex;gap:18px;align-items:flex-start}
-.person .who{flex:1}
-.chip{display:inline-block;font-size:10px;letter-spacing:.14em;text-transform:uppercase;border:1px solid var(--line);color:var(--muted);padding:3px 8px;margin-top:2px}
-.provider{font-size:10px;letter-spacing:.26em;text-transform:uppercase;color:var(--gold)}
-.founder{display:flex;gap:30px;align-items:flex-start;flex-wrap:wrap}
-.founder .medallion{width:110px;height:110px}
-.founder .medallion svg{width:52px;height:52px}
-.founder .bio{flex:1;min-width:280px}
-.founder .bio p{line-height:1.75;font-size:.97rem;color:#3d4150;margin-bottom:12px;max-width:640px}
-.socials{display:flex;gap:18px;margin-top:8px}
-.socials a{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);text-decoration:none;border-bottom:1px solid var(--gold);padding-bottom:2px}
-footer{border-top:1px solid var(--line);margin-top:30px}
-footer .in{max-width:1240px;margin:0 auto;padding:22px 32px;display:flex;gap:22px;flex-wrap:wrap;align-items:center;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
-footer a{text-decoration:none}footer a:hover{color:var(--gold)}
-footer .copy{margin-left:auto;letter-spacing:.1em}
-.legal p{line-height:1.75;margin-bottom:14px;max-width:680px;color:#3d4150}
-.legal h2{font-size:1.4rem;margin:26px 0 8px}
-.empty{padding:34px 0;color:var(--muted)}
-@media(max-width:640px){header.top,main{padding-left:18px;padding-right:18px}nav.main{gap:14px}nav.main a.cta{display:none}.globe{width:260px;height:260px;right:-90px}}
-</style></head><body><header class="top"><a class="wordmark" href="/"><span class="star">✦</span>Olympus OS</a>
-<nav class="main"><a href="/">Home</a><a href="/team/">Team</a><a href="/picks/" aria-current="page">Picks</a><a class="cta" href="/#ventures">Explore the ventures</a></nav></header><main><section style="padding-top:48px"><p><a href="/picks/" style="color:var(--gold);font-size:11px;letter-spacing:.2em;text-transform:uppercase;text-decoration:none">← All picks</a></p>
-<h1 style="margin-top:18px">YouTube channels</h1><p class="sub">People and ideas worth watching.</p>
+.count{font-family:Inter,system-ui,sans-serif;font-size:13px;color:var(--muted);margin:14px 0 2px}
+.cathead{font-weight:500;font-size:24px;color:var(--ink);margin:34px 0 16px;display:flex;align-items:center;gap:16px}
+.cathead:after{content:"";flex:1;height:1px;background:var(--line)}
+.pgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.pick{background:var(--card);border:1px solid var(--line);border-radius:9px;padding:14px;display:flex;flex-direction:column;gap:7px;min-height:150px}
+.pick h3{font-weight:500;font-size:17.5px;line-height:1.3;color:var(--ink)}
+.pick h3 a{text-decoration:none}
+.pick .by{font-family:Inter,system-ui,sans-serif;font-size:13px;color:var(--muted);line-height:1.5}
+.pick .go{margin-top:auto;display:flex;gap:16px}
+.pick .go a{font-family:Inter,system-ui,sans-serif;font-size:12.5px;color:var(--muted);text-decoration:none;border-bottom:1px solid var(--line);padding-bottom:1px}
+.empty{font-size:16px;color:var(--muted);padding:26px 0}
+footer{border-top:1px solid var(--line);margin-top:44px}
+footer .in{max-width:1330px;margin:0 auto;padding:22px 40px;display:flex;gap:24px;align-items:center}
+footer a{font-family:Inter,system-ui,sans-serif;font-size:13.5px;color:var(--muted);text-decoration:none}
+footer .copy{margin-left:auto;font-family:Inter,system-ui,sans-serif;font-size:13.5px;color:var(--muted)}
+.legal p{font-size:16.5px;line-height:1.75;margin-bottom:14px;max-width:700px;color:var(--body)}
+.legal h2{font-weight:500;font-size:22px;color:var(--ink);margin:26px 0 8px}
+@media(max-width:1000px){.vgrid,.hubgrid{grid-template-columns:1fr}.tgrid,.pgrid{grid-template-columns:repeat(2,1fr)}h1{font-size:44px}.globe{width:420px;height:420px;right:-160px}.pickscard .tx{max-width:100%}.pickscard img.atlas{display:none}}
+@media(max-width:560px){.tgrid,.pgrid{grid-template-columns:1fr}.wrap,header.top .in,footer .in{padding-left:20px;padding-right:20px}}
+</style></head><body><header class="top"><div class="in"><a class="wordmark" href="/"><span class="star">✦</span>Olympus OS</a>
+<div class="headright"><a class="explore" href="/#ventures">Explore the ventures</a>
+<button class="burger" id="burger" aria-label="Open navigation"><span></span><span></span><span></span></button></div>
+<nav class="menu" id="menu" hidden><a href="/">Home</a><a href="/team/">Team</a><a href="/picks/">Picks</a></nav></div></header>
+<script>const b=document.getElementById('burger'),m=document.getElementById('menu');b.addEventListener('click',()=>{m.hidden=!m.hidden});document.addEventListener('click',e=>{if(!m.hidden&&!m.contains(e.target)&&e.target!==b&&!b.contains(e.target))m.hidden=true});</script><main><div class="wrap"><section style="padding-top:44px"><a class="backlink" href="/picks/">← All picks</a>
+<h1 style="font-size:56px;margin-top:16px">YouTube channels</h1><p class="subhead">People and ideas worth watching.</p><div class="goldrule"></div>
 <nav class="tabs"><a href="/books/">Books</a><a href="/podcasts/">Podcasts</a><a href="/newsletters/">Newsletters</a><a href="/youtube/" aria-current="page">YouTube channels</a><a href="/movies/">Films & shows</a><a href="/photography/">Photography</a></nav>
 <form class="toolbar" id="tools"><input type="search" id="q" placeholder="Search youtube channels" aria-label="Search YouTube channels"><select id="cat" aria-label="Category"><option value="">All categories</option><option value="Wonder">Wonder</option><option value="Philosophy">Philosophy</option><option value="Psychology">Psychology</option><option value="Cognition">Cognition</option><option value="Mindset">Mindset</option><option value="Communication">Communication</option><option value="Relationships">Relationships</option><option value="Business">Business</option><option value="World">World</option><option value="Finance">Finance</option><option value="Technology">Technology</option><option value="Science">Science</option><option value="History">History</option><option value="Creativity">Creativity</option><option value="Arts">Arts</option><option value="Lifestyle">Lifestyle</option></select></form>
 <p class="count" id="count">47 picks</p>
-<div class="grid" id="grid"><article class="card pick" data-search="capitaine morgan morgan" data-cat="Wonder">
-<span class="cat">Wonder</span><h3>Capitaine Morgan</h3>
-<p class="by">Morgan</p>
-<div class="go"><a class="about" href="https://www.youtube.com/@CapitaineMorgan" target="_blank" rel="noopener">Watch</a></div></article><article class="card pick" data-search="grossomodo paul" data-cat="Wonder">
-<span class="cat">Wonder</span><h3>Grossomodo</h3>
-<p class="by">Paul</p>
-<div class="go"><a class="about" href="https://www.youtube.com/@GrossomodoChannel" target="_blank" rel="noopener">Watch</a></div></article><article class="card pick" data-search="frère paul-adrien paul-adrien" data-cat="Philosophy">
-<span class="cat">Philosophy</span><h3>Frère Paul-Adrien</h3>
-<p class="by">Paul-Adrien</p>
-<div class="go"><a class="about" href="https://www.youtube.com/@frerePaulAdrien" target="_blank" rel="noopener">Watch</a></div></article><article class="card pick" data-search="le précepteur charles robin" data-cat="Philosophy">
-<span class="cat">Philosophy</span><h3>Le Précepteur</h3>
-<p class="by">Charles Robin</p>
-<div class="go"><a class="about" href="https://www.youtube.com/@Le_Precepteur" target="_blank" rel="noopener">Watch</a></div></article><article class="card pick" data-search="love who nathan glass" data-cat="Psychology">
-<span class="cat">Psychology</span><h3>Love Who</h3>
-<p class="by">Nathan Glass</p>
-<div class="go"><a class="about" href="https://www.youtube.com/@lovewho" target="_blank" rel="noopener">Watch</a></div></article><article class="card pick" data-search="david epstein " data-cat="Cognition">
-<span class="cat">Cognition</span><h3>David Epstein</h3>
-
-<div class="go"><a class="about" href="https://www.youtube.com/@DavidEpsteinAuthor" target="_blank" rel="noopener">Watch</a></div></article><article class="card pick" data-search="linking your thinking with nick milo nick milo" data-cat="Cognition">
-<span class="cat">Cognition</span><h3>Linking Your Thinking with Nick Milo</h3>
-<p class="by">Nick Milo</p>
-<div class="go"><a class="about" href="https://www.youtube.com/@linkingyourthinking" target="_blank" rel="noopener">Watch</a></div></article><article class="card pick" data-search="spencer greenberg " data-cat="Cognition">
-<span class="cat">Cognition</span><h3>Spencer Greenberg</h3>
-
-<div class="go"><a class="about" href="https://www.youtube.com/@SpencerGreenberg" target="_blank" rel="noopener">Watch</a></div></article><article class="card pick" data-search="tiago forte " data-cat="Cognition">
-<span class="cat">Cognition</span><h3>Tiago Forte</h3>
-
-<div class="go"><a class="about" href="https://www.youtube.com/@TiagoForte" target="_blank" rel="noopener">Watch</a></div></article><article class="card pick" data-search="james clear " data-cat="Mindset">
-<span class="cat">Mindset</span><h3>James Clear</h3>
-
-<div class="go"><a class="about" href="https://www.youtube.com/@jamesclear9823" target="_blank" rel="noopener">Watch</a></div></article><article class="card pick" data-search="robert greene " data-cat="Mindset">
-<span class="cat">Mindset</span><h3>Robert Greene</h3>
-
-<div class="go"><a class="about" href="https://www.youtube.com/@RobertGreeneOfficial" target="_blank" rel="noopener">Watch</a></div></article><article class="card pick" data-search="jefferson fisher " data-cat="Communication">
-<span class="cat">Communication</span><h3>Jefferson Fisher</h3>
-
-<div class="go"><a class="about" href="https://www.youtube.com/@jeffersonfisher" target="_blank" rel="noopener">Watch</a></div></article><article class="card pick" data-search="terry real " data-cat="Relationships">
-<span class="cat">Relationships</span><h3>Terry Real</h3>
-
-<div class="go"><a class="about" href="https://www.youtube.com/@realterryreal" target="_blank" rel="noopener">Watch</a></div></article><article class="card pick" data-search="dan martell " data-cat="Business">
-<span class="cat">Business</span><h3>Dan Martell</h3>
-
-<div class="go"><a class="about" href="https://www.youtube.com/@danmartell" target="_blank" rel="noopener">Watch</a></div></article><article class="card pick" data-search="marcus buckingham tv marcus buckingham" data-cat="Business">
-<span class="cat">Business</span><h3>Marcus Buckingham TV</h3>
-<p class="by">Marcus Buckingham</p>
-<div class="go"><a class="about" href="https://www.youtube.com/@MarcusBuckinghamTV" target="_blank" rel="noopener">Watch</a></div></article><article class="card pick" data-search="simon sinek " data-cat="Business">
-<span class="cat">Business</span><h3>Simon Sinek</h3>
-
-<div class="go"><a class="about" href="https://www.youtube.com/@SimonSinek" target="_blank" rel="noopener">Watch</a></div></article><article class="card pick" data-search="caspianreport shirvan" data-cat="World">
-<span class="cat">World</span><h3>CaspianReport</h3>
-<p class="by">Shirvan</p>
-<div class="go"><a class="about" href="https://www.youtube.com/@CaspianReport" target="_blank" rel="noopener">Watch</a></div></article><article class="card pick" data-search="heu?reka gilles mitteau" data-cat="World">
-<span class="cat">World</span><h3>Heu?reka</h3>
-<p class="by">Gilles Mitteau</p>
-<div class="go"><a class="about" href="https://www.youtube.com/@Heu7reka" target="_blank" rel="noopener">Watch</a></div></article><article class="card pick" data-search="le figaro " data-cat="World">
-<span class="cat">World</span><h3>Le Figaro</h3>
-
-<div class="go"><a class="about" href="https://www.youtube.com/@LeFigaro" target="_blank" rel="noopener">Watch</a></div></article><article class="card pick" data-search="the free press the free press; bari weiss" data-cat="World">
-<span class="cat">World</span><h3>The Free Press</h3>
-<p class="by">The Free Press; Bari Weiss</p>
-<div class="go"><a class="about" href="https://www.youtube.com/@thefreepress" target="_blank" rel="noopener">Watch</a></div></article><article class="card pick" data-search="finary " data-cat="Finance">
-<span class="cat">Finance</span><h3>Finary</h3>
-
-<div class="go"><a class="about" href="https://www.youtube.com/@Finary" target="_blank" rel="noopener">Watch</a></div></article><article class="card pick" data-search="ai explained philip" data-cat="Technology">
-<span class="cat">Technology</span><h3>AI Explained</h3>
-<p class="by">Philip</p>
-<div class="go"><a class="about" href="https://www.youtube.com/@aiexplained-official" target="_blank" rel="noopener">Watch</a></div></article><article class="card pick" data-search="allie k miller allie k. miller" data-cat="Technology">
-<span class="cat">Technology</span><h3>Allie K Miller</h3>
-<p class="by">Allie K. Miller</p>
-<div class="go"><a class="about" href="https://www.youtube.com/@AKMofficial" target="_blank" rel="noopener">Watch</a></div></article><article class="card pick" data-search="google deepmind " data-cat="Technology">
-<span class="cat">Technology</span><h3>Google DeepMind</h3>
-
-<div class="go"><a class="about" href="https://www.youtube.com/@googledeepmind" target="_blank" rel="noopener">Watch</a></div></article><article class="card pick" data-search="micode michaël de marliave (micode)" data-cat="Technology">
-<span class="cat">Technology</span><h3>Micode</h3>
-<p class="by">Michaël de Marliave (Micode)</p>
-<div class="go"><a class="about" href="https://www.youtube.com/@Micode" target="_blank" rel="noopener">Watch</a></div></article><article class="card pick" data-search="astrum alex mccolgan" data-cat="Science">
-<span class="cat">Science</span><h3>Astrum</h3>
-<p class="by">Alex McColgan</p>
-<div class="go"><a class="about" href="https://www.youtube.com/@astrumspace" target="_blank" rel="noopener">Watch</a></div></article><article class="card pick" data-search="quanta magazine quanta magazine / simons foundation" data-cat="Science">
-<span class="cat">Science</span><h3>Quanta Magazine</h3>
-<p class="by">Quanta Magazine / Simons Foundation</p>
-<div class="go"><a class="about" href="https://www.youtube.com/@QuantaScienceChannel" target="_blank" rel="noopener">Watch</a></div></article><article class="card pick" data-search="veritasium derek muller" data-cat="Science">
-<span class="cat">Science</span><h3>Veritasium</h3>
-<p class="by">Derek Muller</p>
-<div class="go"><a class="about" href="https://www.youtube.com/@veritasium" target="_blank" rel="noopener">Watch</a></div></article><article class="card pick" data-search="darius arya digs darius arya" data-cat="History">
-<span class="cat">History</span><h3>Darius Arya Digs</h3>
-<p class="by">Darius Arya</p>
-<div class="go"><a class="about" href="https://www.youtube.com/@DariusArya" target="_blank" rel="noopener">Watch</a></div></article><article class="card pick" data-search="secrets d&#x27;histoire - france télévisions stéphane bern / france télévisions" data-cat="History">
-<span class="cat">History</span><h3>Secrets d&#x27;Histoire - France Télévisions</h3>
-<p class="by">Stéphane Bern / France Télévisions</p>
-<div class="go"><a class="about" href="https://www.youtube.com/@SecretsdHistoireOfficiel" target="_blank" rel="noopener">Watch</a></div></article><article class="card pick" data-search="lessons from the screenplay michael tucker" data-cat="Creativity">
-<span class="cat">Creativity</span><h3>Lessons from the Screenplay</h3>
-<p class="by">Michael Tucker</p>
-<div class="go"><a class="about" href="https://www.youtube.com/@LessonsfromtheScreenplay" target="_blank" rel="noopener">Watch</a></div></article><article class="card pick" data-search="alan schaller " data-cat="Arts">
-<span class="cat">Arts</span><h3>Alan Schaller</h3>
-
-<div class="go"><a class="about" href="https://www.youtube.com/@alan_schaller" target="_blank" rel="noopener">Watch</a></div></article><article class="card pick" data-search="energy chamber orchestra " data-cat="Arts">
-<span class="cat">Arts</span><h3>Energy Chamber Orchestra</h3>
-
-<div class="go"><a class="about" href="https://www.youtube.com/@EnergyChamberOrchestra" target="_blank" rel="noopener">Watch</a></div></article><article class="card pick" data-search="frank james " data-cat="Arts">
-<span class="cat">Arts</span><h3>Frank James</h3>
-
-<div class="go"><a class="about" href="https://www.youtube.com/@FrankJames" target="_blank" rel="noopener">Watch</a></div></article><article class="card pick" data-search="great art explained james payne" data-cat="Arts">
-<span class="cat">Arts</span><h3>Great Art Explained</h3>
-<p class="by">James Payne</p>
-<div class="go"><a class="about" href="https://www.youtube.com/@GreatArtExplained" target="_blank" rel="noopener">Watch</a></div></article><article class="card pick" data-search="jamie windsor " data-cat="Arts">
-<span class="cat">Arts</span><h3>Jamie Windsor</h3>
-
-<div class="go"><a class="about" href="https://www.youtube.com/@jamiewindsor" target="_blank" rel="noopener">Watch</a></div></article><article class="card pick" data-search="manuel bravo " data-cat="Arts">
-<span class="cat">Arts</span><h3>Manuel Bravo</h3>
-
-<div class="go"><a class="about" href="https://www.youtube.com/@ManuelBravo" target="_blank" rel="noopener">Watch</a></div></article><article class="card pick" data-search="sang d&#x27;encres benoît forgeot; julien paganetti" data-cat="Arts">
-<span class="cat">Arts</span><h3>Sang D&#x27;encres</h3>
-<p class="by">Benoît Forgeot; Julien Paganetti</p>
-<div class="go"><a class="about" href="https://www.youtube.com/@SangDencres" target="_blank" rel="noopener">Watch</a></div></article><article class="card pick" data-search="sean tucker " data-cat="Arts">
-<span class="cat">Arts</span><h3>Sean Tucker</h3>
-
-<div class="go"><a class="about" href="https://www.youtube.com/@seantuck" target="_blank" rel="noopener">Watch</a></div></article><article class="card pick" data-search="the photographic eye alex kilbee" data-cat="Arts">
-<span class="cat">Arts</span><h3>The Photographic Eye</h3>
-<p class="by">Alex Kilbee</p>
-<div class="go"><a class="about" href="https://www.youtube.com/@ThePhotographicEye" target="_blank" rel="noopener">Watch</a></div></article><article class="card pick" data-search="alyssa beltempo " data-cat="Lifestyle">
-<span class="cat">Lifestyle</span><h3>Alyssa Beltempo</h3>
-
-<div class="go"><a class="about" href="https://www.youtube.com/@AlyssaBeltempo" target="_blank" rel="noopener">Watch</a></div></article><article class="card pick" data-search="architectural digest " data-cat="Lifestyle">
-<span class="cat">Lifestyle</span><h3>Architectural Digest</h3>
-
-<div class="go"><a class="about" href="https://www.youtube.com/@Archdigest" target="_blank" rel="noopener">Watch</a></div></article><article class="card pick" data-search="le paris d&#x27;alexis alexis" data-cat="Lifestyle">
-<span class="cat">Lifestyle</span><h3>Le Paris d&#x27;Alexis</h3>
-<p class="by">Alexis</p>
-<div class="go"><a class="about" href="https://www.youtube.com/@leparisdalexis" target="_blank" rel="noopener">Watch</a></div></article><article class="card pick" data-search="ma note de coeur - formatrice parfum manon" data-cat="Lifestyle">
-<span class="cat">Lifestyle</span><h3>Ma note de coeur - Formatrice Parfum</h3>
-<p class="by">Manon</p>
-<div class="go"><a class="about" href="https://www.youtube.com/@manotedecoeur" target="_blank" rel="noopener">Watch</a></div></article><article class="card pick" data-search="parisianvibe " data-cat="Lifestyle">
-<span class="cat">Lifestyle</span><h3>ParisianVibe</h3>
-
-<div class="go"><a class="about" href="https://www.youtube.com/@ParisianVibe" target="_blank" rel="noopener">Watch</a></div></article><article class="card pick" data-search="persolaise perfumes dariush alavi" data-cat="Lifestyle">
-<span class="cat">Lifestyle</span><h3>Persolaise Perfumes</h3>
-<p class="by">Dariush Alavi</p>
-<div class="go"><a class="about" href="https://www.youtube.com/@Persolaise" target="_blank" rel="noopener">Watch</a></div></article><article class="card pick" data-search="the perfume guy sebastian jara" data-cat="Lifestyle">
-<span class="cat">Lifestyle</span><h3>The Perfume Guy</h3>
-<p class="by">Sebastian Jara</p>
-<div class="go"><a class="about" href="https://www.youtube.com/@ThePerfumeGuy" target="_blank" rel="noopener">Watch</a></div></article></div><p class="empty" id="empty" hidden>No matching picks. Try another title or clear a filter.</p>
-</section></main>
+<div id="groups"><div class="catgroup"><h2 class="cathead">Wonder</h2><div class="pgrid"><article class="pick" data-search="capitaine morgan morgan" data-cat="Wonder"><h3><a href="https://www.youtube.com/@CapitaineMorgan" target="_blank" rel="noopener">Capitaine Morgan</a></h3><p class="by">Morgan</p><div class="go"><a href="https://www.youtube.com/@CapitaineMorgan" target="_blank" rel="noopener">Watch</a></div></article><article class="pick" data-search="grossomodo paul" data-cat="Wonder"><h3><a href="https://www.youtube.com/@GrossomodoChannel" target="_blank" rel="noopener">Grossomodo</a></h3><p class="by">Paul</p><div class="go"><a href="https://www.youtube.com/@GrossomodoChannel" target="_blank" rel="noopener">Watch</a></div></article></div></div><div class="catgroup"><h2 class="cathead">Philosophy</h2><div class="pgrid"><article class="pick" data-search="frère paul-adrien paul-adrien" data-cat="Philosophy"><h3><a href="https://www.youtube.com/@frerePaulAdrien" target="_blank" rel="noopener">Frère Paul-Adrien</a></h3><p class="by">Paul-Adrien</p><div class="go"><a href="https://www.youtube.com/@frerePaulAdrien" target="_blank" rel="noopener">Watch</a></div></article><article class="pick" data-search="le précepteur charles robin" data-cat="Philosophy"><h3><a href="https://www.youtube.com/@Le_Precepteur" target="_blank" rel="noopener">Le Précepteur</a></h3><p class="by">Charles Robin</p><div class="go"><a href="https://www.youtube.com/@Le_Precepteur" target="_blank" rel="noopener">Watch</a></div></article></div></div><div class="catgroup"><h2 class="cathead">Psychology</h2><div class="pgrid"><article class="pick" data-search="love who nathan glass" data-cat="Psychology"><h3><a href="https://www.youtube.com/@lovewho" target="_blank" rel="noopener">Love Who</a></h3><p class="by">Nathan Glass</p><div class="go"><a href="https://www.youtube.com/@lovewho" target="_blank" rel="noopener">Watch</a></div></article></div></div><div class="catgroup"><h2 class="cathead">Cognition</h2><div class="pgrid"><article class="pick" data-search="david epstein " data-cat="Cognition"><h3><a href="https://www.youtube.com/@DavidEpsteinAuthor" target="_blank" rel="noopener">David Epstein</a></h3><div class="go"><a href="https://www.youtube.com/@DavidEpsteinAuthor" target="_blank" rel="noopener">Watch</a></div></article><article class="pick" data-search="linking your thinking with nick milo nick milo" data-cat="Cognition"><h3><a href="https://www.youtube.com/@linkingyourthinking" target="_blank" rel="noopener">Linking Your Thinking with Nick Milo</a></h3><p class="by">Nick Milo</p><div class="go"><a href="https://www.youtube.com/@linkingyourthinking" target="_blank" rel="noopener">Watch</a></div></article><article class="pick" data-search="spencer greenberg " data-cat="Cognition"><h3><a href="https://www.youtube.com/@SpencerGreenberg" target="_blank" rel="noopener">Spencer Greenberg</a></h3><div class="go"><a href="https://www.youtube.com/@SpencerGreenberg" target="_blank" rel="noopener">Watch</a></div></article><article class="pick" data-search="tiago forte " data-cat="Cognition"><h3><a href="https://www.youtube.com/@TiagoForte" target="_blank" rel="noopener">Tiago Forte</a></h3><div class="go"><a href="https://www.youtube.com/@TiagoForte" target="_blank" rel="noopener">Watch</a></div></article></div></div><div class="catgroup"><h2 class="cathead">Mindset</h2><div class="pgrid"><article class="pick" data-search="james clear " data-cat="Mindset"><h3><a href="https://www.youtube.com/@jamesclear9823" target="_blank" rel="noopener">James Clear</a></h3><div class="go"><a href="https://www.youtube.com/@jamesclear9823" target="_blank" rel="noopener">Watch</a></div></article><article class="pick" data-search="robert greene " data-cat="Mindset"><h3><a href="https://www.youtube.com/@RobertGreeneOfficial" target="_blank" rel="noopener">Robert Greene</a></h3><div class="go"><a href="https://www.youtube.com/@RobertGreeneOfficial" target="_blank" rel="noopener">Watch</a></div></article></div></div><div class="catgroup"><h2 class="cathead">Communication</h2><div class="pgrid"><article class="pick" data-search="jefferson fisher " data-cat="Communication"><h3><a href="https://www.youtube.com/@jeffersonfisher" target="_blank" rel="noopener">Jefferson Fisher</a></h3><div class="go"><a href="https://www.youtube.com/@jeffersonfisher" target="_blank" rel="noopener">Watch</a></div></article></div></div><div class="catgroup"><h2 class="cathead">Relationships</h2><div class="pgrid"><article class="pick" data-search="terry real " data-cat="Relationships"><h3><a href="https://www.youtube.com/@realterryreal" target="_blank" rel="noopener">Terry Real</a></h3><div class="go"><a href="https://www.youtube.com/@realterryreal" target="_blank" rel="noopener">Watch</a></div></article></div></div><div class="catgroup"><h2 class="cathead">Business</h2><div class="pgrid"><article class="pick" data-search="dan martell " data-cat="Business"><h3><a href="https://www.youtube.com/@danmartell" target="_blank" rel="noopener">Dan Martell</a></h3><div class="go"><a href="https://www.youtube.com/@danmartell" target="_blank" rel="noopener">Watch</a></div></article><article class="pick" data-search="marcus buckingham tv marcus buckingham" data-cat="Business"><h3><a href="https://www.youtube.com/@MarcusBuckinghamTV" target="_blank" rel="noopener">Marcus Buckingham TV</a></h3><p class="by">Marcus Buckingham</p><div class="go"><a href="https://www.youtube.com/@MarcusBuckinghamTV" target="_blank" rel="noopener">Watch</a></div></article><article class="pick" data-search="simon sinek " data-cat="Business"><h3><a href="https://www.youtube.com/@SimonSinek" target="_blank" rel="noopener">Simon Sinek</a></h3><div class="go"><a href="https://www.youtube.com/@SimonSinek" target="_blank" rel="noopener">Watch</a></div></article></div></div><div class="catgroup"><h2 class="cathead">World</h2><div class="pgrid"><article class="pick" data-search="caspianreport shirvan" data-cat="World"><h3><a href="https://www.youtube.com/@CaspianReport" target="_blank" rel="noopener">CaspianReport</a></h3><p class="by">Shirvan</p><div class="go"><a href="https://www.youtube.com/@CaspianReport" target="_blank" rel="noopener">Watch</a></div></article><article class="pick" data-search="heu?reka gilles mitteau" data-cat="World"><h3><a href="https://www.youtube.com/@Heu7reka" target="_blank" rel="noopener">Heu?reka</a></h3><p class="by">Gilles Mitteau</p><div class="go"><a href="https://www.youtube.com/@Heu7reka" target="_blank" rel="noopener">Watch</a></div></article><article class="pick" data-search="le figaro " data-cat="World"><h3><a href="https://www.youtube.com/@LeFigaro" target="_blank" rel="noopener">Le Figaro</a></h3><div class="go"><a href="https://www.youtube.com/@LeFigaro" target="_blank" rel="noopener">Watch</a></div></article><article class="pick" data-search="the free press the free press; bari weiss" data-cat="World"><h3><a href="https://www.youtube.com/@thefreepress" target="_blank" rel="noopener">The Free Press</a></h3><p class="by">The Free Press; Bari Weiss</p><div class="go"><a href="https://www.youtube.com/@thefreepress" target="_blank" rel="noopener">Watch</a></div></article></div></div><div class="catgroup"><h2 class="cathead">Finance</h2><div class="pgrid"><article class="pick" data-search="finary " data-cat="Finance"><h3><a href="https://www.youtube.com/@Finary" target="_blank" rel="noopener">Finary</a></h3><div class="go"><a href="https://www.youtube.com/@Finary" target="_blank" rel="noopener">Watch</a></div></article></div></div><div class="catgroup"><h2 class="cathead">Technology</h2><div class="pgrid"><article class="pick" data-search="ai explained philip" data-cat="Technology"><h3><a href="https://www.youtube.com/@aiexplained-official" target="_blank" rel="noopener">AI Explained</a></h3><p class="by">Philip</p><div class="go"><a href="https://www.youtube.com/@aiexplained-official" target="_blank" rel="noopener">Watch</a></div></article><article class="pick" data-search="allie k miller allie k. miller" data-cat="Technology"><h3><a href="https://www.youtube.com/@AKMofficial" target="_blank" rel="noopener">Allie K Miller</a></h3><p class="by">Allie K. Miller</p><div class="go"><a href="https://www.youtube.com/@AKMofficial" target="_blank" rel="noopener">Watch</a></div></article><article class="pick" data-search="google deepmind " data-cat="Technology"><h3><a href="https://www.youtube.com/@googledeepmind" target="_blank" rel="noopener">Google DeepMind</a></h3><div class="go"><a href="https://www.youtube.com/@googledeepmind" target="_blank" rel="noopener">Watch</a></div></article><article class="pick" data-search="micode michaël de marliave (micode)" data-cat="Technology"><h3><a href="https://www.youtube.com/@Micode" target="_blank" rel="noopener">Micode</a></h3><p class="by">Michaël de Marliave (Micode)</p><div class="go"><a href="https://www.youtube.com/@Micode" target="_blank" rel="noopener">Watch</a></div></article></div></div><div class="catgroup"><h2 class="cathead">Science</h2><div class="pgrid"><article class="pick" data-search="astrum alex mccolgan" data-cat="Science"><h3><a href="https://www.youtube.com/@astrumspace" target="_blank" rel="noopener">Astrum</a></h3><p class="by">Alex McColgan</p><div class="go"><a href="https://www.youtube.com/@astrumspace" target="_blank" rel="noopener">Watch</a></div></article><article class="pick" data-search="quanta magazine quanta magazine / simons foundation" data-cat="Science"><h3><a href="https://www.youtube.com/@QuantaScienceChannel" target="_blank" rel="noopener">Quanta Magazine</a></h3><p class="by">Quanta Magazine / Simons Foundation</p><div class="go"><a href="https://www.youtube.com/@QuantaScienceChannel" target="_blank" rel="noopener">Watch</a></div></article><article class="pick" data-search="veritasium derek muller" data-cat="Science"><h3><a href="https://www.youtube.com/@veritasium" target="_blank" rel="noopener">Veritasium</a></h3><p class="by">Derek Muller</p><div class="go"><a href="https://www.youtube.com/@veritasium" target="_blank" rel="noopener">Watch</a></div></article></div></div><div class="catgroup"><h2 class="cathead">History</h2><div class="pgrid"><article class="pick" data-search="darius arya digs darius arya" data-cat="History"><h3><a href="https://www.youtube.com/@DariusArya" target="_blank" rel="noopener">Darius Arya Digs</a></h3><p class="by">Darius Arya</p><div class="go"><a href="https://www.youtube.com/@DariusArya" target="_blank" rel="noopener">Watch</a></div></article><article class="pick" data-search="secrets d&#x27;histoire - france télévisions stéphane bern / france télévisions" data-cat="History"><h3><a href="https://www.youtube.com/@SecretsdHistoireOfficiel" target="_blank" rel="noopener">Secrets d&#x27;Histoire - France Télévisions</a></h3><p class="by">Stéphane Bern / France Télévisions</p><div class="go"><a href="https://www.youtube.com/@SecretsdHistoireOfficiel" target="_blank" rel="noopener">Watch</a></div></article></div></div><div class="catgroup"><h2 class="cathead">Creativity</h2><div class="pgrid"><article class="pick" data-search="lessons from the screenplay michael tucker" data-cat="Creativity"><h3><a href="https://www.youtube.com/@LessonsfromtheScreenplay" target="_blank" rel="noopener">Lessons from the Screenplay</a></h3><p class="by">Michael Tucker</p><div class="go"><a href="https://www.youtube.com/@LessonsfromtheScreenplay" target="_blank" rel="noopener">Watch</a></div></article></div></div><div class="catgroup"><h2 class="cathead">Arts</h2><div class="pgrid"><article class="pick" data-search="alan schaller " data-cat="Arts"><h3><a href="https://www.youtube.com/@alan_schaller" target="_blank" rel="noopener">Alan Schaller</a></h3><div class="go"><a href="https://www.youtube.com/@alan_schaller" target="_blank" rel="noopener">Watch</a></div></article><article class="pick" data-search="energy chamber orchestra " data-cat="Arts"><h3><a href="https://www.youtube.com/@EnergyChamberOrchestra" target="_blank" rel="noopener">Energy Chamber Orchestra</a></h3><div class="go"><a href="https://www.youtube.com/@EnergyChamberOrchestra" target="_blank" rel="noopener">Watch</a></div></article><article class="pick" data-search="frank james " data-cat="Arts"><h3><a href="https://www.youtube.com/@FrankJames" target="_blank" rel="noopener">Frank James</a></h3><div class="go"><a href="https://www.youtube.com/@FrankJames" target="_blank" rel="noopener">Watch</a></div></article><article class="pick" data-search="great art explained james payne" data-cat="Arts"><h3><a href="https://www.youtube.com/@GreatArtExplained" target="_blank" rel="noopener">Great Art Explained</a></h3><p class="by">James Payne</p><div class="go"><a href="https://www.youtube.com/@GreatArtExplained" target="_blank" rel="noopener">Watch</a></div></article><article class="pick" data-search="jamie windsor " data-cat="Arts"><h3><a href="https://www.youtube.com/@jamiewindsor" target="_blank" rel="noopener">Jamie Windsor</a></h3><div class="go"><a href="https://www.youtube.com/@jamiewindsor" target="_blank" rel="noopener">Watch</a></div></article><article class="pick" data-search="manuel bravo " data-cat="Arts"><h3><a href="https://www.youtube.com/@ManuelBravo" target="_blank" rel="noopener">Manuel Bravo</a></h3><div class="go"><a href="https://www.youtube.com/@ManuelBravo" target="_blank" rel="noopener">Watch</a></div></article><article class="pick" data-search="sang d&#x27;encres benoît forgeot; julien paganetti" data-cat="Arts"><h3><a href="https://www.youtube.com/@SangDencres" target="_blank" rel="noopener">Sang D&#x27;encres</a></h3><p class="by">Benoît Forgeot; Julien Paganetti</p><div class="go"><a href="https://www.youtube.com/@SangDencres" target="_blank" rel="noopener">Watch</a></div></article><article class="pick" data-search="sean tucker " data-cat="Arts"><h3><a href="https://www.youtube.com/@seantuck" target="_blank" rel="noopener">Sean Tucker</a></h3><div class="go"><a href="https://www.youtube.com/@seantuck" target="_blank" rel="noopener">Watch</a></div></article><article class="pick" data-search="the photographic eye alex kilbee" data-cat="Arts"><h3><a href="https://www.youtube.com/@ThePhotographicEye" target="_blank" rel="noopener">The Photographic Eye</a></h3><p class="by">Alex Kilbee</p><div class="go"><a href="https://www.youtube.com/@ThePhotographicEye" target="_blank" rel="noopener">Watch</a></div></article></div></div><div class="catgroup"><h2 class="cathead">Lifestyle</h2><div class="pgrid"><article class="pick" data-search="alyssa beltempo " data-cat="Lifestyle"><h3><a href="https://www.youtube.com/@AlyssaBeltempo" target="_blank" rel="noopener">Alyssa Beltempo</a></h3><div class="go"><a href="https://www.youtube.com/@AlyssaBeltempo" target="_blank" rel="noopener">Watch</a></div></article><article class="pick" data-search="architectural digest " data-cat="Lifestyle"><h3><a href="https://www.youtube.com/@Archdigest" target="_blank" rel="noopener">Architectural Digest</a></h3><div class="go"><a href="https://www.youtube.com/@Archdigest" target="_blank" rel="noopener">Watch</a></div></article><article class="pick" data-search="le paris d&#x27;alexis alexis" data-cat="Lifestyle"><h3><a href="https://www.youtube.com/@leparisdalexis" target="_blank" rel="noopener">Le Paris d&#x27;Alexis</a></h3><p class="by">Alexis</p><div class="go"><a href="https://www.youtube.com/@leparisdalexis" target="_blank" rel="noopener">Watch</a></div></article><article class="pick" data-search="ma note de coeur - formatrice parfum manon" data-cat="Lifestyle"><h3><a href="https://www.youtube.com/@manotedecoeur" target="_blank" rel="noopener">Ma note de coeur - Formatrice Parfum</a></h3><p class="by">Manon</p><div class="go"><a href="https://www.youtube.com/@manotedecoeur" target="_blank" rel="noopener">Watch</a></div></article><article class="pick" data-search="parisianvibe " data-cat="Lifestyle"><h3><a href="https://www.youtube.com/@ParisianVibe" target="_blank" rel="noopener">ParisianVibe</a></h3><div class="go"><a href="https://www.youtube.com/@ParisianVibe" target="_blank" rel="noopener">Watch</a></div></article><article class="pick" data-search="persolaise perfumes dariush alavi" data-cat="Lifestyle"><h3><a href="https://www.youtube.com/@Persolaise" target="_blank" rel="noopener">Persolaise Perfumes</a></h3><p class="by">Dariush Alavi</p><div class="go"><a href="https://www.youtube.com/@Persolaise" target="_blank" rel="noopener">Watch</a></div></article><article class="pick" data-search="the perfume guy sebastian jara" data-cat="Lifestyle"><h3><a href="https://www.youtube.com/@ThePerfumeGuy" target="_blank" rel="noopener">The Perfume Guy</a></h3><p class="by">Sebastian Jara</p><div class="go"><a href="https://www.youtube.com/@ThePerfumeGuy" target="_blank" rel="noopener">Watch</a></div></article></div></div></div><p class="empty" id="empty" hidden>No matching picks. Try another title or clear a filter.</p>
+</section></div></main>
 <script>
 const q=document.getElementById('q'),cat=document.getElementById('cat'),cards=[...document.querySelectorAll('.pick')],count=document.getElementById('count'),empty=document.getElementById('empty');
 const params=new URLSearchParams(location.search); if(params.get('q')) q.value=params.get('q');
-function apply(){const t=q.value.trim().toLowerCase(),c=cat.value;let n=0;cards.forEach(el=>{const ok=(!t||el.dataset.search.includes(t))&&(!c||el.dataset.cat===c);el.style.display=ok?'':'none';if(ok)n++});count.textContent=n+' picks';empty.hidden=n>0}
+function apply(){const t=q.value.trim().toLowerCase(),c=cat.value;let n=0;cards.forEach(el=>{const ok=(!t||el.dataset.search.includes(t))&&(!c||el.dataset.cat===c);el.style.display=ok?'':'none';if(ok)n++});document.querySelectorAll('.catgroup').forEach(g=>{g.style.display=[...g.querySelectorAll('.pick')].some(p=>p.style.display!=='none')?'':'none'});count.textContent=n+' picks';empty.hidden=n>0}
 q.addEventListener('input',apply);cat.addEventListener('change',apply);apply();
 </script><footer><div class="in"><a href="/team/">Meet the team</a><a href="/terms/">Terms &amp; conditions</a><a href="/privacy/">Privacy</a><span class="copy">© 2026 Olympus OS</span></div></footer></body></html>

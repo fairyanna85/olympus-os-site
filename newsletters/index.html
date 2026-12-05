@@ -1,150 +1,125 @@
 <!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Newsletters — Olympus OS</title><meta name="description" content="Letters that teach you something.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ctext x='32' y='44' font-size='38' text-anchor='middle' fill='%23a5853c'%3E%E2%9C%A6%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ctext x='32' y='44' font-size='38' text-anchor='middle' fill='%23aa8e58'%3E%E2%9C%A6%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
 <style>
-:root{--paper:#f7f3ea;--paper2:#efe8d8;--ink:#20242e;--muted:#6f6a5c;--gold:#a5853c;--gold2:#bfa05a;--line:#ddd3bd;--card:#fffdf7}
+:root{--paper:#f6f3e9;--card:#fdf9f1;--ink:#303b42;--body:#526168;--muted:#6b7a82;--line:#d8c8a8;--gold:#aa8e58;--goldbtn:#aa8e58;--diag:#577788}
 *{margin:0;padding:0;box-sizing:border-box}
-body{background:var(--paper);color:var(--ink);font-family:Inter,system-ui,sans-serif;font-weight:300;-webkit-font-smoothing:antialiased}
+html{overflow-x:hidden}
+body{background:var(--paper);color:var(--body);font-family:"Playfair Display",Georgia,serif;-webkit-font-smoothing:antialiased}
 a{color:inherit}
-header.top{display:flex;justify-content:space-between;align-items:center;padding:20px 32px;border-bottom:1px solid var(--line);max-width:1240px;margin:0 auto}
-.wordmark{font-family:"Cormorant Garamond",Georgia,serif;font-size:22px;letter-spacing:.18em;text-decoration:none;text-transform:uppercase}
-.wordmark .star{color:var(--gold);font-size:15px;vertical-align:3px;margin-right:8px}
-nav.main{display:flex;gap:26px;align-items:center}
-nav.main a{font-size:11px;letter-spacing:.22em;text-transform:uppercase;text-decoration:none;color:var(--muted)}
-nav.main a:hover,nav.main a[aria-current]{color:var(--gold)}
-nav.main a.cta{border:1px solid var(--gold);color:var(--gold);padding:8px 14px}
-main{max-width:1240px;margin:0 auto;padding:0 32px}
-.eyebrow{font-size:11px;letter-spacing:.38em;text-transform:uppercase;color:var(--gold);margin-bottom:18px}
-h1{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;font-size:clamp(2.4rem,6vw,4rem);line-height:1.08}
-h2{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;font-size:clamp(1.7rem,3.4vw,2.4rem);line-height:1.15}
-h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;font-size:1.35rem}
-.sub{font-size:1.02rem;line-height:1.7;color:#3d4150;max-width:560px;margin-top:16px}
-.hero{position:relative;padding:72px 0 56px;overflow:hidden}
-.globe{position:absolute;right:-70px;top:-40px;width:430px;height:430px;opacity:.5;pointer-events:none}
-section{padding:44px 0}
-.grouplabel{font-size:11px;letter-spacing:.32em;text-transform:uppercase;color:var(--muted);margin:34px 0 16px;display:flex;align-items:center;gap:14px}
+.wrap{max-width:1330px;margin:0 auto;padding:0 40px}
+header.top{border-bottom:1px solid var(--line)}
+header.top .in{max-width:1330px;margin:0 auto;padding:0 40px;height:80px;display:flex;align-items:center;justify-content:space-between;position:relative}
+.wordmark{font-size:20px;color:var(--ink);text-decoration:none;letter-spacing:.02em}
+.wordmark .star{color:var(--gold);font-size:14px;margin-right:9px}
+.headright{display:flex;align-items:center;gap:22px}
+.explore{font-family:Inter,system-ui,sans-serif;font-size:14px;color:var(--ink);text-decoration:none}
+.burger{width:37px;height:37px;border:1px solid var(--line);border-radius:50%;background:var(--card);cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px}
+.burger span{display:block;width:15px;height:1.4px;background:var(--ink)}
+.menu{position:absolute;top:72px;right:40px;background:var(--card);border:1px solid var(--line);border-radius:10px;box-shadow:0 14px 34px rgba(48,59,66,.14);padding:10px;z-index:60;min-width:170px}
+.menu a{display:block;font-family:Inter,system-ui,sans-serif;font-size:13.5px;color:var(--ink);text-decoration:none;padding:9px 12px;border-radius:6px}
+.menu a:hover{background:var(--paper)}
+.hero{position:relative;padding:84px 0 30px;min-height:545px}
+.globe{position:absolute;right:-110px;top:14px;width:660px;pointer-events:none;-webkit-mask-image:linear-gradient(to right,transparent,#000 18%),linear-gradient(to bottom,#000 74%,transparent 99%);-webkit-mask-composite:source-in;mask-image:linear-gradient(to right,transparent,#000 18%),linear-gradient(to bottom,#000 74%,transparent 99%);mask-composite:intersect}
+.eyebrow{font-family:Inter,system-ui,sans-serif;font-size:11.5px;letter-spacing:.24em;text-transform:uppercase;color:var(--muted);margin-bottom:20px}
+h1{font-weight:500;font-size:62px;line-height:1.08;color:var(--ink);max-width:640px}
+.subhead{font-style:italic;font-size:20px;color:var(--ink);margin-top:18px;max-width:520px;line-height:1.5}
+.goldrule{width:50px;height:2px;background:var(--gold);margin-top:26px}
+section{padding:38px 0}
+h2.sec{font-weight:500;font-size:38px;color:var(--ink)}
+.grouplabel{font-family:Inter,system-ui,sans-serif;font-size:11.5px;letter-spacing:.24em;text-transform:uppercase;color:var(--muted);margin:40px 0 18px;display:flex;align-items:center;gap:16px}
 .grouplabel:after{content:"";flex:1;height:1px;background:var(--line)}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
-.card{background:var(--card);border:1px solid var(--line);padding:26px 24px;display:flex;flex-direction:column;gap:10px;min-height:196px}
-.card .icon{width:40px;height:40px;color:var(--gold)}
-.card .icon svg{width:100%;height:100%}
-.card p{font-size:.9rem;line-height:1.6;color:#4a4e5c;flex:1}
-.card button,.card .about{align-self:flex-start;background:none;border:none;border-bottom:1px solid var(--gold);color:var(--gold);font-size:11px;letter-spacing:.2em;text-transform:uppercase;cursor:pointer;padding:2px 0;text-decoration:none}
-dialog{border:1px solid var(--line);background:var(--card);color:var(--ink);max-width:520px;width:calc(100% - 40px);padding:38px 36px;margin:auto}
-dialog::backdrop{background:rgba(24,22,16,.55)}
-dialog h3{margin-bottom:12px}
-dialog p{line-height:1.7;font-size:.95rem;color:#3d4150;margin-bottom:12px}
-dialog .close{margin-top:10px;background:none;border:1px solid var(--gold);color:var(--gold);padding:9px 18px;font-size:11px;letter-spacing:.2em;text-transform:uppercase;cursor:pointer}
-.toolbar{display:flex;gap:12px;flex-wrap:wrap;margin:26px 0 8px}
-.toolbar input,.toolbar select{font:inherit;font-size:.92rem;padding:11px 14px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
+.vgrid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.vcard{background:var(--card);border:1px solid var(--line);border-radius:11px;padding:24px;display:flex;gap:10px;min-height:190px;cursor:pointer;text-align:left;width:100%;font:inherit;color:inherit}
+.vcard .tx{flex:1.25;display:flex;flex-direction:column}
+.vcard h3{font-weight:500;font-size:27px;color:var(--ink);line-height:1.2}
+.vcard p{font-size:15.5px;line-height:1.55;color:var(--body);margin-top:9px}
+.vcard .art{flex:1;display:flex;align-items:center;justify-content:center;min-width:0}
+.vcard .art svg{width:100%;max-width:230px;height:auto}
+.vcard .art img{max-width:100%;max-height:170px;object-fit:contain}
+dialog{border:1px solid var(--line);background:var(--card);border-radius:12px;max-width:520px;width:calc(100% - 40px);padding:34px 36px;margin:auto;box-shadow:0 24px 60px rgba(48,59,66,.25)}
+dialog::backdrop{background:rgba(38,48,56,.5)}
+dialog .glabel{font-family:Inter,system-ui,sans-serif;font-size:10.5px;letter-spacing:.24em;text-transform:uppercase;color:var(--muted)}
+dialog h3{font-weight:500;font-size:28px;color:var(--ink);margin:8px 0 10px}
+dialog p{font-size:16px;line-height:1.65;color:var(--body);margin-bottom:11px}
+dialog .close{position:absolute;top:14px;right:18px;background:none;border:none;font-family:Inter,system-ui,sans-serif;font-size:12.5px;color:var(--muted);cursor:pointer;letter-spacing:.08em}
+dialog{position:relative}
+.pickscard{position:relative;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:34px;overflow:hidden;margin-top:26px}
+.pickscard .tx{max-width:56%}
+.pickscard img.atlas{position:absolute;right:0;top:0;height:100%;width:47%;object-fit:cover;-webkit-mask-image:linear-gradient(to right,transparent,#000 22%);mask-image:linear-gradient(to right,transparent,#000 22%)}
+form.searchrow{display:flex;gap:10px;margin-top:22px;max-width:480px}
+form.searchrow input{flex:1;font-family:Inter,system-ui,sans-serif;font-size:14px;padding:11px 14px;border:1px solid var(--line);border-radius:6px;background:#fffef9;color:var(--ink)}
+form.searchrow button{background:var(--goldbtn);color:#fff;border:none;border-radius:6px;padding:11px 22px;font-family:Inter,system-ui,sans-serif;font-size:13.5px;cursor:pointer}
+.browse{display:inline-block;margin-top:16px;font-family:Inter,system-ui,sans-serif;font-size:13px;color:var(--muted);text-decoration:none;border-bottom:1px solid var(--line);padding-bottom:2px}
+.tgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:22px}
+.tcard{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:20px;display:flex;flex-direction:column}
+.tcard .top{display:flex;gap:14px;align-items:flex-start}
+.tcard img.port{width:76px;height:88px;object-fit:cover;border-radius:6px;flex:none;background:#e9e2d0}
+.tcard h3{font-weight:500;font-size:24px;color:var(--ink);line-height:1.15}
+.tcard .role{font-family:Inter,system-ui,sans-serif;font-size:12.5px;color:var(--muted);margin-top:4px}
+.tcard .desc{font-size:15.5px;line-height:1.55;margin-top:13px;flex:1}
+.tcard .div{height:1px;background:var(--line);margin:15px 0 11px}
+.tcard .model{font-family:Inter,system-ui,sans-serif;font-size:13.5px;color:var(--ink)}
+.tcard .prov{font-family:Inter,system-ui,sans-serif;font-size:12.5px;color:var(--muted)}
+.founder{display:flex;gap:28px;align-items:flex-start;flex-wrap:wrap}
+.founder img{width:150px;height:160px;object-fit:cover;border-radius:8px;background:#e9e2d0}
+.founder .bio{flex:1;min-width:290px}
+.founder .fname{display:flex;align-items:baseline;gap:16px;flex-wrap:wrap}
+.founder h2{font-weight:500;font-size:29px;color:var(--ink)}
+.founder .flabel{font-family:Inter,system-ui,sans-serif;font-size:11px;letter-spacing:.24em;color:var(--muted)}
+.founder .bio p{font-size:16.5px;line-height:1.7;color:var(--body);margin-top:12px;max-width:660px}
+.socials{display:flex;gap:10px;margin-top:16px}
+.socials a{font-family:Inter,system-ui,sans-serif;font-size:12.5px;color:var(--ink);text-decoration:none;border:1px solid var(--line);background:var(--card);border-radius:999px;padding:6px 14px}
+.hubgrid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.hubcard{position:relative;display:block;background:var(--card);border:1px solid var(--line);border-radius:10px;height:179px;overflow:hidden;text-decoration:none}
+.hubcard .bgimg{position:absolute;right:0;top:0;height:100%;width:58%;object-fit:cover;-webkit-mask-image:linear-gradient(to right,transparent,#000 26%);mask-image:linear-gradient(to right,transparent,#000 26%)}
+.hubcard .bgsvg{position:absolute;right:6px;top:50%;transform:translateY(-50%);width:44%}
+.hubcard .tx{position:relative;display:block;padding:28px 30px;max-width:62%}
+.hubcard h3{font-weight:500;font-size:26px;color:var(--ink)}
+.hubcard p{font-size:15px;color:var(--body);margin-top:7px;line-height:1.5}
+.backlink{font-family:Inter,system-ui,sans-serif;font-size:13px;color:var(--muted);text-decoration:none}
+.tabs{display:flex;gap:20px;flex-wrap:wrap;margin-top:26px;align-items:center}
+.tabs a{font-family:Inter,system-ui,sans-serif;font-size:13.5px;color:var(--muted);text-decoration:none;padding:7px 13px}
+.tabs a[aria-current]{color:var(--ink);border:1px solid var(--line);border-radius:999px;background:var(--card)}
+.toolbar{display:flex;gap:12px;flex-wrap:wrap;margin-top:20px}
+.toolbar input,.toolbar select{font-family:Inter,system-ui,sans-serif;font-size:14px;padding:11px 14px;border:1px solid var(--line);border-radius:6px;background:#fffef9;color:var(--ink)}
 .toolbar input{flex:1;min-width:220px}
-.count{font-size:.85rem;color:var(--muted);letter-spacing:.08em;margin:10px 0 4px}
-.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-top:22px}
-.tabs a{font-size:11px;letter-spacing:.18em;text-transform:uppercase;text-decoration:none;border:1px solid var(--line);padding:8px 13px;color:var(--muted);background:var(--card)}
-.tabs a[aria-current]{border-color:var(--gold);color:var(--gold)}
-.pick{min-height:172px}
-.pick .cat{font-size:10px;letter-spacing:.26em;text-transform:uppercase;color:var(--gold)}
-.pick h3{font-size:1.22rem;line-height:1.25}
-.pick .by{font-size:.88rem;color:var(--muted);line-height:1.5}
-.pick .go{margin-top:auto}
-.medallion{width:64px;height:64px;border:1px solid var(--gold);border-radius:50%;display:flex;align-items:center;justify-content:center;color:var(--gold);flex:none}
-.medallion svg{width:30px;height:30px}
-.person{display:flex;gap:18px;align-items:flex-start}
-.person .who{flex:1}
-.chip{display:inline-block;font-size:10px;letter-spacing:.14em;text-transform:uppercase;border:1px solid var(--line);color:var(--muted);padding:3px 8px;margin-top:2px}
-.provider{font-size:10px;letter-spacing:.26em;text-transform:uppercase;color:var(--gold)}
-.founder{display:flex;gap:30px;align-items:flex-start;flex-wrap:wrap}
-.founder .medallion{width:110px;height:110px}
-.founder .medallion svg{width:52px;height:52px}
-.founder .bio{flex:1;min-width:280px}
-.founder .bio p{line-height:1.75;font-size:.97rem;color:#3d4150;margin-bottom:12px;max-width:640px}
-.socials{display:flex;gap:18px;margin-top:8px}
-.socials a{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);text-decoration:none;border-bottom:1px solid var(--gold);padding-bottom:2px}
-footer{border-top:1px solid var(--line);margin-top:30px}
-footer .in{max-width:1240px;margin:0 auto;padding:22px 32px;display:flex;gap:22px;flex-wrap:wrap;align-items:center;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
-footer a{text-decoration:none}footer a:hover{color:var(--gold)}
-footer .copy{margin-left:auto;letter-spacing:.1em}
-.legal p{line-height:1.75;margin-bottom:14px;max-width:680px;color:#3d4150}
-.legal h2{font-size:1.4rem;margin:26px 0 8px}
-.empty{padding:34px 0;color:var(--muted)}
-@media(max-width:640px){header.top,main{padding-left:18px;padding-right:18px}nav.main{gap:14px}nav.main a.cta{display:none}.globe{width:260px;height:260px;right:-90px}}
-</style></head><body><header class="top"><a class="wordmark" href="/"><span class="star">✦</span>Olympus OS</a>
-<nav class="main"><a href="/">Home</a><a href="/team/">Team</a><a href="/picks/" aria-current="page">Picks</a><a class="cta" href="/#ventures">Explore the ventures</a></nav></header><main><section style="padding-top:48px"><p><a href="/picks/" style="color:var(--gold);font-size:11px;letter-spacing:.2em;text-transform:uppercase;text-decoration:none">← All picks</a></p>
-<h1 style="margin-top:18px">Newsletters</h1><p class="sub">Letters that teach you something.</p>
+.count{font-family:Inter,system-ui,sans-serif;font-size:13px;color:var(--muted);margin:14px 0 2px}
+.cathead{font-weight:500;font-size:24px;color:var(--ink);margin:34px 0 16px;display:flex;align-items:center;gap:16px}
+.cathead:after{content:"";flex:1;height:1px;background:var(--line)}
+.pgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.pick{background:var(--card);border:1px solid var(--line);border-radius:9px;padding:14px;display:flex;flex-direction:column;gap:7px;min-height:150px}
+.pick h3{font-weight:500;font-size:17.5px;line-height:1.3;color:var(--ink)}
+.pick h3 a{text-decoration:none}
+.pick .by{font-family:Inter,system-ui,sans-serif;font-size:13px;color:var(--muted);line-height:1.5}
+.pick .go{margin-top:auto;display:flex;gap:16px}
+.pick .go a{font-family:Inter,system-ui,sans-serif;font-size:12.5px;color:var(--muted);text-decoration:none;border-bottom:1px solid var(--line);padding-bottom:1px}
+.empty{font-size:16px;color:var(--muted);padding:26px 0}
+footer{border-top:1px solid var(--line);margin-top:44px}
+footer .in{max-width:1330px;margin:0 auto;padding:22px 40px;display:flex;gap:24px;align-items:center}
+footer a{font-family:Inter,system-ui,sans-serif;font-size:13.5px;color:var(--muted);text-decoration:none}
+footer .copy{margin-left:auto;font-family:Inter,system-ui,sans-serif;font-size:13.5px;color:var(--muted)}
+.legal p{font-size:16.5px;line-height:1.75;margin-bottom:14px;max-width:700px;color:var(--body)}
+.legal h2{font-weight:500;font-size:22px;color:var(--ink);margin:26px 0 8px}
+@media(max-width:1000px){.vgrid,.hubgrid{grid-template-columns:1fr}.tgrid,.pgrid{grid-template-columns:repeat(2,1fr)}h1{font-size:44px}.globe{width:420px;height:420px;right:-160px}.pickscard .tx{max-width:100%}.pickscard img.atlas{display:none}}
+@media(max-width:560px){.tgrid,.pgrid{grid-template-columns:1fr}.wrap,header.top .in,footer .in{padding-left:20px;padding-right:20px}}
+</style></head><body><header class="top"><div class="in"><a class="wordmark" href="/"><span class="star">✦</span>Olympus OS</a>
+<div class="headright"><a class="explore" href="/#ventures">Explore the ventures</a>
+<button class="burger" id="burger" aria-label="Open navigation"><span></span><span></span><span></span></button></div>
+<nav class="menu" id="menu" hidden><a href="/">Home</a><a href="/team/">Team</a><a href="/picks/">Picks</a></nav></div></header>
+<script>const b=document.getElementById('burger'),m=document.getElementById('menu');b.addEventListener('click',()=>{m.hidden=!m.hidden});document.addEventListener('click',e=>{if(!m.hidden&&!m.contains(e.target)&&e.target!==b&&!b.contains(e.target))m.hidden=true});</script><main><div class="wrap"><section style="padding-top:44px"><a class="backlink" href="/picks/">← All picks</a>
+<h1 style="font-size:56px;margin-top:16px">Newsletters</h1><p class="subhead">Letters that teach you something.</p><div class="goldrule"></div>
 <nav class="tabs"><a href="/books/">Books</a><a href="/podcasts/">Podcasts</a><a href="/newsletters/" aria-current="page">Newsletters</a><a href="/youtube/">YouTube channels</a><a href="/movies/">Films & shows</a><a href="/photography/">Photography</a></nav>
 <form class="toolbar" id="tools"><input type="search" id="q" placeholder="Search newsletters" aria-label="Search Newsletters"><select id="cat" aria-label="Category"><option value="">All categories</option><option value="Wonder">Wonder</option><option value="Philosophy">Philosophy</option><option value="Psychology">Psychology</option><option value="Mindset">Mindset</option><option value="World">World</option><option value="Finance">Finance</option><option value="Technology">Technology</option></select></form>
 <p class="count" id="count">21 picks</p>
-<div class="grid" id="grid"><article class="card pick" data-search="the marginalian maria popova" data-cat="Wonder">
-<span class="cat">Wonder</span><h3>The Marginalian</h3>
-<p class="by">Maria Popova</p>
-<div class="go"><a class="about" href="https://www.themarginalian.org" target="_blank" rel="noopener">Read</a></div></article><article class="card pick" data-search="ancient rome live ancient rome live (darius arya)" data-cat="Philosophy">
-<span class="cat">Philosophy</span><h3>Ancient Rome Live</h3>
-<p class="by">Ancient Rome Live (Darius Arya)</p>
-<div class="go"><a class="about" href="https://ancientromelive.org" target="_blank" rel="noopener">Read</a></div></article><article class="card pick" data-search="beyond reason eric porres" data-cat="Philosophy">
-<span class="cat">Philosophy</span><h3>Beyond Reason</h3>
-<p class="by">Eric Porres</p>
-<div class="go"><a class="about" href="https://promptedbyeric.substack.com" target="_blank" rel="noopener">Read</a></div></article><article class="card pick" data-search="contraptions venkatesh rao" data-cat="Philosophy">
-<span class="cat">Philosophy</span><h3>Contraptions</h3>
-<p class="by">Venkatesh Rao</p>
-<div class="go"><a class="about" href="https://contraptions.substack.com" target="_blank" rel="noopener">Read</a></div></article><article class="card pick" data-search="kneeling bus drew austin" data-cat="Philosophy">
-<span class="cat">Philosophy</span><h3>Kneeling Bus</h3>
-<p class="by">Drew Austin</p>
-<div class="go"><a class="about" href="https://kneelingbus.substack.com" target="_blank" rel="noopener">Read</a></div></article><article class="card pick" data-search="the new criterion " data-cat="Philosophy">
-<span class="cat">Philosophy</span><h3>The New Criterion</h3>
-
-<div class="go"><a class="about" href="https://newcriterion.com" target="_blank" rel="noopener">Read</a></div></article><article class="card pick" data-search="farnam street — brain food shane parrish" data-cat="Psychology">
-<span class="cat">Psychology</span><h3>Farnam Street — Brain Food</h3>
-<p class="by">Shane Parrish</p>
-<div class="go"><a class="about" href="https://fs.blog" target="_blank" rel="noopener">Read</a></div></article><article class="card pick" data-search="james clear — 3-2-1 james clear" data-cat="Mindset">
-<span class="cat">Mindset</span><h3>James Clear — 3-2-1</h3>
-<p class="by">James Clear</p>
-<div class="go"><a class="about" href="https://jamesclear.com" target="_blank" rel="noopener">Read</a></div></article><article class="card pick" data-search="ness labs anne-laure le cunff" data-cat="Mindset">
-<span class="cat">Mindset</span><h3>Ness Labs</h3>
-<p class="by">Anne-Laure Le Cunff</p>
-<div class="go"><a class="about" href="https://nesslabs.com" target="_blank" rel="noopener">Read</a></div></article><article class="card pick" data-search="peterson academy " data-cat="Mindset">
-<span class="cat">Mindset</span><h3>Peterson Academy</h3>
-
-<div class="go"><a class="about" href="https://petersonacademy.com" target="_blank" rel="noopener">Read</a></div></article><article class="card pick" data-search="1% better " data-cat="World">
-<span class="cat">World</span><h3>1% Better</h3>
-
-<div class="go"></div></article><article class="card pick" data-search="chinatalk jordan schneider" data-cat="World">
-<span class="cat">World</span><h3>ChinaTalk</h3>
-<p class="by">Jordan Schneider</p>
-<div class="go"><a class="about" href="https://chinatalk.substack.com" target="_blank" rel="noopener">Read</a></div></article><article class="card pick" data-search="ray dalio " data-cat="World">
-<span class="cat">World</span><h3>Ray Dalio</h3>
-
-<div class="go"><a class="about" href="https://raydalio.substack.com" target="_blank" rel="noopener">Read</a></div></article><article class="card pick" data-search="small precautions nils gilman" data-cat="World">
-<span class="cat">World</span><h3>Small Precautions</h3>
-<p class="by">Nils Gilman</p>
-<div class="go"><a class="about" href="https://nilsgilman.substack.com" target="_blank" rel="noopener">Read</a></div></article><article class="card pick" data-search="yougov — the surveyor yougov" data-cat="World">
-<span class="cat">World</span><h3>YouGov — The Surveyor</h3>
-<p class="by">YouGov</p>
-<div class="go"><a class="about" href="https://yougovamerica.substack.com" target="_blank" rel="noopener">Read</a></div></article><article class="card pick" data-search="polymath investor polymath investor" data-cat="Finance">
-<span class="cat">Finance</span><h3>Polymath Investor</h3>
-<p class="by">Polymath Investor</p>
-<div class="go"><a class="about" href="https://polymathinvestor.substack.com" target="_blank" rel="noopener">Read</a></div></article><article class="card pick" data-search="ai blueprint " data-cat="Technology">
-<span class="cat">Technology</span><h3>ai blueprint</h3>
-
-<div class="go"><a class="about" href="https://www.readaiblueprint.com/" target="_blank" rel="noopener">Read</a></div></article><article class="card pick" data-search="ai with allie allie k. miller" data-cat="Technology">
-<span class="cat">Technology</span><h3>AI with ALLIE</h3>
-<p class="by">Allie K. Miller</p>
-<div class="go"><a class="about" href="https://aiwithallie.beehiiv.com" target="_blank" rel="noopener">Read</a></div></article><article class="card pick" data-search="metatrends peter h. diamandis" data-cat="Technology">
-<span class="cat">Technology</span><h3>Metatrends</h3>
-<p class="by">Peter H. Diamandis</p>
-<div class="go"><a class="about" href="https://metatrends.substack.com" target="_blank" rel="noopener">Read</a></div></article><article class="card pick" data-search="openexo " data-cat="Technology">
-<span class="cat">Technology</span><h3>OpenExO</h3>
-
-<div class="go"><a class="about" href="https://openexo.com" target="_blank" rel="noopener">Read</a></div></article><article class="card pick" data-search="the innermost loop dr. alex wissner-gross" data-cat="Technology">
-<span class="cat">Technology</span><h3>The Innermost Loop</h3>
-<p class="by">Dr. Alex Wissner-Gross</p>
-<div class="go"><a class="about" href="https://theinnermostloop.substack.com" target="_blank" rel="noopener">Read</a></div></article></div><p class="empty" id="empty" hidden>No matching picks. Try another title or clear a filter.</p>
-</section></main>
+<div id="groups"><div class="catgroup"><h2 class="cathead">Wonder</h2><div class="pgrid"><article class="pick" data-search="the marginalian maria popova" data-cat="Wonder"><h3><a href="https://www.themarginalian.org" target="_blank" rel="noopener">The Marginalian</a></h3><p class="by">Maria Popova</p><div class="go"><a href="https://www.themarginalian.org" target="_blank" rel="noopener">Read</a></div></article></div></div><div class="catgroup"><h2 class="cathead">Philosophy</h2><div class="pgrid"><article class="pick" data-search="ancient rome live ancient rome live (darius arya)" data-cat="Philosophy"><h3><a href="https://ancientromelive.org" target="_blank" rel="noopener">Ancient Rome Live</a></h3><p class="by">Ancient Rome Live (Darius Arya)</p><div class="go"><a href="https://ancientromelive.org" target="_blank" rel="noopener">Read</a></div></article><article class="pick" data-search="beyond reason eric porres" data-cat="Philosophy"><h3><a href="https://promptedbyeric.substack.com" target="_blank" rel="noopener">Beyond Reason</a></h3><p class="by">Eric Porres</p><div class="go"><a href="https://promptedbyeric.substack.com" target="_blank" rel="noopener">Read</a></div></article><article class="pick" data-search="contraptions venkatesh rao" data-cat="Philosophy"><h3><a href="https://contraptions.substack.com" target="_blank" rel="noopener">Contraptions</a></h3><p class="by">Venkatesh Rao</p><div class="go"><a href="https://contraptions.substack.com" target="_blank" rel="noopener">Read</a></div></article><article class="pick" data-search="kneeling bus drew austin" data-cat="Philosophy"><h3><a href="https://kneelingbus.substack.com" target="_blank" rel="noopener">Kneeling Bus</a></h3><p class="by">Drew Austin</p><div class="go"><a href="https://kneelingbus.substack.com" target="_blank" rel="noopener">Read</a></div></article><article class="pick" data-search="the new criterion " data-cat="Philosophy"><h3><a href="https://newcriterion.com" target="_blank" rel="noopener">The New Criterion</a></h3><div class="go"><a href="https://newcriterion.com" target="_blank" rel="noopener">Read</a></div></article></div></div><div class="catgroup"><h2 class="cathead">Psychology</h2><div class="pgrid"><article class="pick" data-search="farnam street — brain food shane parrish" data-cat="Psychology"><h3><a href="https://fs.blog" target="_blank" rel="noopener">Farnam Street — Brain Food</a></h3><p class="by">Shane Parrish</p><div class="go"><a href="https://fs.blog" target="_blank" rel="noopener">Read</a></div></article></div></div><div class="catgroup"><h2 class="cathead">Mindset</h2><div class="pgrid"><article class="pick" data-search="james clear — 3-2-1 james clear" data-cat="Mindset"><h3><a href="https://jamesclear.com" target="_blank" rel="noopener">James Clear — 3-2-1</a></h3><p class="by">James Clear</p><div class="go"><a href="https://jamesclear.com" target="_blank" rel="noopener">Read</a></div></article><article class="pick" data-search="ness labs anne-laure le cunff" data-cat="Mindset"><h3><a href="https://nesslabs.com" target="_blank" rel="noopener">Ness Labs</a></h3><p class="by">Anne-Laure Le Cunff</p><div class="go"><a href="https://nesslabs.com" target="_blank" rel="noopener">Read</a></div></article><article class="pick" data-search="peterson academy " data-cat="Mindset"><h3><a href="https://petersonacademy.com" target="_blank" rel="noopener">Peterson Academy</a></h3><div class="go"><a href="https://petersonacademy.com" target="_blank" rel="noopener">Read</a></div></article></div></div><div class="catgroup"><h2 class="cathead">World</h2><div class="pgrid"><article class="pick" data-search="1% better " data-cat="World"><h3>1% Better</h3><div class="go"></div></article><article class="pick" data-search="chinatalk jordan schneider" data-cat="World"><h3><a href="https://chinatalk.substack.com" target="_blank" rel="noopener">ChinaTalk</a></h3><p class="by">Jordan Schneider</p><div class="go"><a href="https://chinatalk.substack.com" target="_blank" rel="noopener">Read</a></div></article><article class="pick" data-search="ray dalio " data-cat="World"><h3><a href="https://raydalio.substack.com" target="_blank" rel="noopener">Ray Dalio</a></h3><div class="go"><a href="https://raydalio.substack.com" target="_blank" rel="noopener">Read</a></div></article><article class="pick" data-search="small precautions nils gilman" data-cat="World"><h3><a href="https://nilsgilman.substack.com" target="_blank" rel="noopener">Small Precautions</a></h3><p class="by">Nils Gilman</p><div class="go"><a href="https://nilsgilman.substack.com" target="_blank" rel="noopener">Read</a></div></article><article class="pick" data-search="yougov — the surveyor yougov" data-cat="World"><h3><a href="https://yougovamerica.substack.com" target="_blank" rel="noopener">YouGov — The Surveyor</a></h3><p class="by">YouGov</p><div class="go"><a href="https://yougovamerica.substack.com" target="_blank" rel="noopener">Read</a></div></article></div></div><div class="catgroup"><h2 class="cathead">Finance</h2><div class="pgrid"><article class="pick" data-search="polymath investor polymath investor" data-cat="Finance"><h3><a href="https://polymathinvestor.substack.com" target="_blank" rel="noopener">Polymath Investor</a></h3><p class="by">Polymath Investor</p><div class="go"><a href="https://polymathinvestor.substack.com" target="_blank" rel="noopener">Read</a></div></article></div></div><div class="catgroup"><h2 class="cathead">Technology</h2><div class="pgrid"><article class="pick" data-search="ai blueprint " data-cat="Technology"><h3><a href="https://www.readaiblueprint.com/" target="_blank" rel="noopener">ai blueprint</a></h3><div class="go"><a href="https://www.readaiblueprint.com/" target="_blank" rel="noopener">Read</a></div></article><article class="pick" data-search="ai with allie allie k. miller" data-cat="Technology"><h3><a href="https://aiwithallie.beehiiv.com" target="_blank" rel="noopener">AI with ALLIE</a></h3><p class="by">Allie K. Miller</p><div class="go"><a href="https://aiwithallie.beehiiv.com" target="_blank" rel="noopener">Read</a></div></article><article class="pick" data-search="metatrends peter h. diamandis" data-cat="Technology"><h3><a href="https://metatrends.substack.com" target="_blank" rel="noopener">Metatrends</a></h3><p class="by">Peter H. Diamandis</p><div class="go"><a href="https://metatrends.substack.com" target="_blank" rel="noopener">Read</a></div></article><article class="pick" data-search="openexo " data-cat="Technology"><h3><a href="https://openexo.com" target="_blank" rel="noopener">OpenExO</a></h3><div class="go"><a href="https://openexo.com" target="_blank" rel="noopener">Read</a></div></article><article class="pick" data-search="the innermost loop dr. alex wissner-gross" data-cat="Technology"><h3><a href="https://theinnermostloop.substack.com" target="_blank" rel="noopener">The Innermost Loop</a></h3><p class="by">Dr. Alex Wissner-Gross</p><div class="go"><a href="https://theinnermostloop.substack.com" target="_blank" rel="noopener">Read</a></div></article></div></div></div><p class="empty" id="empty" hidden>No matching picks. Try another title or clear a filter.</p>
+</section></div></main>
 <script>
 const q=document.getElementById('q'),cat=document.getElementById('cat'),cards=[...document.querySelectorAll('.pick')],count=document.getElementById('count'),empty=document.getElementById('empty');
 const params=new URLSearchParams(location.search); if(params.get('q')) q.value=params.get('q');
-function apply(){const t=q.value.trim().toLowerCase(),c=cat.value;let n=0;cards.forEach(el=>{const ok=(!t||el.dataset.search.includes(t))&&(!c||el.dataset.cat===c);el.style.display=ok?'':'none';if(ok)n++});count.textContent=n+' picks';empty.hidden=n>0}
+function apply(){const t=q.value.trim().toLowerCase(),c=cat.value;let n=0;cards.forEach(el=>{const ok=(!t||el.dataset.search.includes(t))&&(!c||el.dataset.cat===c);el.style.display=ok?'':'none';if(ok)n++});document.querySelectorAll('.catgroup').forEach(g=>{g.style.display=[...g.querySelectorAll('.pick')].some(p=>p.style.display!=='none')?'':'none'});count.textContent=n+' picks';empty.hidden=n>0}
 q.addEventListener('input',apply);cat.addEventListener('change',apply);apply();
 </script><footer><div class="in"><a href="/team/">Meet the team</a><a href="/terms/">Terms &amp; conditions</a><a href="/privacy/">Privacy</a><span class="copy">© 2026 Olympus OS</span></div></footer></body></html>

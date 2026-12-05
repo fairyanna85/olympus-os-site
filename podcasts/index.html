@@ -1,219 +1,125 @@
 <!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Podcasts — Olympus OS</title><meta name="description" content="People and ideas worth listening to.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ctext x='32' y='44' font-size='38' text-anchor='middle' fill='%23a5853c'%3E%E2%9C%A6%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ctext x='32' y='44' font-size='38' text-anchor='middle' fill='%23aa8e58'%3E%E2%9C%A6%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
 <style>
-:root{--paper:#f7f3ea;--paper2:#efe8d8;--ink:#20242e;--muted:#6f6a5c;--gold:#a5853c;--gold2:#bfa05a;--line:#ddd3bd;--card:#fffdf7}
+:root{--paper:#f6f3e9;--card:#fdf9f1;--ink:#303b42;--body:#526168;--muted:#6b7a82;--line:#d8c8a8;--gold:#aa8e58;--goldbtn:#aa8e58;--diag:#577788}
 *{margin:0;padding:0;box-sizing:border-box}
-body{background:var(--paper);color:var(--ink);font-family:Inter,system-ui,sans-serif;font-weight:300;-webkit-font-smoothing:antialiased}
+html{overflow-x:hidden}
+body{background:var(--paper);color:var(--body);font-family:"Playfair Display",Georgia,serif;-webkit-font-smoothing:antialiased}
 a{color:inherit}
-header.top{display:flex;justify-content:space-between;align-items:center;padding:20px 32px;border-bottom:1px solid var(--line);max-width:1240px;margin:0 auto}
-.wordmark{font-family:"Cormorant Garamond",Georgia,serif;font-size:22px;letter-spacing:.18em;text-decoration:none;text-transform:uppercase}
-.wordmark .star{color:var(--gold);font-size:15px;vertical-align:3px;margin-right:8px}
-nav.main{display:flex;gap:26px;align-items:center}
-nav.main a{font-size:11px;letter-spacing:.22em;text-transform:uppercase;text-decoration:none;color:var(--muted)}
-nav.main a:hover,nav.main a[aria-current]{color:var(--gold)}
-nav.main a.cta{border:1px solid var(--gold);color:var(--gold);padding:8px 14px}
-main{max-width:1240px;margin:0 auto;padding:0 32px}
-.eyebrow{font-size:11px;letter-spacing:.38em;text-transform:uppercase;color:var(--gold);margin-bottom:18px}
-h1{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;font-size:clamp(2.4rem,6vw,4rem);line-height:1.08}
-h2{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;font-size:clamp(1.7rem,3.4vw,2.4rem);line-height:1.15}
-h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;font-size:1.35rem}
-.sub{font-size:1.02rem;line-height:1.7;color:#3d4150;max-width:560px;margin-top:16px}
-.hero{position:relative;padding:72px 0 56px;overflow:hidden}
-.globe{position:absolute;right:-70px;top:-40px;width:430px;height:430px;opacity:.5;pointer-events:none}
-section{padding:44px 0}
-.grouplabel{font-size:11px;letter-spacing:.32em;text-transform:uppercase;color:var(--muted);margin:34px 0 16px;display:flex;align-items:center;gap:14px}
+.wrap{max-width:1330px;margin:0 auto;padding:0 40px}
+header.top{border-bottom:1px solid var(--line)}
+header.top .in{max-width:1330px;margin:0 auto;padding:0 40px;height:80px;display:flex;align-items:center;justify-content:space-between;position:relative}
+.wordmark{font-size:20px;color:var(--ink);text-decoration:none;letter-spacing:.02em}
+.wordmark .star{color:var(--gold);font-size:14px;margin-right:9px}
+.headright{display:flex;align-items:center;gap:22px}
+.explore{font-family:Inter,system-ui,sans-serif;font-size:14px;color:var(--ink);text-decoration:none}
+.burger{width:37px;height:37px;border:1px solid var(--line);border-radius:50%;background:var(--card);cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px}
+.burger span{display:block;width:15px;height:1.4px;background:var(--ink)}
+.menu{position:absolute;top:72px;right:40px;background:var(--card);border:1px solid var(--line);border-radius:10px;box-shadow:0 14px 34px rgba(48,59,66,.14);padding:10px;z-index:60;min-width:170px}
+.menu a{display:block;font-family:Inter,system-ui,sans-serif;font-size:13.5px;color:var(--ink);text-decoration:none;padding:9px 12px;border-radius:6px}
+.menu a:hover{background:var(--paper)}
+.hero{position:relative;padding:84px 0 30px;min-height:545px}
+.globe{position:absolute;right:-110px;top:14px;width:660px;pointer-events:none;-webkit-mask-image:linear-gradient(to right,transparent,#000 18%),linear-gradient(to bottom,#000 74%,transparent 99%);-webkit-mask-composite:source-in;mask-image:linear-gradient(to right,transparent,#000 18%),linear-gradient(to bottom,#000 74%,transparent 99%);mask-composite:intersect}
+.eyebrow{font-family:Inter,system-ui,sans-serif;font-size:11.5px;letter-spacing:.24em;text-transform:uppercase;color:var(--muted);margin-bottom:20px}
+h1{font-weight:500;font-size:62px;line-height:1.08;color:var(--ink);max-width:640px}
+.subhead{font-style:italic;font-size:20px;color:var(--ink);margin-top:18px;max-width:520px;line-height:1.5}
+.goldrule{width:50px;height:2px;background:var(--gold);margin-top:26px}
+section{padding:38px 0}
+h2.sec{font-weight:500;font-size:38px;color:var(--ink)}
+.grouplabel{font-family:Inter,system-ui,sans-serif;font-size:11.5px;letter-spacing:.24em;text-transform:uppercase;color:var(--muted);margin:40px 0 18px;display:flex;align-items:center;gap:16px}
 .grouplabel:after{content:"";flex:1;height:1px;background:var(--line)}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
-.card{background:var(--card);border:1px solid var(--line);padding:26px 24px;display:flex;flex-direction:column;gap:10px;min-height:196px}
-.card .icon{width:40px;height:40px;color:var(--gold)}
-.card .icon svg{width:100%;height:100%}
-.card p{font-size:.9rem;line-height:1.6;color:#4a4e5c;flex:1}
-.card button,.card .about{align-self:flex-start;background:none;border:none;border-bottom:1px solid var(--gold);color:var(--gold);font-size:11px;letter-spacing:.2em;text-transform:uppercase;cursor:pointer;padding:2px 0;text-decoration:none}
-dialog{border:1px solid var(--line);background:var(--card);color:var(--ink);max-width:520px;width:calc(100% - 40px);padding:38px 36px;margin:auto}
-dialog::backdrop{background:rgba(24,22,16,.55)}
-dialog h3{margin-bottom:12px}
-dialog p{line-height:1.7;font-size:.95rem;color:#3d4150;margin-bottom:12px}
-dialog .close{margin-top:10px;background:none;border:1px solid var(--gold);color:var(--gold);padding:9px 18px;font-size:11px;letter-spacing:.2em;text-transform:uppercase;cursor:pointer}
-.toolbar{display:flex;gap:12px;flex-wrap:wrap;margin:26px 0 8px}
-.toolbar input,.toolbar select{font:inherit;font-size:.92rem;padding:11px 14px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
+.vgrid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.vcard{background:var(--card);border:1px solid var(--line);border-radius:11px;padding:24px;display:flex;gap:10px;min-height:190px;cursor:pointer;text-align:left;width:100%;font:inherit;color:inherit}
+.vcard .tx{flex:1.25;display:flex;flex-direction:column}
+.vcard h3{font-weight:500;font-size:27px;color:var(--ink);line-height:1.2}
+.vcard p{font-size:15.5px;line-height:1.55;color:var(--body);margin-top:9px}
+.vcard .art{flex:1;display:flex;align-items:center;justify-content:center;min-width:0}
+.vcard .art svg{width:100%;max-width:230px;height:auto}
+.vcard .art img{max-width:100%;max-height:170px;object-fit:contain}
+dialog{border:1px solid var(--line);background:var(--card);border-radius:12px;max-width:520px;width:calc(100% - 40px);padding:34px 36px;margin:auto;box-shadow:0 24px 60px rgba(48,59,66,.25)}
+dialog::backdrop{background:rgba(38,48,56,.5)}
+dialog .glabel{font-family:Inter,system-ui,sans-serif;font-size:10.5px;letter-spacing:.24em;text-transform:uppercase;color:var(--muted)}
+dialog h3{font-weight:500;font-size:28px;color:var(--ink);margin:8px 0 10px}
+dialog p{font-size:16px;line-height:1.65;color:var(--body);margin-bottom:11px}
+dialog .close{position:absolute;top:14px;right:18px;background:none;border:none;font-family:Inter,system-ui,sans-serif;font-size:12.5px;color:var(--muted);cursor:pointer;letter-spacing:.08em}
+dialog{position:relative}
+.pickscard{position:relative;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:34px;overflow:hidden;margin-top:26px}
+.pickscard .tx{max-width:56%}
+.pickscard img.atlas{position:absolute;right:0;top:0;height:100%;width:47%;object-fit:cover;-webkit-mask-image:linear-gradient(to right,transparent,#000 22%);mask-image:linear-gradient(to right,transparent,#000 22%)}
+form.searchrow{display:flex;gap:10px;margin-top:22px;max-width:480px}
+form.searchrow input{flex:1;font-family:Inter,system-ui,sans-serif;font-size:14px;padding:11px 14px;border:1px solid var(--line);border-radius:6px;background:#fffef9;color:var(--ink)}
+form.searchrow button{background:var(--goldbtn);color:#fff;border:none;border-radius:6px;padding:11px 22px;font-family:Inter,system-ui,sans-serif;font-size:13.5px;cursor:pointer}
+.browse{display:inline-block;margin-top:16px;font-family:Inter,system-ui,sans-serif;font-size:13px;color:var(--muted);text-decoration:none;border-bottom:1px solid var(--line);padding-bottom:2px}
+.tgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:22px}
+.tcard{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:20px;display:flex;flex-direction:column}
+.tcard .top{display:flex;gap:14px;align-items:flex-start}
+.tcard img.port{width:76px;height:88px;object-fit:cover;border-radius:6px;flex:none;background:#e9e2d0}
+.tcard h3{font-weight:500;font-size:24px;color:var(--ink);line-height:1.15}
+.tcard .role{font-family:Inter,system-ui,sans-serif;font-size:12.5px;color:var(--muted);margin-top:4px}
+.tcard .desc{font-size:15.5px;line-height:1.55;margin-top:13px;flex:1}
+.tcard .div{height:1px;background:var(--line);margin:15px 0 11px}
+.tcard .model{font-family:Inter,system-ui,sans-serif;font-size:13.5px;color:var(--ink)}
+.tcard .prov{font-family:Inter,system-ui,sans-serif;font-size:12.5px;color:var(--muted)}
+.founder{display:flex;gap:28px;align-items:flex-start;flex-wrap:wrap}
+.founder img{width:150px;height:160px;object-fit:cover;border-radius:8px;background:#e9e2d0}
+.founder .bio{flex:1;min-width:290px}
+.founder .fname{display:flex;align-items:baseline;gap:16px;flex-wrap:wrap}
+.founder h2{font-weight:500;font-size:29px;color:var(--ink)}
+.founder .flabel{font-family:Inter,system-ui,sans-serif;font-size:11px;letter-spacing:.24em;color:var(--muted)}
+.founder .bio p{font-size:16.5px;line-height:1.7;color:var(--body);margin-top:12px;max-width:660px}
+.socials{display:flex;gap:10px;margin-top:16px}
+.socials a{font-family:Inter,system-ui,sans-serif;font-size:12.5px;color:var(--ink);text-decoration:none;border:1px solid var(--line);background:var(--card);border-radius:999px;padding:6px 14px}
+.hubgrid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.hubcard{position:relative;display:block;background:var(--card);border:1px solid var(--line);border-radius:10px;height:179px;overflow:hidden;text-decoration:none}
+.hubcard .bgimg{position:absolute;right:0;top:0;height:100%;width:58%;object-fit:cover;-webkit-mask-image:linear-gradient(to right,transparent,#000 26%);mask-image:linear-gradient(to right,transparent,#000 26%)}
+.hubcard .bgsvg{position:absolute;right:6px;top:50%;transform:translateY(-50%);width:44%}
+.hubcard .tx{position:relative;display:block;padding:28px 30px;max-width:62%}
+.hubcard h3{font-weight:500;font-size:26px;color:var(--ink)}
+.hubcard p{font-size:15px;color:var(--body);margin-top:7px;line-height:1.5}
+.backlink{font-family:Inter,system-ui,sans-serif;font-size:13px;color:var(--muted);text-decoration:none}
+.tabs{display:flex;gap:20px;flex-wrap:wrap;margin-top:26px;align-items:center}
+.tabs a{font-family:Inter,system-ui,sans-serif;font-size:13.5px;color:var(--muted);text-decoration:none;padding:7px 13px}
+.tabs a[aria-current]{color:var(--ink);border:1px solid var(--line);border-radius:999px;background:var(--card)}
+.toolbar{display:flex;gap:12px;flex-wrap:wrap;margin-top:20px}
+.toolbar input,.toolbar select{font-family:Inter,system-ui,sans-serif;font-size:14px;padding:11px 14px;border:1px solid var(--line);border-radius:6px;background:#fffef9;color:var(--ink)}
 .toolbar input{flex:1;min-width:220px}
-.count{font-size:.85rem;color:var(--muted);letter-spacing:.08em;margin:10px 0 4px}
-.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-top:22px}
-.tabs a{font-size:11px;letter-spacing:.18em;text-transform:uppercase;text-decoration:none;border:1px solid var(--line);padding:8px 13px;color:var(--muted);background:var(--card)}
-.tabs a[aria-current]{border-color:var(--gold);color:var(--gold)}
-.pick{min-height:172px}
-.pick .cat{font-size:10px;letter-spacing:.26em;text-transform:uppercase;color:var(--gold)}
-.pick h3{font-size:1.22rem;line-height:1.25}
-.pick .by{font-size:.88rem;color:var(--muted);line-height:1.5}
-.pick .go{margin-top:auto}
-.medallion{width:64px;height:64px;border:1px solid var(--gold);border-radius:50%;display:flex;align-items:center;justify-content:center;color:var(--gold);flex:none}
-.medallion svg{width:30px;height:30px}
-.person{display:flex;gap:18px;align-items:flex-start}
-.person .who{flex:1}
-.chip{display:inline-block;font-size:10px;letter-spacing:.14em;text-transform:uppercase;border:1px solid var(--line);color:var(--muted);padding:3px 8px;margin-top:2px}
-.provider{font-size:10px;letter-spacing:.26em;text-transform:uppercase;color:var(--gold)}
-.founder{display:flex;gap:30px;align-items:flex-start;flex-wrap:wrap}
-.founder .medallion{width:110px;height:110px}
-.founder .medallion svg{width:52px;height:52px}
-.founder .bio{flex:1;min-width:280px}
-.founder .bio p{line-height:1.75;font-size:.97rem;color:#3d4150;margin-bottom:12px;max-width:640px}
-.socials{display:flex;gap:18px;margin-top:8px}
-.socials a{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);text-decoration:none;border-bottom:1px solid var(--gold);padding-bottom:2px}
-footer{border-top:1px solid var(--line);margin-top:30px}
-footer .in{max-width:1240px;margin:0 auto;padding:22px 32px;display:flex;gap:22px;flex-wrap:wrap;align-items:center;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
-footer a{text-decoration:none}footer a:hover{color:var(--gold)}
-footer .copy{margin-left:auto;letter-spacing:.1em}
-.legal p{line-height:1.75;margin-bottom:14px;max-width:680px;color:#3d4150}
-.legal h2{font-size:1.4rem;margin:26px 0 8px}
-.empty{padding:34px 0;color:var(--muted)}
-@media(max-width:640px){header.top,main{padding-left:18px;padding-right:18px}nav.main{gap:14px}nav.main a.cta{display:none}.globe{width:260px;height:260px;right:-90px}}
-</style></head><body><header class="top"><a class="wordmark" href="/"><span class="star">✦</span>Olympus OS</a>
-<nav class="main"><a href="/">Home</a><a href="/team/">Team</a><a href="/picks/" aria-current="page">Picks</a><a class="cta" href="/#ventures">Explore the ventures</a></nav></header><main><section style="padding-top:48px"><p><a href="/picks/" style="color:var(--gold);font-size:11px;letter-spacing:.2em;text-transform:uppercase;text-decoration:none">← All picks</a></p>
-<h1 style="margin-top:18px">Podcasts</h1><p class="sub">People and ideas worth listening to.</p>
+.count{font-family:Inter,system-ui,sans-serif;font-size:13px;color:var(--muted);margin:14px 0 2px}
+.cathead{font-weight:500;font-size:24px;color:var(--ink);margin:34px 0 16px;display:flex;align-items:center;gap:16px}
+.cathead:after{content:"";flex:1;height:1px;background:var(--line)}
+.pgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.pick{background:var(--card);border:1px solid var(--line);border-radius:9px;padding:14px;display:flex;flex-direction:column;gap:7px;min-height:150px}
+.pick h3{font-weight:500;font-size:17.5px;line-height:1.3;color:var(--ink)}
+.pick h3 a{text-decoration:none}
+.pick .by{font-family:Inter,system-ui,sans-serif;font-size:13px;color:var(--muted);line-height:1.5}
+.pick .go{margin-top:auto;display:flex;gap:16px}
+.pick .go a{font-family:Inter,system-ui,sans-serif;font-size:12.5px;color:var(--muted);text-decoration:none;border-bottom:1px solid var(--line);padding-bottom:1px}
+.empty{font-size:16px;color:var(--muted);padding:26px 0}
+footer{border-top:1px solid var(--line);margin-top:44px}
+footer .in{max-width:1330px;margin:0 auto;padding:22px 40px;display:flex;gap:24px;align-items:center}
+footer a{font-family:Inter,system-ui,sans-serif;font-size:13.5px;color:var(--muted);text-decoration:none}
+footer .copy{margin-left:auto;font-family:Inter,system-ui,sans-serif;font-size:13.5px;color:var(--muted)}
+.legal p{font-size:16.5px;line-height:1.75;margin-bottom:14px;max-width:700px;color:var(--body)}
+.legal h2{font-weight:500;font-size:22px;color:var(--ink);margin:26px 0 8px}
+@media(max-width:1000px){.vgrid,.hubgrid{grid-template-columns:1fr}.tgrid,.pgrid{grid-template-columns:repeat(2,1fr)}h1{font-size:44px}.globe{width:420px;height:420px;right:-160px}.pickscard .tx{max-width:100%}.pickscard img.atlas{display:none}}
+@media(max-width:560px){.tgrid,.pgrid{grid-template-columns:1fr}.wrap,header.top .in,footer .in{padding-left:20px;padding-right:20px}}
+</style></head><body><header class="top"><div class="in"><a class="wordmark" href="/"><span class="star">✦</span>Olympus OS</a>
+<div class="headright"><a class="explore" href="/#ventures">Explore the ventures</a>
+<button class="burger" id="burger" aria-label="Open navigation"><span></span><span></span><span></span></button></div>
+<nav class="menu" id="menu" hidden><a href="/">Home</a><a href="/team/">Team</a><a href="/picks/">Picks</a></nav></div></header>
+<script>const b=document.getElementById('burger'),m=document.getElementById('menu');b.addEventListener('click',()=>{m.hidden=!m.hidden});document.addEventListener('click',e=>{if(!m.hidden&&!m.contains(e.target)&&e.target!==b&&!b.contains(e.target))m.hidden=true});</script><main><div class="wrap"><section style="padding-top:44px"><a class="backlink" href="/picks/">← All picks</a>
+<h1 style="font-size:56px;margin-top:16px">Podcasts</h1><p class="subhead">People and ideas worth listening to.</p><div class="goldrule"></div>
 <nav class="tabs"><a href="/books/">Books</a><a href="/podcasts/" aria-current="page">Podcasts</a><a href="/newsletters/">Newsletters</a><a href="/youtube/">YouTube channels</a><a href="/movies/">Films & shows</a><a href="/photography/">Photography</a></nav>
 <form class="toolbar" id="tools"><input type="search" id="q" placeholder="Search podcasts" aria-label="Search Podcasts"><select id="cat" aria-label="Category"><option value="">All categories</option><option value="Wonder">Wonder</option><option value="Philosophy">Philosophy</option><option value="Psychology">Psychology</option><option value="Cognition">Cognition</option><option value="Mindset">Mindset</option><option value="Communication">Communication</option><option value="Relationships">Relationships</option><option value="Health">Health</option><option value="Business">Business</option><option value="Technology">Technology</option><option value="Science">Science</option><option value="History">History</option><option value="Creativity">Creativity</option><option value="Arts">Arts</option></select></form>
 <p class="count" id="count">44 picks</p>
-<div class="grid" id="grid"><article class="card pick" data-search="mythology parcast" data-cat="Wonder">
-<span class="cat">Wonder</span><h3>Mythology</h3>
-<p class="by">Parcast</p>
-<div class="go"><a class="about" href="https://podcasts.apple.com/us/podcast/mythology/id1442945036?uo=4" target="_blank" rel="noopener">Listen</a></div></article><article class="card pick" data-search="ted talks daily ted" data-cat="Wonder">
-<span class="cat">Wonder</span><h3>TED Talks Daily</h3>
-<p class="by">TED</p>
-<div class="go"><a class="about" href="https://podcasts.apple.com/us/podcast/ted-talks-daily/id160904630?uo=4" target="_blank" rel="noopener">Listen</a></div></article><article class="card pick" data-search="making sense sam harris" data-cat="Philosophy">
-<span class="cat">Philosophy</span><h3>Making Sense</h3>
-<p class="by">Sam Harris</p>
-<div class="go"><a class="about" href="https://podcasts.apple.com/us/podcast/making-sense-with-sam-harris/id733163012?uo=4" target="_blank" rel="noopener">Listen</a></div></article><article class="card pick" data-search="philosophize this! stephen west" data-cat="Philosophy">
-<span class="cat">Philosophy</span><h3>Philosophize This!</h3>
-<p class="by">Stephen West</p>
-<div class="go"><a class="about" href="https://podcasts.apple.com/us/podcast/philosophize-this/id659155419?uo=4" target="_blank" rel="noopener">Listen</a></div></article><article class="card pick" data-search="répliques alain finkielkraut" data-cat="Philosophy">
-<span class="cat">Philosophy</span><h3>Répliques</h3>
-<p class="by">Alain Finkielkraut</p>
-<div class="go"><a class="about" href="https://podcasts.apple.com/fr/podcast/r%C3%A9pliques/id114880560?uo=4" target="_blank" rel="noopener">Listen</a></div></article><article class="card pick" data-search="the daily stoic ryan holiday" data-cat="Philosophy">
-<span class="cat">Philosophy</span><h3>The Daily Stoic</h3>
-<p class="by">Ryan Holiday</p>
-<div class="go"><a class="about" href="https://podcasts.apple.com/us/podcast/the-daily-stoic/id1430315931?uo=4" target="_blank" rel="noopener">Listen</a></div></article><article class="card pick" data-search="the institute of art and ideas " data-cat="Philosophy">
-<span class="cat">Philosophy</span><h3>The Institute of Art and Ideas</h3>
-
-<div class="go"><a class="about" href="https://www.youtube.com/@TheinstituteOfArtAndideas" target="_blank" rel="noopener">Listen</a></div></article><article class="card pick" data-search="hidden brain shankar vedantam" data-cat="Psychology">
-<span class="cat">Psychology</span><h3>Hidden Brain</h3>
-<p class="by">Shankar Vedantam</p>
-<div class="go"><a class="about" href="https://podcasts.apple.com/us/podcast/hidden-brain/id1028908750?uo=4" target="_blank" rel="noopener">Listen</a></div></article><article class="card pick" data-search="the happiness lab dr. laurie santos" data-cat="Psychology">
-<span class="cat">Psychology</span><h3>The Happiness Lab</h3>
-<p class="by">Dr. Laurie Santos</p>
-<div class="go"><a class="about" href="https://podcasts.apple.com/us/podcast/the-happiness-lab-with-dr-laurie-santos/id1474245040?uo=4" target="_blank" rel="noopener">Listen</a></div></article><article class="card pick" data-search="the knowledge project shane parrish" data-cat="Cognition">
-<span class="cat">Cognition</span><h3>The Knowledge Project</h3>
-<p class="by">Shane Parrish</p>
-<div class="go"><a class="about" href="https://www.youtube.com/@tkppodcast" target="_blank" rel="noopener">Listen</a></div></article><article class="card pick" data-search="you are not so smart david mcraney" data-cat="Cognition">
-<span class="cat">Cognition</span><h3>You Are Not So Smart</h3>
-<p class="by">David McRaney</p>
-<div class="go"><a class="about" href="https://podcasts.apple.com/us/podcast/you-are-not-so-smart/id521594713?uo=4" target="_blank" rel="noopener">Listen</a></div></article><article class="card pick" data-search="guy kawasaki&#x27;s remarkable people guy kawasaki" data-cat="Mindset">
-<span class="cat">Mindset</span><h3>Guy Kawasaki&#x27;s Remarkable People</h3>
-<p class="by">Guy Kawasaki</p>
-<div class="go"><a class="about" href="https://podcasts.apple.com/us/podcast/guy-kawasakis-remarkable-people/id1483081827?uo=4" target="_blank" rel="noopener">Listen</a></div></article><article class="card pick" data-search="how to be a better human ted" data-cat="Mindset">
-<span class="cat">Mindset</span><h3>How to Be a Better Human</h3>
-<p class="by">TED</p>
-<div class="go"><a class="about" href="https://podcasts.apple.com/us/podcast/how-to-be-a-better-human/id1544098624?uo=4" target="_blank" rel="noopener">Listen</a></div></article><article class="card pick" data-search="modern wisdom chris williamson" data-cat="Mindset">
-<span class="cat">Mindset</span><h3>Modern Wisdom</h3>
-<p class="by">Chris Williamson</p>
-<div class="go"><a class="about" href="https://www.youtube.com/@ChrisWillx" target="_blank" rel="noopener">Listen</a></div></article><article class="card pick" data-search="on purpose jay shetty" data-cat="Mindset">
-<span class="cat">Mindset</span><h3>On Purpose</h3>
-<p class="by">Jay Shetty</p>
-<div class="go"><a class="about" href="https://podcasts.apple.com/us/podcast/on-purpose-with-jay-shetty/id1450994021?uo=4" target="_blank" rel="noopener">Listen</a></div></article><article class="card pick" data-search="the art of accomplishment joe hudson" data-cat="Mindset">
-<span class="cat">Mindset</span><h3>The Art of Accomplishment</h3>
-<p class="by">Joe Hudson</p>
-<div class="go"><a class="about" href="https://podcasts.apple.com/us/podcast/the-art-of-accomplishment/id1540650504?uo=4" target="_blank" rel="noopener">Listen</a></div></article><article class="card pick" data-search="the tim ferriss show tim ferriss" data-cat="Mindset">
-<span class="cat">Mindset</span><h3>The Tim Ferriss Show</h3>
-<p class="by">Tim Ferriss</p>
-<div class="go"><a class="about" href="https://www.youtube.com/@timferriss" target="_blank" rel="noopener">Listen</a></div></article><article class="card pick" data-search="the tony robbins channel tony robbins" data-cat="Mindset">
-<span class="cat">Mindset</span><h3>The Tony Robbins Channel</h3>
-<p class="by">Tony Robbins</p>
-<div class="go"><a class="about" href="https://podcasts.apple.com/us/podcast/the-tony-robbins-channel/id1098413063?uo=4" target="_blank" rel="noopener">Listen</a></div></article><article class="card pick" data-search="the jefferson fisher podcast jefferson fisher" data-cat="Communication">
-<span class="cat">Communication</span><h3>The Jefferson Fisher Podcast</h3>
-<p class="by">Jefferson Fisher</p>
-<div class="go"><a class="about" href="https://toppodcast.com/podcast_feeds/the-jefferson-fisher-podcast/" target="_blank" rel="noopener">Listen</a></div></article><article class="card pick" data-search="the storybrand podcast donald miller" data-cat="Communication">
-<span class="cat">Communication</span><h3>The StoryBrand Podcast</h3>
-<p class="by">Donald Miller</p>
-<div class="go"><a class="about" href="https://podcasts.apple.com/us/podcast/the-storybrand-podcast/id1788572213?uo=4" target="_blank" rel="noopener">Listen</a></div></article><article class="card pick" data-search="think fast, talk smart think fast talk smart" data-cat="Communication">
-<span class="cat">Communication</span><h3>Think Fast, Talk Smart</h3>
-<p class="by">Think Fast Talk Smart</p>
-<div class="go"><a class="about" href="https://podcasts.apple.com/us/podcast/think-fast-talk-smart-communication-techniques/id1494989268?uo=4" target="_blank" rel="noopener">Listen</a></div></article><article class="card pick" data-search="modern love the new york times" data-cat="Relationships">
-<span class="cat">Relationships</span><h3>Modern Love</h3>
-<p class="by">The New York Times</p>
-<div class="go"><a class="about" href="https://podcasts.apple.com/us/podcast/modern-love/id1065559535?uo=4" target="_blank" rel="noopener">Listen</a></div></article><article class="card pick" data-search="relationship theory tom bilyeu" data-cat="Relationships">
-<span class="cat">Relationships</span><h3>Relationship Theory</h3>
-<p class="by">Tom Bilyeu</p>
-<div class="go"><a class="about" href="https://www.youtube.com/@RelationshipTheory" target="_blank" rel="noopener">Listen</a></div></article><article class="card pick" data-search="change your brain every day dr. daniel amen" data-cat="Health">
-<span class="cat">Health</span><h3>Change Your Brain Every Day</h3>
-<p class="by">Dr. Daniel Amen</p>
-<div class="go"><a class="about" href="https://podcasts.apple.com/us/podcast/change-your-brain-every-day/id1178337794?uo=4" target="_blank" rel="noopener">Listen</a></div></article><article class="card pick" data-search="huberman lab andrew huberman" data-cat="Health">
-<span class="cat">Health</span><h3>Huberman Lab</h3>
-<p class="by">Andrew Huberman</p>
-<div class="go"><a class="about" href="https://www.youtube.com/@hubermanlab" target="_blank" rel="noopener">Listen</a></div></article><article class="card pick" data-search="eat sleep work repeat bruce daisley" data-cat="Business">
-<span class="cat">Business</span><h3>Eat Sleep Work Repeat</h3>
-<p class="by">Bruce Daisley</p>
-<div class="go"><a class="about" href="https://podcasts.apple.com/us/podcast/eat-sleep-work-repeat-better-workplace-culture/id1190000968?uo=4" target="_blank" rel="noopener">Listen</a></div></article><article class="card pick" data-search="le podcast de pauline laigneau pauline laigneau" data-cat="Business">
-<span class="cat">Business</span><h3>Le Podcast de Pauline Laigneau</h3>
-<p class="by">Pauline Laigneau</p>
-<div class="go"><a class="about" href="https://podcasts.apple.com/fr/podcast/le-podcast-de-pauline-laigneau/id1350242252?uo=4" target="_blank" rel="noopener">Listen</a></div></article><article class="card pick" data-search="open residency leslie pétrequin" data-cat="Business">
-<span class="cat">Business</span><h3>Open Residency</h3>
-<p class="by">Leslie Pétrequin</p>
-<div class="go"><a class="about" href="https://www.youtube.com/@openresidency" target="_blank" rel="noopener">Listen</a></div></article><article class="card pick" data-search="startup stories — mixergy andrew warner" data-cat="Business">
-<span class="cat">Business</span><h3>Startup Stories — Mixergy</h3>
-<p class="by">Andrew Warner</p>
-<div class="go"><a class="about" href="https://podcasts.apple.com/us/podcast/startup-stories-mixergy/id348690336?uo=4" target="_blank" rel="noopener">Listen</a></div></article><article class="card pick" data-search="the next new thing leslie pétrequin" data-cat="Business">
-<span class="cat">Business</span><h3>The Next New Thing</h3>
-<p class="by">Leslie Pétrequin</p>
-<div class="go"><a class="about" href="https://www.youtube.com/@TheNextNewThingAI" target="_blank" rel="noopener">Listen</a></div></article><article class="card pick" data-search="the side hustle show nick loper" data-cat="Business">
-<span class="cat">Business</span><h3>The Side Hustle Show</h3>
-<p class="by">Nick Loper</p>
-<div class="go"><a class="about" href="https://podcasts.apple.com/us/podcast/the-side-hustle-show/id655135292?uo=4" target="_blank" rel="noopener">Listen</a></div></article><article class="card pick" data-search="walk the talk sébastien tissier" data-cat="Business">
-<span class="cat">Business</span><h3>Walk the talk</h3>
-<p class="by">Sébastien Tissier</p>
-<div class="go"><a class="about" href="https://podcasts.apple.com/fr/podcast/walk-the-talk/id1512733102?uo=4" target="_blank" rel="noopener">Listen</a></div></article><article class="card pick" data-search="worklife with molly graham molly graham" data-cat="Business">
-<span class="cat">Business</span><h3>Worklife with Molly Graham</h3>
-<p class="by">Molly Graham</p>
-<div class="go"><a class="about" href="https://podcasts.apple.com/us/podcast/worklife-with-molly-graham/id1346314086?uo=4" target="_blank" rel="noopener">Listen</a></div></article><article class="card pick" data-search="ai for humans kevin pereira" data-cat="Technology">
-<span class="cat">Technology</span><h3>AI For Humans</h3>
-<p class="by">Kevin Pereira</p>
-<div class="go"><a class="about" href="https://www.youtube.com/@AIForHumansShow" target="_blank" rel="noopener">Listen</a></div></article><article class="card pick" data-search="dominique michelle / this is fine! dominique michelle" data-cat="Technology">
-<span class="cat">Technology</span><h3>Dominique Michelle / This Is Fine!</h3>
-<p class="by">Dominique Michelle</p>
-<div class="go"><a class="about" href="https://www.youtube.com/@dominique.michelle" target="_blank" rel="noopener">Listen</a></div></article><article class="card pick" data-search="lex fridman podcast lex fridman" data-cat="Technology">
-<span class="cat">Technology</span><h3>Lex Fridman Podcast</h3>
-<p class="by">Lex Fridman</p>
-<div class="go"><a class="about" href="https://www.youtube.com/@lexfridman" target="_blank" rel="noopener">Listen</a></div></article><article class="card pick" data-search="reimagine with eric schmidt eric schmidt" data-cat="Technology">
-<span class="cat">Technology</span><h3>Reimagine with Eric Schmidt</h3>
-<p class="by">Eric Schmidt</p>
-<div class="go"><a class="about" href="https://podcasts.apple.com/us/podcast/reimagine-with-eric-schmidt/id1527837681?uo=4" target="_blank" rel="noopener">Listen</a></div></article><article class="card pick" data-search="science friday ira flatow" data-cat="Science">
-<span class="cat">Science</span><h3>Science Friday</h3>
-<p class="by">Ira Flatow</p>
-<div class="go"><a class="about" href="https://podcasts.apple.com/us/podcast/science-friday/id73329284?uo=4" target="_blank" rel="noopener">Listen</a></div></article><article class="card pick" data-search="fall of civilizations podcast paul cooper" data-cat="History">
-<span class="cat">History</span><h3>Fall of Civilizations Podcast</h3>
-<p class="by">Paul Cooper</p>
-<div class="go"><a class="about" href="https://podcasts.apple.com/us/podcast/fall-of-civilizations/id1449884495?uo=4" target="_blank" rel="noopener">Listen</a></div></article><article class="card pick" data-search="revolutions mike duncan" data-cat="History">
-<span class="cat">History</span><h3>Revolutions</h3>
-<p class="by">Mike Duncan</p>
-<div class="go"><a class="about" href="https://podcasts.apple.com/us/podcast/revolutions/id703889772?uo=4" target="_blank" rel="noopener">Listen</a></div></article><article class="card pick" data-search="the rest is history tom holland and dominic sandbrook" data-cat="History">
-<span class="cat">History</span><h3>The Rest Is History</h3>
-<p class="by">Tom Holland and Dominic Sandbrook</p>
-<div class="go"><a class="about" href="https://podcasts.apple.com/us/podcast/the-rest-is-history/id1537788786?uo=4" target="_blank" rel="noopener">Listen</a></div></article><article class="card pick" data-search="akimbo seth godin" data-cat="Creativity">
-<span class="cat">Creativity</span><h3>Akimbo</h3>
-<p class="by">Seth Godin</p>
-<div class="go"><a class="about" href="https://podcasts.apple.com/us/podcast/akimbo-a-podcast-from-seth-godin/id1345042626?uo=4" target="_blank" rel="noopener">Listen</a></div></article><article class="card pick" data-search="creator lab bilal zaidi" data-cat="Creativity">
-<span class="cat">Creativity</span><h3>Creator Lab</h3>
-<p class="by">Bilal Zaidi</p>
-<div class="go"><a class="about" href="https://podcasts.apple.com/us/podcast/creator-lab/id1145198837?uo=4" target="_blank" rel="noopener">Listen</a></div></article><article class="card pick" data-search="dans le bain claire dehlinger" data-cat="Arts">
-<span class="cat">Arts</span><h3>Dans le Bain</h3>
-<p class="by">Claire Dehlinger</p>
-<div class="go"><a class="about" href="https://podcasts.apple.com/fr/podcast/dans-le-bain/id1845678647" target="_blank" rel="noopener">Listen</a></div></article></div><p class="empty" id="empty" hidden>No matching picks. Try another title or clear a filter.</p>
-</section></main>
+<div id="groups"><div class="catgroup"><h2 class="cathead">Wonder</h2><div class="pgrid"><article class="pick" data-search="mythology parcast" data-cat="Wonder"><h3><a href="https://podcasts.apple.com/us/podcast/mythology/id1442945036?uo=4" target="_blank" rel="noopener">Mythology</a></h3><p class="by">Parcast</p><div class="go"><a href="https://podcasts.apple.com/us/podcast/mythology/id1442945036?uo=4" target="_blank" rel="noopener">Listen</a></div></article><article class="pick" data-search="ted talks daily ted" data-cat="Wonder"><h3><a href="https://podcasts.apple.com/us/podcast/ted-talks-daily/id160904630?uo=4" target="_blank" rel="noopener">TED Talks Daily</a></h3><p class="by">TED</p><div class="go"><a href="https://podcasts.apple.com/us/podcast/ted-talks-daily/id160904630?uo=4" target="_blank" rel="noopener">Listen</a></div></article></div></div><div class="catgroup"><h2 class="cathead">Philosophy</h2><div class="pgrid"><article class="pick" data-search="making sense sam harris" data-cat="Philosophy"><h3><a href="https://podcasts.apple.com/us/podcast/making-sense-with-sam-harris/id733163012?uo=4" target="_blank" rel="noopener">Making Sense</a></h3><p class="by">Sam Harris</p><div class="go"><a href="https://podcasts.apple.com/us/podcast/making-sense-with-sam-harris/id733163012?uo=4" target="_blank" rel="noopener">Listen</a></div></article><article class="pick" data-search="philosophize this! stephen west" data-cat="Philosophy"><h3><a href="https://podcasts.apple.com/us/podcast/philosophize-this/id659155419?uo=4" target="_blank" rel="noopener">Philosophize This!</a></h3><p class="by">Stephen West</p><div class="go"><a href="https://podcasts.apple.com/us/podcast/philosophize-this/id659155419?uo=4" target="_blank" rel="noopener">Listen</a></div></article><article class="pick" data-search="répliques alain finkielkraut" data-cat="Philosophy"><h3><a href="https://podcasts.apple.com/fr/podcast/r%C3%A9pliques/id114880560?uo=4" target="_blank" rel="noopener">Répliques</a></h3><p class="by">Alain Finkielkraut</p><div class="go"><a href="https://podcasts.apple.com/fr/podcast/r%C3%A9pliques/id114880560?uo=4" target="_blank" rel="noopener">Listen</a></div></article><article class="pick" data-search="the daily stoic ryan holiday" data-cat="Philosophy"><h3><a href="https://podcasts.apple.com/us/podcast/the-daily-stoic/id1430315931?uo=4" target="_blank" rel="noopener">The Daily Stoic</a></h3><p class="by">Ryan Holiday</p><div class="go"><a href="https://podcasts.apple.com/us/podcast/the-daily-stoic/id1430315931?uo=4" target="_blank" rel="noopener">Listen</a></div></article><article class="pick" data-search="the institute of art and ideas " data-cat="Philosophy"><h3><a href="https://www.youtube.com/@TheinstituteOfArtAndideas" target="_blank" rel="noopener">The Institute of Art and Ideas</a></h3><div class="go"><a href="https://www.youtube.com/@TheinstituteOfArtAndideas" target="_blank" rel="noopener">Listen</a></div></article></div></div><div class="catgroup"><h2 class="cathead">Psychology</h2><div class="pgrid"><article class="pick" data-search="hidden brain shankar vedantam" data-cat="Psychology"><h3><a href="https://podcasts.apple.com/us/podcast/hidden-brain/id1028908750?uo=4" target="_blank" rel="noopener">Hidden Brain</a></h3><p class="by">Shankar Vedantam</p><div class="go"><a href="https://podcasts.apple.com/us/podcast/hidden-brain/id1028908750?uo=4" target="_blank" rel="noopener">Listen</a></div></article><article class="pick" data-search="the happiness lab dr. laurie santos" data-cat="Psychology"><h3><a href="https://podcasts.apple.com/us/podcast/the-happiness-lab-with-dr-laurie-santos/id1474245040?uo=4" target="_blank" rel="noopener">The Happiness Lab</a></h3><p class="by">Dr. Laurie Santos</p><div class="go"><a href="https://podcasts.apple.com/us/podcast/the-happiness-lab-with-dr-laurie-santos/id1474245040?uo=4" target="_blank" rel="noopener">Listen</a></div></article></div></div><div class="catgroup"><h2 class="cathead">Cognition</h2><div class="pgrid"><article class="pick" data-search="the knowledge project shane parrish" data-cat="Cognition"><h3><a href="https://www.youtube.com/@tkppodcast" target="_blank" rel="noopener">The Knowledge Project</a></h3><p class="by">Shane Parrish</p><div class="go"><a href="https://www.youtube.com/@tkppodcast" target="_blank" rel="noopener">Listen</a></div></article><article class="pick" data-search="you are not so smart david mcraney" data-cat="Cognition"><h3><a href="https://podcasts.apple.com/us/podcast/you-are-not-so-smart/id521594713?uo=4" target="_blank" rel="noopener">You Are Not So Smart</a></h3><p class="by">David McRaney</p><div class="go"><a href="https://podcasts.apple.com/us/podcast/you-are-not-so-smart/id521594713?uo=4" target="_blank" rel="noopener">Listen</a></div></article></div></div><div class="catgroup"><h2 class="cathead">Mindset</h2><div class="pgrid"><article class="pick" data-search="guy kawasaki&#x27;s remarkable people guy kawasaki" data-cat="Mindset"><h3><a href="https://podcasts.apple.com/us/podcast/guy-kawasakis-remarkable-people/id1483081827?uo=4" target="_blank" rel="noopener">Guy Kawasaki&#x27;s Remarkable People</a></h3><p class="by">Guy Kawasaki</p><div class="go"><a href="https://podcasts.apple.com/us/podcast/guy-kawasakis-remarkable-people/id1483081827?uo=4" target="_blank" rel="noopener">Listen</a></div></article><article class="pick" data-search="how to be a better human ted" data-cat="Mindset"><h3><a href="https://podcasts.apple.com/us/podcast/how-to-be-a-better-human/id1544098624?uo=4" target="_blank" rel="noopener">How to Be a Better Human</a></h3><p class="by">TED</p><div class="go"><a href="https://podcasts.apple.com/us/podcast/how-to-be-a-better-human/id1544098624?uo=4" target="_blank" rel="noopener">Listen</a></div></article><article class="pick" data-search="modern wisdom chris williamson" data-cat="Mindset"><h3><a href="https://www.youtube.com/@ChrisWillx" target="_blank" rel="noopener">Modern Wisdom</a></h3><p class="by">Chris Williamson</p><div class="go"><a href="https://www.youtube.com/@ChrisWillx" target="_blank" rel="noopener">Listen</a></div></article><article class="pick" data-search="on purpose jay shetty" data-cat="Mindset"><h3><a href="https://podcasts.apple.com/us/podcast/on-purpose-with-jay-shetty/id1450994021?uo=4" target="_blank" rel="noopener">On Purpose</a></h3><p class="by">Jay Shetty</p><div class="go"><a href="https://podcasts.apple.com/us/podcast/on-purpose-with-jay-shetty/id1450994021?uo=4" target="_blank" rel="noopener">Listen</a></div></article><article class="pick" data-search="the art of accomplishment joe hudson" data-cat="Mindset"><h3><a href="https://podcasts.apple.com/us/podcast/the-art-of-accomplishment/id1540650504?uo=4" target="_blank" rel="noopener">The Art of Accomplishment</a></h3><p class="by">Joe Hudson</p><div class="go"><a href="https://podcasts.apple.com/us/podcast/the-art-of-accomplishment/id1540650504?uo=4" target="_blank" rel="noopener">Listen</a></div></article><article class="pick" data-search="the tim ferriss show tim ferriss" data-cat="Mindset"><h3><a href="https://www.youtube.com/@timferriss" target="_blank" rel="noopener">The Tim Ferriss Show</a></h3><p class="by">Tim Ferriss</p><div class="go"><a href="https://www.youtube.com/@timferriss" target="_blank" rel="noopener">Listen</a></div></article><article class="pick" data-search="the tony robbins channel tony robbins" data-cat="Mindset"><h3><a href="https://podcasts.apple.com/us/podcast/the-tony-robbins-channel/id1098413063?uo=4" target="_blank" rel="noopener">The Tony Robbins Channel</a></h3><p class="by">Tony Robbins</p><div class="go"><a href="https://podcasts.apple.com/us/podcast/the-tony-robbins-channel/id1098413063?uo=4" target="_blank" rel="noopener">Listen</a></div></article></div></div><div class="catgroup"><h2 class="cathead">Communication</h2><div class="pgrid"><article class="pick" data-search="the jefferson fisher podcast jefferson fisher" data-cat="Communication"><h3><a href="https://toppodcast.com/podcast_feeds/the-jefferson-fisher-podcast/" target="_blank" rel="noopener">The Jefferson Fisher Podcast</a></h3><p class="by">Jefferson Fisher</p><div class="go"><a href="https://toppodcast.com/podcast_feeds/the-jefferson-fisher-podcast/" target="_blank" rel="noopener">Listen</a></div></article><article class="pick" data-search="the storybrand podcast donald miller" data-cat="Communication"><h3><a href="https://podcasts.apple.com/us/podcast/the-storybrand-podcast/id1788572213?uo=4" target="_blank" rel="noopener">The StoryBrand Podcast</a></h3><p class="by">Donald Miller</p><div class="go"><a href="https://podcasts.apple.com/us/podcast/the-storybrand-podcast/id1788572213?uo=4" target="_blank" rel="noopener">Listen</a></div></article><article class="pick" data-search="think fast, talk smart think fast talk smart" data-cat="Communication"><h3><a href="https://podcasts.apple.com/us/podcast/think-fast-talk-smart-communication-techniques/id1494989268?uo=4" target="_blank" rel="noopener">Think Fast, Talk Smart</a></h3><p class="by">Think Fast Talk Smart</p><div class="go"><a href="https://podcasts.apple.com/us/podcast/think-fast-talk-smart-communication-techniques/id1494989268?uo=4" target="_blank" rel="noopener">Listen</a></div></article></div></div><div class="catgroup"><h2 class="cathead">Relationships</h2><div class="pgrid"><article class="pick" data-search="modern love the new york times" data-cat="Relationships"><h3><a href="https://podcasts.apple.com/us/podcast/modern-love/id1065559535?uo=4" target="_blank" rel="noopener">Modern Love</a></h3><p class="by">The New York Times</p><div class="go"><a href="https://podcasts.apple.com/us/podcast/modern-love/id1065559535?uo=4" target="_blank" rel="noopener">Listen</a></div></article><article class="pick" data-search="relationship theory tom bilyeu" data-cat="Relationships"><h3><a href="https://www.youtube.com/@RelationshipTheory" target="_blank" rel="noopener">Relationship Theory</a></h3><p class="by">Tom Bilyeu</p><div class="go"><a href="https://www.youtube.com/@RelationshipTheory" target="_blank" rel="noopener">Listen</a></div></article></div></div><div class="catgroup"><h2 class="cathead">Health</h2><div class="pgrid"><article class="pick" data-search="change your brain every day dr. daniel amen" data-cat="Health"><h3><a href="https://podcasts.apple.com/us/podcast/change-your-brain-every-day/id1178337794?uo=4" target="_blank" rel="noopener">Change Your Brain Every Day</a></h3><p class="by">Dr. Daniel Amen</p><div class="go"><a href="https://podcasts.apple.com/us/podcast/change-your-brain-every-day/id1178337794?uo=4" target="_blank" rel="noopener">Listen</a></div></article><article class="pick" data-search="huberman lab andrew huberman" data-cat="Health"><h3><a href="https://www.youtube.com/@hubermanlab" target="_blank" rel="noopener">Huberman Lab</a></h3><p class="by">Andrew Huberman</p><div class="go"><a href="https://www.youtube.com/@hubermanlab" target="_blank" rel="noopener">Listen</a></div></article></div></div><div class="catgroup"><h2 class="cathead">Business</h2><div class="pgrid"><article class="pick" data-search="eat sleep work repeat bruce daisley" data-cat="Business"><h3><a href="https://podcasts.apple.com/us/podcast/eat-sleep-work-repeat-better-workplace-culture/id1190000968?uo=4" target="_blank" rel="noopener">Eat Sleep Work Repeat</a></h3><p class="by">Bruce Daisley</p><div class="go"><a href="https://podcasts.apple.com/us/podcast/eat-sleep-work-repeat-better-workplace-culture/id1190000968?uo=4" target="_blank" rel="noopener">Listen</a></div></article><article class="pick" data-search="le podcast de pauline laigneau pauline laigneau" data-cat="Business"><h3><a href="https://podcasts.apple.com/fr/podcast/le-podcast-de-pauline-laigneau/id1350242252?uo=4" target="_blank" rel="noopener">Le Podcast de Pauline Laigneau</a></h3><p class="by">Pauline Laigneau</p><div class="go"><a href="https://podcasts.apple.com/fr/podcast/le-podcast-de-pauline-laigneau/id1350242252?uo=4" target="_blank" rel="noopener">Listen</a></div></article><article class="pick" data-search="open residency leslie pétrequin" data-cat="Business"><h3><a href="https://www.youtube.com/@openresidency" target="_blank" rel="noopener">Open Residency</a></h3><p class="by">Leslie Pétrequin</p><div class="go"><a href="https://www.youtube.com/@openresidency" target="_blank" rel="noopener">Listen</a></div></article><article class="pick" data-search="startup stories — mixergy andrew warner" data-cat="Business"><h3><a href="https://podcasts.apple.com/us/podcast/startup-stories-mixergy/id348690336?uo=4" target="_blank" rel="noopener">Startup Stories — Mixergy</a></h3><p class="by">Andrew Warner</p><div class="go"><a href="https://podcasts.apple.com/us/podcast/startup-stories-mixergy/id348690336?uo=4" target="_blank" rel="noopener">Listen</a></div></article><article class="pick" data-search="the next new thing leslie pétrequin" data-cat="Business"><h3><a href="https://www.youtube.com/@TheNextNewThingAI" target="_blank" rel="noopener">The Next New Thing</a></h3><p class="by">Leslie Pétrequin</p><div class="go"><a href="https://www.youtube.com/@TheNextNewThingAI" target="_blank" rel="noopener">Listen</a></div></article><article class="pick" data-search="the side hustle show nick loper" data-cat="Business"><h3><a href="https://podcasts.apple.com/us/podcast/the-side-hustle-show/id655135292?uo=4" target="_blank" rel="noopener">The Side Hustle Show</a></h3><p class="by">Nick Loper</p><div class="go"><a href="https://podcasts.apple.com/us/podcast/the-side-hustle-show/id655135292?uo=4" target="_blank" rel="noopener">Listen</a></div></article><article class="pick" data-search="walk the talk sébastien tissier" data-cat="Business"><h3><a href="https://podcasts.apple.com/fr/podcast/walk-the-talk/id1512733102?uo=4" target="_blank" rel="noopener">Walk the talk</a></h3><p class="by">Sébastien Tissier</p><div class="go"><a href="https://podcasts.apple.com/fr/podcast/walk-the-talk/id1512733102?uo=4" target="_blank" rel="noopener">Listen</a></div></article><article class="pick" data-search="worklife with molly graham molly graham" data-cat="Business"><h3><a href="https://podcasts.apple.com/us/podcast/worklife-with-molly-graham/id1346314086?uo=4" target="_blank" rel="noopener">Worklife with Molly Graham</a></h3><p class="by">Molly Graham</p><div class="go"><a href="https://podcasts.apple.com/us/podcast/worklife-with-molly-graham/id1346314086?uo=4" target="_blank" rel="noopener">Listen</a></div></article></div></div><div class="catgroup"><h2 class="cathead">Technology</h2><div class="pgrid"><article class="pick" data-search="ai for humans kevin pereira" data-cat="Technology"><h3><a href="https://www.youtube.com/@AIForHumansShow" target="_blank" rel="noopener">AI For Humans</a></h3><p class="by">Kevin Pereira</p><div class="go"><a href="https://www.youtube.com/@AIForHumansShow" target="_blank" rel="noopener">Listen</a></div></article><article class="pick" data-search="dominique michelle / this is fine! dominique michelle" data-cat="Technology"><h3><a href="https://www.youtube.com/@dominique.michelle" target="_blank" rel="noopener">Dominique Michelle / This Is Fine!</a></h3><p class="by">Dominique Michelle</p><div class="go"><a href="https://www.youtube.com/@dominique.michelle" target="_blank" rel="noopener">Listen</a></div></article><article class="pick" data-search="lex fridman podcast lex fridman" data-cat="Technology"><h3><a href="https://www.youtube.com/@lexfridman" target="_blank" rel="noopener">Lex Fridman Podcast</a></h3><p class="by">Lex Fridman</p><div class="go"><a href="https://www.youtube.com/@lexfridman" target="_blank" rel="noopener">Listen</a></div></article><article class="pick" data-search="reimagine with eric schmidt eric schmidt" data-cat="Technology"><h3><a href="https://podcasts.apple.com/us/podcast/reimagine-with-eric-schmidt/id1527837681?uo=4" target="_blank" rel="noopener">Reimagine with Eric Schmidt</a></h3><p class="by">Eric Schmidt</p><div class="go"><a href="https://podcasts.apple.com/us/podcast/reimagine-with-eric-schmidt/id1527837681?uo=4" target="_blank" rel="noopener">Listen</a></div></article></div></div><div class="catgroup"><h2 class="cathead">Science</h2><div class="pgrid"><article class="pick" data-search="science friday ira flatow" data-cat="Science"><h3><a href="https://podcasts.apple.com/us/podcast/science-friday/id73329284?uo=4" target="_blank" rel="noopener">Science Friday</a></h3><p class="by">Ira Flatow</p><div class="go"><a href="https://podcasts.apple.com/us/podcast/science-friday/id73329284?uo=4" target="_blank" rel="noopener">Listen</a></div></article></div></div><div class="catgroup"><h2 class="cathead">History</h2><div class="pgrid"><article class="pick" data-search="fall of civilizations podcast paul cooper" data-cat="History"><h3><a href="https://podcasts.apple.com/us/podcast/fall-of-civilizations/id1449884495?uo=4" target="_blank" rel="noopener">Fall of Civilizations Podcast</a></h3><p class="by">Paul Cooper</p><div class="go"><a href="https://podcasts.apple.com/us/podcast/fall-of-civilizations/id1449884495?uo=4" target="_blank" rel="noopener">Listen</a></div></article><article class="pick" data-search="revolutions mike duncan" data-cat="History"><h3><a href="https://podcasts.apple.com/us/podcast/revolutions/id703889772?uo=4" target="_blank" rel="noopener">Revolutions</a></h3><p class="by">Mike Duncan</p><div class="go"><a href="https://podcasts.apple.com/us/podcast/revolutions/id703889772?uo=4" target="_blank" rel="noopener">Listen</a></div></article><article class="pick" data-search="the rest is history tom holland and dominic sandbrook" data-cat="History"><h3><a href="https://podcasts.apple.com/us/podcast/the-rest-is-history/id1537788786?uo=4" target="_blank" rel="noopener">The Rest Is History</a></h3><p class="by">Tom Holland and Dominic Sandbrook</p><div class="go"><a href="https://podcasts.apple.com/us/podcast/the-rest-is-history/id1537788786?uo=4" target="_blank" rel="noopener">Listen</a></div></article></div></div><div class="catgroup"><h2 class="cathead">Creativity</h2><div class="pgrid"><article class="pick" data-search="akimbo seth godin" data-cat="Creativity"><h3><a href="https://podcasts.apple.com/us/podcast/akimbo-a-podcast-from-seth-godin/id1345042626?uo=4" target="_blank" rel="noopener">Akimbo</a></h3><p class="by">Seth Godin</p><div class="go"><a href="https://podcasts.apple.com/us/podcast/akimbo-a-podcast-from-seth-godin/id1345042626?uo=4" target="_blank" rel="noopener">Listen</a></div></article><article class="pick" data-search="creator lab bilal zaidi" data-cat="Creativity"><h3><a href="https://podcasts.apple.com/us/podcast/creator-lab/id1145198837?uo=4" target="_blank" rel="noopener">Creator Lab</a></h3><p class="by">Bilal Zaidi</p><div class="go"><a href="https://podcasts.apple.com/us/podcast/creator-lab/id1145198837?uo=4" target="_blank" rel="noopener">Listen</a></div></article></div></div><div class="catgroup"><h2 class="cathead">Arts</h2><div class="pgrid"><article class="pick" data-search="dans le bain claire dehlinger" data-cat="Arts"><h3><a href="https://podcasts.apple.com/fr/podcast/dans-le-bain/id1845678647" target="_blank" rel="noopener">Dans le Bain</a></h3><p class="by">Claire Dehlinger</p><div class="go"><a href="https://podcasts.apple.com/fr/podcast/dans-le-bain/id1845678647" target="_blank" rel="noopener">Listen</a></div></article></div></div></div><p class="empty" id="empty" hidden>No matching picks. Try another title or clear a filter.</p>
+</section></div></main>
 <script>
 const q=document.getElementById('q'),cat=document.getElementById('cat'),cards=[...document.querySelectorAll('.pick')],count=document.getElementById('count'),empty=document.getElementById('empty');
 const params=new URLSearchParams(location.search); if(params.get('q')) q.value=params.get('q');
-function apply(){const t=q.value.trim().toLowerCase(),c=cat.value;let n=0;cards.forEach(el=>{const ok=(!t||el.dataset.search.includes(t))&&(!c||el.dataset.cat===c);el.style.display=ok?'':'none';if(ok)n++});count.textContent=n+' picks';empty.hidden=n>0}
+function apply(){const t=q.value.trim().toLowerCase(),c=cat.value;let n=0;cards.forEach(el=>{const ok=(!t||el.dataset.search.includes(t))&&(!c||el.dataset.cat===c);el.style.display=ok?'':'none';if(ok)n++});document.querySelectorAll('.catgroup').forEach(g=>{g.style.display=[...g.querySelectorAll('.pick')].some(p=>p.style.display!=='none')?'':'none'});count.textContent=n+' picks';empty.hidden=n>0}
 q.addEventListener('input',apply);cat.addEventListener('change',apply);apply();
 </script><footer><div class="in"><a href="/team/">Meet the team</a><a href="/terms/">Terms &amp; conditions</a><a href="/privacy/">Privacy</a><span class="copy">© 2026 Olympus OS</span></div></footer></body></html>
