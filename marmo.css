@@ -329,7 +329,7 @@ dialog>.icon-button{position:absolute;right:5px;top:5px;z-index:2;color:#684722}
 .inscription h3,.inscription p{font-style:normal;text-shadow:0 .85px .1px #fff,0 -.5px .3px #2a170e88}
 .inscription h3{font-size:min(9.1cqw,24px)}
 .inscription h3.long{font-size:min(7.45cqw,21px)}
-.inscription p{width:100%;position:relative;padding:5% 3% 0;font-size:min(8.25cqw,18px);line-height:1.07;letter-spacing:-.012em;color:#534133}
+.inscription p{width:100%;position:relative;padding:5% 3% 0;font-size:min(6.5cqw,15px);line-height:1.07;letter-spacing:-.012em;color:#534133}
 .inscription p:before{content:"";position:absolute;top:5%;left:43%;width:14%;height:1px;background:linear-gradient(90deg,transparent,#73522d,transparent);box-shadow:0 1px #ffffffa6}
 @media(min-width:970px){.plaque-grid{grid-template-columns:repeat(5,minmax(0,1fr))}}
 
@@ -448,3 +448,5 @@ body[data-page] .wrapper .art-team h1{max-width:59%}
 .cinema.sunlit{--base-color:#f3edcf!important}
 .sunlit .film-name{color:#694224;text-shadow:none;font-size:19cqw}
 [data-page=movies] .visual>img{object-position:center top}
+
+.channel-initials{display:grid;place-items:center;height:100%;color:#534133;background:var(--paper) center/cover;font:400 clamp(24px,7vw,48px) Olympus,serif;text-shadow:0 1px white,0 -1px #51362580}
