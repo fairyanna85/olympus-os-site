@@ -29,7 +29,7 @@ h2{font-size:clamp(24px,6.45vw,38px);line-height:1.06}
 .skip{position:absolute;z-index:20;top:-150px;background:var(--stone);padding:10px}
 .skip:focus{top:0}
 .wrapper{width:min(calc(100% - var(--unit)*2),var(--wrap));margin:auto}
-.hero{height:clamp(177px,46vw,300px);position:relative;isolation:isolate;border-bottom:1px solid var(--line);display:flex;flex-direction:column}
+.hero{min-height:clamp(177px,46vw,300px);position:relative;isolation:isolate;border-bottom:1px solid var(--line);display:flex;flex-direction:column}
 .mast{display:flex;position:relative;justify-content:space-between;align-items:center;height:clamp(57px,13vw,96px);flex:none;z-index:1}
 .brand{font-size:clamp(15px,3.8vw,22px);letter-spacing:.195em;text-transform:uppercase;display:flex;gap:.53em;align-items:center;line-height:1}
 .brand img{width:2.1em;height:2.1em}
@@ -47,10 +47,10 @@ h2{font-size:clamp(24px,6.45vw,38px);line-height:1.06}
 .art-youtube .hero-art{width:min(50vw,330px)}
 .art-movies .hero-art{width:min(42vw,295px)}
 .art-photography .hero-art{width:min(44vw,306px);--left:linear-gradient(90deg,transparent,#000 8%)}
-.heading{display:flex;flex-direction:column;justify-content:center;align-items:flex-start;flex:1;padding:0 0 clamp(16px,5vw,35px)}
+.heading{display:flex;flex-direction:column;justify-content:center;align-items:flex-start;flex:1 0 auto;padding:0 0 clamp(16px,5vw,35px)}
 h1{font-size:clamp(42px,11.8vw,94px);line-height:.96;letter-spacing:-.04em}
 .art-home h1{font-size:clamp(25px,7.88vw,58px);letter-spacing:-.035em;line-height:1.01}
-.art-home{height:clamp(190px,50vw,325px)}
+.art-home{min-height:clamp(190px,50vw,325px)}
 .art-home .heading,.art-team .heading{padding-bottom:3vw}
 .art-team h1{font-size:clamp(36px,10.6vw,78px)}
 .art-picks h1{font-size:clamp(50px,14vw,100px)}
@@ -191,7 +191,7 @@ dialog>.icon-button{position:absolute;right:5px;top:5px;z-index:2;color:#684722}
 .inside h1{font-size:clamp(27px,7vw,72px);max-width:54%}
 .inside .heading{gap:12px}
 @media(min-width:660px){
- .hero,.art-home{height:clamp(250px,33vw,318px)}
+ .hero,.art-home{min-height:clamp(250px,33vw,318px)}
  .mast{height:80px}
  .art-home .heading,.art-team .heading,.collection .heading{padding-bottom:32px}
  .art-home h1{font-size:clamp(51px,6vw,67px)}
@@ -360,8 +360,8 @@ dialog>.icon-button{position:absolute;right:5px;top:5px;z-index:2;color:#684722}
  .dock .icon{width:21px;height:21px}
  .mast{height:46px}
  .brand{font-size:14px}
- .hero{height:clamp(122px,33.5vw,150px)}
- .art-home{height:clamp(146px,40vw,185px)}
+ .hero{min-height:clamp(122px,33.5vw,150px)}
+ .art-home{min-height:clamp(146px,42vw,255px)}
  .art-home h1{font-size:7.25vw}
  .hero .heading{padding-bottom:11px;gap:3px}
  .collection .heading h1{font-size:clamp(27px,8.4vw,46px)}
@@ -404,8 +404,18 @@ dialog>.icon-button{position:absolute;right:5px;top:5px;z-index:2;color:#684722}
 }
 
 /* One scale throughout the collection, with room for the actual words. */
-body[data-page] .wrapper .hero h1{font:400 clamp(26px,8.7vw,72px)/1.04 Olympus,Georgia,serif;letter-spacing:-.035em;max-width:65%;white-space:normal;text-wrap:pretty}
-body[data-page] .wrapper .art-home h1{max-width:62%;text-wrap:balance}
+body[data-page] .wrapper .hero h1{font:400 clamp(25px,7.75vw,65px)/1.04 Olympus,Georgia,serif;letter-spacing:-.035em;max-width:65%;white-space:normal;text-wrap:pretty}
+/* Keep the full heading in flow, even while the typeface loads. */
+.wrapper .art-home .heading{padding-block:clamp(3px,1vw,12px) clamp(14px,4vw,38px)}
+body[data-page] .wrapper .art-home h1{max-width:58%;text-wrap:balance}
+.wrapper .art-home .hero-art{max-width:43%;object-fit:contain;object-position:right bottom}
+@media(max-width:659px){
+ [data-page=picks] .wrapper .hero{min-height:0}
+ .wrapper .art-home .hero-art{object-fit:cover}
+}
+@media(max-height:530px) and (orientation:landscape) and (max-width:950px){
+ [data-page=picks] .wrapper .hero{min-height:0}
+}
 body[data-page] .wrapper .art-team h1{max-width:59%}
 .wrapper .intro{font-size:clamp(14px,3.65vw,19px);line-height:1.28;letter-spacing:0;padding:12px 1px;text-wrap:pretty;max-width:74ch}
 .group-label{grid-column:1/-1;margin:.95em 0 .04em;display:flex;align-items:center;gap:1.15em;font:500 clamp(10px,2.7vw,12px)/1.4 Arial,Helvetica,sans-serif;color:#716e69;letter-spacing:.16em;text-transform:uppercase}
